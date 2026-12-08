@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:38:51.323105+00:00",
+  "generated_at": "2026-12-08T04:39:21.247203+00:00",
   "year": 2026,
   "models": [
     {
@@ -459,7 +459,7 @@
         "build_ms": 124.1,
         "loc_code": 83,
         "loc_total": 86,
-        "gen_wall_s": null,
+        "gen_wall_s": 157.0,
         "input_tokens": null,
         "output_tokens": null,
         "judge_fixes": 0,
@@ -469,11 +469,10 @@
           "correctness": 40,
           "fixes": 20.0,
           "cleanliness": 14.5,
-          "gen_speed": 0.0,
+          "gen_speed": 8.3,
           "runtime": 9.8,
-          "total": 84.3
-        },
-        "gen_s": 157.0
+          "total": 92.6
+        }
       },
       "gemini-hydrogen": {
         "language": "Python 3",
