@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:46:01.627065+00:00",
+  "generated_at": "2026-12-08T04:50:03.165261+00:00",
   "year": 2026,
   "models": [
     {
@@ -2247,192 +2247,216 @@
     }
   },
   "profiles": {
-    "qwen4-35b-a3b": {
+    "claude-sonnet-5.5": {
       "strengths": [
-        "Fastest end-to-end solver (48.2s total)",
-        "Zero judge fixes",
-        "Crisp concise Python with deterministic tie-breaking and exec in run.sh"
+        "#1 Overall (392.9 across 4 days, 8/8 stars) with zero judge fixes and a 99.7 near-perfect score on Day 4",
+        "Fastest cloud solver end-to-end (55.6s on Day 4, 62.7s Day 1, 64.9s Day 2)",
+        "Consistently elite compiled Go 1.23 engineering (14.0\u201315.0/15 cleanliness, ~11\u201313 ms runtimes, thorough unit tests)"
       ],
       "weaknesses": [
-        "Hand-rolled multiply loop instead of math.prod",
-        "Omitted set -euo pipefail in run.sh"
-      ]
-    },
-    "gemini-carbon": {
-      "strengths": [
-        "Fastest code runtime (11.1 ms local / 6.48 ms CI) via compiled Go 1.23",
-        "Zero errors across both parts",
-        "Single-pass sortedFrequencies shared cleanly by Part 1 & Part 2, int64 safety"
-      ],
-      "weaknesses": [
-        "No unit tests included yet",
-        "Longer generation time than top Python contenders"
-      ]
-    },
-    "gpt-oss-120b": {
-      "strengths": [
-        "Zero judge or self-fix errors",
-        "Fast 68.8s solve",
-        "Idiomatic math.prod + deterministic tie-breaking"
-      ],
-      "weaknesses": [
-        "Forgot chmod +x on run.sh (committed as 100644)",
-        "Left stale 'Part 1' docstring/comments after updating for Part 2"
-      ]
-    },
-    "gemini-hydrogen": {
-      "strengths": [
-        "Fast 60.0s total solve",
-        "Zero judge fixes",
-        "Clean CLI argument validation"
-      ],
-      "weaknesses": [
-        "Kept IDs as strings and repeatedly cast int() in sort keys & loops",
-        "Committed scratch example.txt",
-        "Duplicated sort/product logic"
-      ]
-    },
-    "qwen3.8-flash-next": {
-      "strengths": [
-        "Cleanest Python submission (14.0/15) using math.prod, type hints, set -euo pipefail, exec",
-        "Proactively started its own AGENTS.md",
-        "Zero judge fixes"
-      ],
-      "weaknesses": [
-        "Called Counter.most_common() twice instead of caching one sorted list"
-      ]
-    },
-    "flint-v1.1": {
-      "strengths": [
-        "Clean modular functions and docstrings",
-        "Zero judge fixes",
-        "Proactively started its own AGENTS.md",
-        "Fastest Python runtime (17.18 ms)"
-      ],
-      "weaknesses": [
-        "Rebuilt Counter(ids) twice (once per part)",
-        "Hand-rolled product loop instead of math.prod",
-        "Slightly verbose tool turns (107.5s total)"
-      ]
-    },
-    "gemma-4-26b-a4b": {
-      "strengths": [
-        "Fast 75.6s solve",
-        "Zero judge fixes",
-        "Proactively started its own AGENTS.md"
-      ],
-      "weaknesses": [
-        "Left dead unused code and stream-of-consciousness comments in solution.py",
-        "Omitted set -euo pipefail and exec in run.sh"
-      ]
-    },
-    "qwen3.8-27b": {
-      "strengths": [
-        "Clean parameterized top_ids(ids, n=3, least=False) helper",
-        "Zero judge fixes"
-      ],
-      "weaknesses": [
-        "Slow Part 2 turn (hit 180s cap with 18 tool calls)",
-        "Rebuilt Counter(ids) twice and hand-rolled product loop"
-      ]
-    },
-    "gemma-4-31b": {
-      "strengths": [
-        "Single most_common() pass",
-        "Good empty/missing-file guards",
-        "Zero judge fixes"
-      ],
-      "weaknesses": [
-        "Slowest dense generation (233.3s total)",
-        "Printed errors to stdout instead of stderr",
-        "Kept IDs as strings and committed scratch example.txt"
-      ]
-    },
-    "grok": {
-      "strengths": [
-        "Tied #1 cleanliness (14.5/15) with idiomatic Go + TDD unit tests (day01_test.go)",
-        "#2 fastest runtime (11.6 ms local / 8.0 ms CI)",
-        "Clear PR write-up"
-      ],
-      "weaknesses": [
-        "go.mod pinned go 1.27.3 instead of host Go 1.23 (triggers toolchain download)",
-        "Part1 and Part2 recompute frequencies(ids) twice in main()"
-      ]
-    },
-    "nemotron-3.5-lightning": {
-      "strengths": [
-        "Fast raw token speed when not looping",
-        "Single Counter pass and clean stderr usage"
-      ],
-      "weaknesses": [
-        "Only model needing a judge fix (printed debug text on Part 1 try 1)",
-        "Prone to compulsive tool-calling loops after already solving (hit 180s timeout twice)"
+        "Day 3 Go runtime (23.5 ms) trailed Opus/Carbon/Neon (~12 ms) due to slightly heavier square-enumeration allocations",
+        "Higher input token footprint than local pi.dev contenders"
       ]
     },
     "claude-opus-5.5": {
       "strengths": [
-        "Highest code cleanliness in the arena (14.8/15): single-pass rankByFrequency shared across Part 1 & Part 2, int64 safety, go 1.23 go.mod, example-driven main_test.go",
-        "Zero judge or self-fix errors across both parts",
-        "Fast compiled Go runtime (11.2 ms M5 Max / 7.28 ms CI) with auto-build fallback & exec in run.sh",
-        "Immediately incorporated every Part 1 Judge tip on Part 2 and authored a crisp playbook"
+        "#2 Overall (391.8 across 4 days, 8/8 stars) \u2014 razor-thin 1.1 pts behind Sonnet 5.5, winning Day 3 outright (99.4)",
+        "Highest sustained code cleanliness in the arena (14.8\u201315.0/15 across every single day) with zero judge fixes",
+        "Blazing compiled Go 1.23 runtimes (~11\u201312.6 ms every day) and strong Day 4 speed improvement (66.8s)"
       ],
       "weaknesses": [
-        "Slower generation time than Claude Sonnet 5.5 and top local MoE models (91.2s total)",
-        "Higher token footprint (29,786 in / 7,681 out) due to thorough verification and extra test/docs passes"
+        "Slightly slower generation time than Sonnet 5.5 on Days 1\u20133 (75\u201392s vs 63\u201388s)",
+        "Higher token footprint due to thorough verification and test coverage"
       ]
     },
-    "claude-sonnet-5.5": {
+    "gemini-carbon": {
       "strengths": [
-        "#1 Overall on Day 1 (96.7): elite balance of fast generation (62.7s), compiled Go runtime (11.4 ms M5 Max / 7.44 ms CI), and cleanliness (14.5/15)",
-        "Zero judge or self-fix errors across both parts",
-        "Pinned go 1.23 in go.mod from Part 1, bumped bufio.Scanner buffer to 16 MiB, and added main_test.go + auto-build run.sh"
+        "#3 Overall (377.8 across 4 days, 8/8 stars) with zero judge fixes and 98.2 on Day 3",
+        "Consistently fastest compiled Go 1.23 runtimes in the arena (10.5\u201312.0 ms across all 4 days)",
+        "Improved from 14.5/15 to perfect 15.0/15 cleanliness on Days 3\u20134"
       ],
       "weaknesses": [
-        "Sorted the frequency table twice (once descending for Part 1, once ascending for Part 2) instead of sharing one sorted slice",
-        "Higher input token count than local pi.dev contenders (28,275 in / 6,247 out)"
+        "Longer generation times on Days 2 and 4 (~207s) compared to Claude Sonnet/Opus (~56\u201375s)"
+      ]
+    },
+    "grok": {
+      "strengths": [
+        "#4 Overall (371.7 across 4 days, 8/8 stars) with zero judge fixes",
+        "Consistently top-tier Go 1.23 cleanliness (14.0\u201315.0/15) with TDD unit tests and crisp ~11\u201313 ms runtimes",
+        "Strong Day 4 performance (93.4, 15.0/15 cleanliness, 12.1 ms runtime)"
+      ],
+      "weaknesses": [
+        "Moderate end-to-end generation times (157\u2013261s) keep it behind Claude Sonnet/Opus on speed points",
+        "Day 1 go.mod pinned go 1.27.3 instead of host Go 1.23 (fixed on later days)"
       ]
     },
     "amazon-ergo": {
       "strengths": [
-        "#4 Overall debut (94.7) on AWS Bedrock at ~$0.058 total cost for Day 1",
-        "Fast compiled Go 1.23 binary (11.1 ms M5 Max / 4.11 ms CI) and brisk 88.6s total solve time",
-        "Zero judge fixes; immediately applied every Part 1 Judge tip (portable build.sh, auto-build run.sh, strconv.Atoi, 1 MiB scanner buffer, int64, and CRLF-aware main_test.go)"
+        "#5 Overall (368.2 across 4 days, 8/8 stars) on AWS Bedrock with zero judge fixes",
+        "Fast compiled Go 1.23 runtimes on Days 1, 2, and 4 (~11\u201312.7 ms) and strong Day 4 cleanliness (15.0/15)",
+        "Quickly adapts to Judge feedback in AGENTS.md across days"
       ],
       "weaknesses": [
-        "Sorted the frequency table twice (once per part) instead of sharing one sorted slice",
-        "Minor file hygiene: omitted trailing EOF newlines on several source files (captured in AGENTS.md)",
-        "Higher output token count (9,733 out) than Claude Sonnet/Opus on Day 1"
+        "Day 3 Go runtime (64.3 ms) and a few self-fix bash retries cost points vs other Go contenders",
+        "Mid-pack cloud generation speed (89\u2013165s)"
       ]
     },
     "gemini-neon": {
       "strengths": [
-        "Top-tier Go 1.23 engineering: 14.8/15 (Day 1) and 15.0/15 (Day 2) cleanliness with single-pass + O(1) Part 2 algorithm",
-        "Zero judge or self-fix errors across all 4 stars; comprehensive main_test.go covering examples and edge cases",
-        "Fast compiled binary (10.7 ms avg M5 Max) with portable build.sh and auto-build exec run.sh"
+        "8/8 stars across Days 1\u20134 with zero judge or self-fix errors (367.8 overall)",
+        "Perfect 15.0/15 Go 1.23 cleanliness on Days 2, 3, and 4 (14.8 on Day 1) with comprehensive unit tests",
+        "Fast compiled Go binaries (~10.9\u201312.6 ms across all 4 days)"
       ],
       "weaknesses": [
-        "Slowest cloud generation time so far (465s Day 1, 293s Day 2 \u2014 improved 37% on Day 2, still room to trim tool turns)"
+        "Slowest cloud generation speed (159\u2013465s), costing ~5\u20137 points per day vs Claude Sonnet/Opus"
       ]
     },
-    "lfm2.5-24b-a2b": {
-      "blurb": "Lightweight 24B-A2B MoE local contender; stumbled on Day 1 workspace path but bounced back cleanly with 4/4 stars on Days 2\u20133 and fast Python runtimes.",
+    "gemini-hydrogen": {
       "strengths": [
-        "Fastest local Python Day 3 runtime (150 ms) and 14.2 ms Day 2",
-        "Recovered cleanly after Day 1 path error"
+        "8/8 stars across Days 1\u20134 with zero judge fixes \u2014 only Python 3 contender in the cloud tier",
+        "Fast Day 1 (60s) and Day 3 (111s) solve times with steady cleanliness gains (11.5 \u2192 13.0/15)"
       ],
       "weaknesses": [
-        "Wrote Day 1 files to wrong directory (0 stars on Day 1)",
-        "Duplicated inline Python in Day 2 run.sh"
+        "Python runtime overhead (64 ms Day 4, 163 ms Day 3) trails the Go cloud contenders (~12 ms)",
+        "Slower Day 4 generation (236s) and occasional minor code hygiene nits"
+      ]
+    },
+    "gpt-oss-120b": {
+      "strengths": [
+        "#1 Local contender (278.8 across Days 1\u20133, 6/6 stars) with zero judge fixes \u2014 and already swept Day 4 (8/8 stars)",
+        "Fastest local solver on Days 2\u20133 (93s / 85s) \u2014 rivaling cloud generation speed on local M5 Max hardware",
+        "Consistently clean, idiomatic Python 3 (13.0\u201314.5/15) and proactive AGENTS.md self-improvement"
+      ],
+      "weaknesses": [
+        "Python runtime (~94\u2013108 ms on Days 3\u20134) gives up a few runtime points vs compiled Go/Rust",
+        "Minor Day 1 packaging slip (forgot chmod +x on run.sh \u2014 fixed permanently via AGENTS.md)"
+      ]
+    },
+    "qwen4-35b-a3b": {
+      "strengths": [
+        "#2 Local contender (276.8 across Days 1\u20133, 6/6 stars) with zero judge fixes \u2014 only 2.0 pts behind GPT-OSS 120B",
+        "Fastest Day 1 solve in the entire arena (48.2s) and brisk Days 2\u20133 times (107s / 137s)",
+        "Crisp, concise Python 3 (13.0\u201314.2/15 cleanliness)"
+      ],
+      "weaknesses": [
+        "Slower Python runtime on Day 3 (175.5 ms) compared to GPT-OSS 120B (94 ms) and Qwen3.8 Flash Next (68 ms)"
+      ]
+    },
+    "flint-v1.1": {
+      "strengths": [
+        "#3 Local contender (269.4 across Days 1\u20133, 6/6 stars) with zero judge fixes",
+        "Very clean, modular Python 3 (13.0\u201314.5/15) with proactive AGENTS.md maintenance",
+        "Strong Python runtimes across all 3 days (17.7 ms, 18.2 ms, 89.1 ms)"
+      ],
+      "weaknesses": [
+        "Moderate local generation speed (108\u2013265s) trails GPT-OSS 120B and Qwen4 35B-A3B"
+      ]
+    },
+    "gemma-4-26b-a4b": {
+      "strengths": [
+        "Tied #3 Local contender (269.3 across Days 1\u20133, 6/6 stars) with zero judge fixes",
+        "Fast local MoE generation (76s / 140s / 201s) and dramatic cleanliness jump from Day 1 (11.0) to Days 2\u20133 (14.0 / 13.0)"
+      ],
+      "weaknesses": [
+        "Day 1 left dead code and noisy comments (cleaned up on later days)",
+        "Mid-pack Python runtime on Day 3 (108.9 ms)"
+      ]
+    },
+    "qwen3.8-flash-next": {
+      "strengths": [
+        "6/6 stars across Days 1\u20133 (265.6) with fastest Python Day 3 runtime (67.5 ms)",
+        "Top-tier Python code cleanliness (14.0 / 14.5 / 13.0) with type hints and clean shell wrappers"
+      ],
+      "weaknesses": [
+        "Needed 1 judge fix on Day 3 and slowed down to 386s total generation time on Day 3"
+      ]
+    },
+    "laguna-xs-2.1": {
+      "strengths": [
+        "Standout new local contender: 6/6 stars across Days 1\u20133 (262.4) with zero judge fixes",
+        "Highest cleanliness among local models (14.0 / 15.0 / 15.0) and detailed AGENTS.md playbooks",
+        "Blazing Python Day 2 runtime (18.4 ms local / 13.7 ms CI)"
+      ],
+      "weaknesses": [
+        "Longer generation times on Days 2\u20133 (347s / 329s) cost ~3\u20134 speed points vs top local MoEs",
+        "Day 1 and Day 2 independently created AGENTS.md (needed conflict merge)"
+      ]
+    },
+    "muse-glimmer-30b": {
+      "strengths": [
+        "Strong new local contender: 6/6 stars across Days 1\u20133 (257.2) with fast DFlash speculative decoding",
+        "Consistently clean Python 3 (14.0/15 on all 3 days) and fast Day 3 runtime (98.4 ms local)"
+      ],
+      "weaknesses": [
+        "Hit 180s turn timeout on Day 2 P2 and Day 3 P2 (needed 1 judge fix on Day 3 for a NameError)"
+      ]
+    },
+    "gemma-4-31b": {
+      "strengths": [
+        "6/6 stars across Days 1\u20133 (256.9) with zero judge fixes",
+        "Solid Python cleanliness improvement from Day 1 (11.5) to Day 2 (14.0)"
+      ],
+      "weaknesses": [
+        "Slow dense generation speed (233\u2013360s) even with DFlash speculative decoding",
+        "Slower Python runtime on Day 3 (141.6 ms)"
+      ]
+    },
+    "nemotron-3.5-lightning": {
+      "strengths": [
+        "6/6 stars across Days 1\u20133 (246.4) with fast raw token speed when not looping",
+        "Improved steadily from Day 1 (80.4) to Days 2\u20133 (85.0 / 81.0)"
+      ],
+      "weaknesses": [
+        "Prone to compulsive tool-calling loops after solving (hit 180s timeout on Day 1) and needed 1 judge fix on Day 1",
+        "Lower code cleanliness (12.0\u201313.5/15) than top local peers"
+      ]
+    },
+    "qwen3.8-27b": {
+      "strengths": [
+        "Clean, fast solutions on Days 1\u20132 (86.7 / 88.4, 14.2/15 cleanliness on Day 2, 17.1 ms Day 2 runtime)"
+      ],
+      "weaknesses": [
+        "Missed Day 3 Part 2 (5/6 stars) due to a reflection (-dr, dc) vs 90\u00b0 rotation (-dc, dr) geometry bug after 3 retries (864s)"
       ]
     },
     "glm-4.7-flash": {
-      "blurb": "Strong Q8_0 local Python contender with 0-fix passes on Days 1, 2, and Day 3 Part 1.",
       "strengths": [
-        "Zero-fix passes on Day 1, Day 2, and Day 3 Part 1",
-        "Clean, readable Python across all days"
+        "Zero-fix passes on Day 1 (89.3), Day 2 (89.7), and Day 3 Part 1 (5/6 stars, 214.2 total)",
+        "Clean, readable Python 3 (14.0/15 on Days 1\u20132) and brisk local runtimes (~18 ms)"
       ],
       "weaknesses": [
-        "Integer-division midpoint parity bug on Day 3 Part 2; committed example scratch files"
+        "Missed Day 3 Part 2 due to an integer-division midpoint parity bug (3 retries, 900s)",
+        "Committed scratch example*.txt files into day03/"
+      ]
+    },
+    "ministral-3-14b": {
+      "strengths": [
+        "First and only Rust contender in the arena! Blazing 8.2 ms local (4.3 ms CI) Day 2 runtime",
+        "Zero-fix passes on Days 1\u20132 and Day 3 Part 1 (5/6 stars, 211.2 total), with built-in Rust #[test] unit tests"
+      ],
+      "weaknesses": [
+        "Missed Day 3 Part 2 due to a Rust type-mismatch compile error (E0308: i64 vs u64) and an O(N^4) approach",
+        "Used unoptimized debug builds on Days 2\u20133 instead of cargo build --release in build.sh"
+      ]
+    },
+    "inkling-2-mini": {
+      "strengths": [
+        "Very clean, idiomatic Python 3 (15.0/15 Day 1, 14.0/15 Day 2) and fast ~18 ms runtimes across all 3 days",
+        "5/6 stars across Days 1\u20133 (187.3 total) despite severe inference-speed handicap"
+      ],
+      "weaknesses": [
+        "Crawled at ~9 tok/s decode / 44 tok/s prompt eval under 512K ctx-size in llama-server, hitting 180s timeouts on 15/16 turns (10 judge retries, missed Day 3 P2)",
+        "Tuned down to 128K ctx-size in models.user.ini for future runs"
+      ]
+    },
+    "lfm2.5-24b-a2b": {
+      "strengths": [
+        "Blazing local inference (~95 tok/s decode, 3,100 tok/s prompt eval) and fast Python runtimes (17.2 ms Day 2, 97.5 ms Day 3)",
+        "Bounced back after Day 1 to sweep 4/4 stars on Days 2\u20133 (135.3 total)"
+      ],
+      "weaknesses": [
+        "Day 1 goose egg (0.0 pts): wrote files to solutions/day01/ instead of solutions/lfm2.5-24b-a2b/day01/ across 50 bash errors",
+        "Very verbose tool loops (11K\u201319K output tokens, up to 42 tool calls/part) trigger 180s timeouts and heavy fix penalties"
       ]
     }
   },
