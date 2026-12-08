@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:50:03.165261+00:00",
+  "generated_at": "2026-12-08T05:07:28.680830+00:00",
   "year": 2026,
   "models": [
     {
@@ -2244,6 +2244,153 @@
           "total": 91.7
         }
       }
+    },
+    "day05": {
+      "grok": {
+        "language": "Go 1.23",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "23055",
+          "38595490"
+        ],
+        "median_ms": 15.67,
+        "build_ms": 415.5,
+        "loc_code": 142,
+        "loc_total": 146,
+        "gen_wall_s": 197.0,
+        "input_tokens": null,
+        "output_tokens": null,
+        "judge_fixes": 0,
+        "self_fixes": 0,
+        "cleanliness": 14.5,
+        "scores": {
+          "correctness": 40,
+          "fixes": 20.0,
+          "cleanliness": 14.5,
+          "gen_speed": 13.0,
+          "runtime": 8.8,
+          "total": 96.3
+        }
+      },
+      "gemini-hydrogen": {
+        "language": "Python 3",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "23055",
+          "38595490"
+        ],
+        "median_ms": 35.53,
+        "build_ms": null,
+        "loc_code": 66,
+        "loc_total": 69,
+        "gen_wall_s": 232.0,
+        "input_tokens": null,
+        "output_tokens": null,
+        "judge_fixes": 0,
+        "self_fixes": 0,
+        "cleanliness": 13.5,
+        "scores": {
+          "correctness": 40,
+          "fixes": 20.0,
+          "cleanliness": 13.5,
+          "gen_speed": 12.0,
+          "runtime": 6.6,
+          "total": 92.1
+        }
+      },
+      "gemini-carbon": {
+        "language": "Go 1.23",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "23055",
+          "38595490"
+        ],
+        "median_ms": 10.85,
+        "build_ms": 140.1,
+        "loc_code": 203,
+        "loc_total": 203,
+        "gen_wall_s": 315.0,
+        "input_tokens": null,
+        "output_tokens": null,
+        "judge_fixes": 0,
+        "self_fixes": 0,
+        "cleanliness": 15.0,
+        "scores": {
+          "correctness": 40,
+          "fixes": 20.0,
+          "cleanliness": 15.0,
+          "gen_speed": 10.3,
+          "runtime": 10.0,
+          "total": 95.3
+        }
+      },
+      "amazon-ergo": {
+        "language": "Go 1.23",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "23055",
+          "38595490"
+        ],
+        "median_ms": 12.4,
+        "build_ms": 136.5,
+        "loc_code": 227,
+        "loc_total": 234,
+        "gen_wall_s": 148.8,
+        "input_tokens": 47077,
+        "output_tokens": 25914,
+        "judge_fixes": 0,
+        "self_fixes": 1,
+        "cleanliness": 15.0,
+        "scores": {
+          "correctness": 40,
+          "fixes": 20.0,
+          "cleanliness": 15.0,
+          "gen_speed": 15.0,
+          "runtime": 9.5,
+          "total": 99.5
+        }
+      },
+      "gemini-neon": {
+        "language": "Go 1.23",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "23055",
+          "38595490"
+        ],
+        "median_ms": 12.56,
+        "build_ms": 132.1,
+        "loc_code": 226,
+        "loc_total": 226,
+        "gen_wall_s": 345.0,
+        "input_tokens": null,
+        "output_tokens": null,
+        "judge_fixes": 0,
+        "self_fixes": 0,
+        "cleanliness": 15.0,
+        "scores": {
+          "correctness": 40,
+          "fixes": 20.0,
+          "cleanliness": 15.0,
+          "gen_speed": 9.9,
+          "runtime": 9.5,
+          "total": 94.4
+        }
+      }
     }
   },
   "profiles": {
@@ -3102,7 +3249,8 @@
       "day01",
       "day02",
       "day03",
-      "day04"
+      "day04",
+      "day05"
     ],
     "matrix": {
       "amazon-ergo": {
@@ -3112,7 +3260,8 @@
             "day01": 1.0,
             "day02": 1.0,
             "day03": 1.0,
-            "day04": 1.0
+            "day04": 1.0,
+            "day05": 1.0
           }
         },
         "claude-opus-5.5": {
@@ -3134,30 +3283,33 @@
           }
         },
         "gemini-carbon": {
-          "avg": 0.205,
+          "avg": 0.1982,
           "by_day": {
             "day01": 0.2687,
             "day02": 0.1825,
             "day03": 0.1412,
-            "day04": 0.2277
+            "day04": 0.2277,
+            "day05": 0.171
           }
         },
         "gemini-neon": {
-          "avg": 0.184,
+          "avg": 0.1778,
           "by_day": {
             "day01": 0.2157,
             "day02": 0.1821,
             "day03": 0.1298,
-            "day04": 0.2084
+            "day04": 0.2084,
+            "day05": 0.153
           }
         },
         "grok": {
-          "avg": 0.2407,
+          "avg": 0.2153,
           "by_day": {
             "day01": 0.3878,
             "day02": 0.1887,
             "day03": 0.1406,
-            "day04": 0.2456
+            "day04": 0.2456,
+            "day05": 0.1139
           }
         }
       },
@@ -3275,12 +3427,13 @@
       },
       "gemini-carbon": {
         "amazon-ergo": {
-          "avg": 0.205,
+          "avg": 0.1982,
           "by_day": {
             "day01": 0.2687,
             "day02": 0.1825,
             "day03": 0.1412,
-            "day04": 0.2277
+            "day04": 0.2277,
+            "day05": 0.171
           }
         },
         "claude-opus-5.5": {
@@ -3307,36 +3460,40 @@
             "day01": 1.0,
             "day02": 1.0,
             "day03": 1.0,
-            "day04": 1.0
+            "day04": 1.0,
+            "day05": 1.0
           }
         },
         "gemini-neon": {
-          "avg": 0.4871,
+          "avg": 0.4708,
           "by_day": {
             "day01": 0.53,
             "day02": 0.5426,
             "day03": 0.3509,
-            "day04": 0.5251
+            "day04": 0.5251,
+            "day05": 0.4056
           }
         },
         "grok": {
-          "avg": 0.4017,
+          "avg": 0.3673,
           "by_day": {
             "day01": 0.4732,
             "day02": 0.4213,
             "day03": 0.2172,
-            "day04": 0.4951
+            "day04": 0.4951,
+            "day05": 0.2295
           }
         }
       },
       "gemini-neon": {
         "amazon-ergo": {
-          "avg": 0.184,
+          "avg": 0.1778,
           "by_day": {
             "day01": 0.2157,
             "day02": 0.1821,
             "day03": 0.1298,
-            "day04": 0.2084
+            "day04": 0.2084,
+            "day05": 0.153
           }
         },
         "claude-opus-5.5": {
@@ -3358,12 +3515,13 @@
           }
         },
         "gemini-carbon": {
-          "avg": 0.4871,
+          "avg": 0.4708,
           "by_day": {
             "day01": 0.53,
             "day02": 0.5426,
             "day03": 0.3509,
-            "day04": 0.5251
+            "day04": 0.5251,
+            "day05": 0.4056
           }
         },
         "gemini-neon": {
@@ -3372,27 +3530,30 @@
             "day01": 1.0,
             "day02": 1.0,
             "day03": 1.0,
-            "day04": 1.0
+            "day04": 1.0,
+            "day05": 1.0
           }
         },
         "grok": {
-          "avg": 0.3247,
+          "avg": 0.3032,
           "by_day": {
             "day01": 0.3946,
             "day02": 0.3312,
             "day03": 0.1966,
-            "day04": 0.3766
+            "day04": 0.3766,
+            "day05": 0.2172
           }
         }
       },
       "grok": {
         "amazon-ergo": {
-          "avg": 0.2407,
+          "avg": 0.2153,
           "by_day": {
             "day01": 0.3878,
             "day02": 0.1887,
             "day03": 0.1406,
-            "day04": 0.2456
+            "day04": 0.2456,
+            "day05": 0.1139
           }
         },
         "claude-opus-5.5": {
@@ -3414,21 +3575,23 @@
           }
         },
         "gemini-carbon": {
-          "avg": 0.4017,
+          "avg": 0.3673,
           "by_day": {
             "day01": 0.4732,
             "day02": 0.4213,
             "day03": 0.2172,
-            "day04": 0.4951
+            "day04": 0.4951,
+            "day05": 0.2295
           }
         },
         "gemini-neon": {
-          "avg": 0.3247,
+          "avg": 0.3032,
           "by_day": {
             "day01": 0.3946,
             "day02": 0.3312,
             "day03": 0.1966,
-            "day04": 0.3766
+            "day04": 0.3766,
+            "day05": 0.2172
           }
         },
         "grok": {
@@ -3437,7 +3600,8 @@
             "day01": 1.0,
             "day02": 1.0,
             "day03": 1.0,
-            "day04": 1.0
+            "day04": 1.0,
+            "day05": 1.0
           }
         }
       },
@@ -3580,7 +3744,8 @@
             "day01": 1.0,
             "day02": 1.0,
             "day03": 1.0,
-            "day04": 1.0
+            "day04": 1.0,
+            "day05": 1.0
           }
         },
         "gemma-4-26b-a4b": {
@@ -5073,12 +5238,13 @@
         "lang_a": "Go 1.23",
         "lang_b": "Go 1.23",
         "same_lang": true,
-        "score": 0.4871,
+        "score": 0.4708,
         "by_day": {
           "day01": 0.53,
           "day02": 0.5426,
           "day03": 0.3509,
-          "day04": 0.5251
+          "day04": 0.5251,
+          "day05": 0.4056
         }
       },
       {
@@ -5134,20 +5300,6 @@
           "day02": 0.57,
           "day03": 0.3409,
           "day04": 0.2958
-        }
-      },
-      {
-        "a": "gemini-carbon",
-        "b": "grok",
-        "lang_a": "Go 1.23",
-        "lang_b": "Go 1.23",
-        "same_lang": true,
-        "score": 0.4017,
-        "by_day": {
-          "day01": 0.4732,
-          "day02": 0.4213,
-          "day03": 0.2172,
-          "day04": 0.4951
         }
       },
       {
@@ -5254,6 +5406,19 @@
           "day03": 0.237,
           "day04": 0.5073
         }
+      },
+      {
+        "a": "gpt-oss-120b",
+        "b": "nemotron-3.5-lightning",
+        "lang_a": "Python 3",
+        "lang_b": "Python 3",
+        "same_lang": true,
+        "score": 0.3678,
+        "by_day": {
+          "day01": 0.5015,
+          "day02": 0.4595,
+          "day03": 0.1424
+        }
       }
     ],
     "twins": {
@@ -5271,11 +5436,11 @@
       },
       "gemini-carbon": {
         "twin": "gemini-neon",
-        "score": 0.4871
+        "score": 0.4708
       },
       "gemini-neon": {
         "twin": "gemini-carbon",
-        "score": 0.4871
+        "score": 0.4708
       },
       "grok": {
         "twin": "claude-opus-5.5",
