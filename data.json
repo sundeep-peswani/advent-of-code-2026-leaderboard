@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:27:26.042021+00:00",
+  "generated_at": "2026-12-08T04:35:17.467846+00:00",
   "year": 2026,
   "models": [
     {
@@ -223,7 +223,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 22.23,
+        "median_ms": 18.98,
         "build_ms": null,
         "loc_code": 15,
         "loc_total": 18,
@@ -238,8 +238,8 @@
           "fixes": 20.0,
           "cleanliness": 13.5,
           "gen_speed": 15.0,
-          "runtime": 7.6,
-          "total": 96.1
+          "runtime": 8.1,
+          "total": 96.6
         }
       },
       "flint-v1.1": {
@@ -252,7 +252,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 22.43,
+        "median_ms": 17.7,
         "build_ms": null,
         "loc_code": 26,
         "loc_total": 37,
@@ -267,8 +267,8 @@
           "fixes": 20.0,
           "cleanliness": 13.5,
           "gen_speed": 10.0,
-          "runtime": 7.6,
-          "total": 91.1
+          "runtime": 8.3,
+          "total": 91.8
         }
       },
       "qwen3.8-flash-next": {
@@ -281,7 +281,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 23.19,
+        "median_ms": 18.66,
         "build_ms": null,
         "loc_code": 13,
         "loc_total": 18,
@@ -296,8 +296,8 @@
           "fixes": 20.0,
           "cleanliness": 14.0,
           "gen_speed": 10.6,
-          "runtime": 7.5,
-          "total": 92.1
+          "runtime": 8.2,
+          "total": 92.8
         }
       },
       "qwen3.8-27b": {
@@ -310,7 +310,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 23.18,
+        "median_ms": 18.35,
         "build_ms": null,
         "loc_code": 19,
         "loc_total": 21,
@@ -325,8 +325,8 @@
           "fixes": 19.0,
           "cleanliness": 12.5,
           "gen_speed": 7.0,
-          "runtime": 7.5,
-          "total": 86.0
+          "runtime": 8.2,
+          "total": 86.7
         }
       },
       "nemotron-3.5-lightning": {
@@ -339,7 +339,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 23.35,
+        "median_ms": 18.5,
         "build_ms": null,
         "loc_code": 23,
         "loc_total": 30,
@@ -354,8 +354,8 @@
           "fixes": 15.0,
           "cleanliness": 12.0,
           "gen_speed": 5.2,
-          "runtime": 7.5,
-          "total": 79.7
+          "runtime": 8.2,
+          "total": 80.4
         }
       },
       "gpt-oss-120b": {
@@ -368,7 +368,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 24.27,
+        "median_ms": 18.82,
         "build_ms": null,
         "loc_code": 19,
         "loc_total": 26,
@@ -383,8 +383,8 @@
           "fixes": 20.0,
           "cleanliness": 13.0,
           "gen_speed": 12.6,
-          "runtime": 7.4,
-          "total": 93.0
+          "runtime": 8.1,
+          "total": 93.7
         }
       },
       "gemma-4-26b-a4b": {
@@ -397,7 +397,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 23.05,
+        "median_ms": 19.3,
         "build_ms": null,
         "loc_code": 23,
         "loc_total": 29,
@@ -412,8 +412,8 @@
           "fixes": 19.0,
           "cleanliness": 11.0,
           "gen_speed": 12.0,
-          "runtime": 7.5,
-          "total": 89.5
+          "runtime": 8.1,
+          "total": 90.1
         }
       },
       "gemma-4-31b": {
@@ -426,7 +426,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 22.68,
+        "median_ms": 19.46,
         "build_ms": null,
         "loc_code": 31,
         "loc_total": 34,
@@ -441,8 +441,8 @@
           "fixes": 18.0,
           "cleanliness": 11.5,
           "gen_speed": 6.8,
-          "runtime": 7.6,
-          "total": 83.9
+          "runtime": 8.1,
+          "total": 84.4
         }
       },
       "grok": {
@@ -455,8 +455,8 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 12.34,
-        "build_ms": 124.4,
+        "median_ms": 11.26,
+        "build_ms": 124.1,
         "loc_code": 83,
         "loc_total": 86,
         "gen_wall_s": null,
@@ -470,8 +470,8 @@
           "fixes": 20.0,
           "cleanliness": 14.5,
           "gen_speed": 0.0,
-          "runtime": 9.4,
-          "total": 83.9
+          "runtime": 9.8,
+          "total": 84.3
         },
         "gen_s": 157.0
       },
@@ -485,7 +485,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 23.36,
+        "median_ms": 18.33,
         "build_ms": null,
         "loc_code": 24,
         "loc_total": 26,
@@ -500,8 +500,8 @@
           "fixes": 20.0,
           "cleanliness": 11.5,
           "gen_speed": 13.4,
-          "runtime": 7.5,
-          "total": 92.4
+          "runtime": 8.2,
+          "total": 93.1
         }
       },
       "gemini-carbon": {
@@ -514,8 +514,8 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 10.46,
-        "build_ms": 147.7,
+        "median_ms": 10.48,
+        "build_ms": 133.8,
         "loc_code": 84,
         "loc_total": 84,
         "gen_wall_s": 107.0,
@@ -529,8 +529,8 @@
           "fixes": 20.0,
           "cleanliness": 14.5,
           "gen_speed": 10.1,
-          "runtime": 9.9,
-          "total": 94.5
+          "runtime": 10.0,
+          "total": 94.6
         }
       },
       "claude-opus-5.5": {
@@ -543,8 +543,8 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 11.87,
-        "build_ms": 149.8,
+        "median_ms": 11.0,
+        "build_ms": 132.9,
         "loc_code": 77,
         "loc_total": 84,
         "gen_wall_s": 91.2,
@@ -558,8 +558,8 @@
           "fixes": 20.0,
           "cleanliness": 14.8,
           "gen_speed": 10.9,
-          "runtime": 9.5,
-          "total": 95.2
+          "runtime": 9.8,
+          "total": 95.5
         }
       },
       "claude-sonnet-5.5": {
@@ -572,8 +572,8 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 10.54,
-        "build_ms": 154.7,
+        "median_ms": 11.15,
+        "build_ms": 129.1,
         "loc_code": 82,
         "loc_total": 91,
         "gen_wall_s": 62.7,
@@ -587,8 +587,8 @@
           "fixes": 20.0,
           "cleanliness": 14.5,
           "gen_speed": 13.2,
-          "runtime": 9.9,
-          "total": 97.6
+          "runtime": 9.8,
+          "total": 97.5
         }
       },
       "amazon-ergo": {
@@ -601,8 +601,8 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 10.23,
-        "build_ms": 146.7,
+        "median_ms": 11.47,
+        "build_ms": 128.4,
         "loc_code": 83,
         "loc_total": 89,
         "gen_wall_s": 88.6,
@@ -616,8 +616,8 @@
           "fixes": 20.0,
           "cleanliness": 14.5,
           "gen_speed": 11.1,
-          "runtime": 10.0,
-          "total": 95.6
+          "runtime": 9.7,
+          "total": 95.3
         }
       },
       "gemini-neon": {
@@ -630,8 +630,8 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 11.13,
-        "build_ms": 149.5,
+        "median_ms": 10.92,
+        "build_ms": 130.1,
         "loc_code": 70,
         "loc_total": 70,
         "gen_wall_s": 465.0,
@@ -645,8 +645,8 @@
           "fixes": 20.0,
           "cleanliness": 14.8,
           "gen_speed": 4.8,
-          "runtime": 9.7,
-          "total": 89.3
+          "runtime": 9.9,
+          "total": 89.5
         }
       },
       "muse-glimmer-30b": {
@@ -659,7 +659,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 24.41,
+        "median_ms": 18.43,
         "build_ms": null,
         "loc_code": 39,
         "loc_total": 45,
@@ -674,8 +674,8 @@
           "fixes": 19.0,
           "cleanliness": 0.0,
           "gen_speed": 7.5,
-          "runtime": 7.4,
-          "total": 73.9
+          "runtime": 8.2,
+          "total": 74.7
         }
       },
       "inkling-2-mini": {
@@ -688,7 +688,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 24.06,
+        "median_ms": 17.7,
         "build_ms": null,
         "loc_code": 19,
         "loc_total": 21,
@@ -703,8 +703,8 @@
           "fixes": 10.0,
           "cleanliness": 0.0,
           "gen_speed": 3.9,
-          "runtime": 7.4,
-          "total": 61.3
+          "runtime": 8.3,
+          "total": 62.2
         }
       },
       "ministral-3-14b": {
@@ -717,8 +717,8 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 141.74,
-        "build_ms": 1383.6,
+        "median_ms": 148.88,
+        "build_ms": 20.1,
         "loc_code": 30,
         "loc_total": 31,
         "gen_wall_s": 189.8,
@@ -746,7 +746,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 23.75,
+        "median_ms": 19.13,
         "build_ms": null,
         "loc_code": 24,
         "loc_total": 30,
@@ -761,36 +761,63 @@
           "fixes": 20.0,
           "cleanliness": 0.0,
           "gen_speed": 9.1,
-          "runtime": 7.4,
-          "total": 76.5
+          "runtime": 8.1,
+          "total": 77.2
         }
       },
       "lfm2.5-24b-a2b": {
         "language": "Python 3",
         "exists": true,
-        "error": null,
-        "p1_ok": true,
+        "error": "build failed: Traceback (most recent call last):\n  File \"/Users/sundeep/workspace/advent-of-code-2026/solutions/lfm2.5-24b-a2b/day01/solution.py\", line 4, in <module>\n    with open(sys.argv[1]) as f:\n         ~~~~^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: ''\n",
+        "p1_ok": false,
         "p2_ok": false,
-        "outputs": [
-          "82169685"
-        ],
-        "median_ms": 20.79,
-        "build_ms": null,
-        "loc_code": null,
-        "loc_total": null,
-        "gen_wall_s": null,
-        "input_tokens": null,
-        "output_tokens": null,
-        "judge_fixes": 0,
-        "self_fixes": 0,
+        "outputs": [],
+        "median_ms": null,
+        "build_ms": 28.0,
+        "loc_code": 15,
+        "loc_total": 15,
+        "gen_wall_s": 1133.6,
+        "input_tokens": 140511,
+        "output_tokens": 70982,
+        "judge_fixes": 6,
+        "self_fixes": 50,
         "cleanliness": null,
         "scores": {
-          "correctness": 15,
-          "fixes": 20.0,
+          "correctness": 0,
+          "fixes": 0.0,
           "cleanliness": 0.0,
           "gen_speed": 0.0,
-          "runtime": 7.8,
-          "total": 42.8
+          "runtime": 0.0,
+          "total": 0.0
+        }
+      },
+      "glm-4.7-flash": {
+        "language": "Python 3",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "82169685",
+          "201179790"
+        ],
+        "median_ms": 18.68,
+        "build_ms": null,
+        "loc_code": 22,
+        "loc_total": 35,
+        "gen_wall_s": 214.7,
+        "input_tokens": 32188,
+        "output_tokens": 4106,
+        "judge_fixes": 0,
+        "self_fixes": 1,
+        "cleanliness": null,
+        "scores": {
+          "correctness": 40,
+          "fixes": 20.0,
+          "cleanliness": 0.0,
+          "gen_speed": 7.1,
+          "runtime": 8.2,
+          "total": 75.3
         }
       }
     },
@@ -805,7 +832,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 20.87,
+        "median_ms": 18.33,
         "build_ms": null,
         "loc_code": 35,
         "loc_total": 39,
@@ -820,8 +847,8 @@
           "fixes": 18.0,
           "cleanliness": 14.2,
           "gen_speed": 11.7,
-          "runtime": 8.0,
-          "total": 91.9
+          "runtime": 7.6,
+          "total": 91.5
         }
       },
       "flint-v1.1": {
@@ -834,7 +861,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 21.9,
+        "median_ms": 18.21,
         "build_ms": null,
         "loc_code": 47,
         "loc_total": 70,
@@ -849,8 +876,8 @@
           "fixes": 20.0,
           "cleanliness": 14.5,
           "gen_speed": 9.1,
-          "runtime": 7.8,
-          "total": 91.4
+          "runtime": 7.6,
+          "total": 91.2
         }
       },
       "qwen3.8-flash-next": {
@@ -863,7 +890,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 22.68,
+        "median_ms": 18.65,
         "build_ms": null,
         "loc_code": 35,
         "loc_total": 47,
@@ -878,8 +905,8 @@
           "fixes": 20.0,
           "cleanliness": 14.5,
           "gen_speed": 10.3,
-          "runtime": 7.8,
-          "total": 92.6
+          "runtime": 7.5,
+          "total": 92.3
         }
       },
       "qwen3.8-27b": {
@@ -892,7 +919,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 21.52,
+        "median_ms": 17.12,
         "build_ms": null,
         "loc_code": 38,
         "loc_total": 51,
@@ -907,8 +934,8 @@
           "fixes": 19.0,
           "cleanliness": 14.2,
           "gen_speed": 7.5,
-          "runtime": 7.9,
-          "total": 88.6
+          "runtime": 7.7,
+          "total": 88.4
         }
       },
       "nemotron-3.5-lightning": {
@@ -921,7 +948,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 25.2,
+        "median_ms": 20.02,
         "build_ms": null,
         "loc_code": 66,
         "loc_total": 78,
@@ -936,8 +963,8 @@
           "fixes": 15.0,
           "cleanliness": 13.5,
           "gen_speed": 9.2,
-          "runtime": 7.5,
-          "total": 85.2
+          "runtime": 7.3,
+          "total": 85.0
         }
       },
       "gpt-oss-120b": {
@@ -950,7 +977,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 22.95,
+        "median_ms": 18.07,
         "build_ms": null,
         "loc_code": 50,
         "loc_total": 56,
@@ -965,8 +992,8 @@
           "fixes": 18.0,
           "cleanliness": 14.2,
           "gen_speed": 12.5,
-          "runtime": 7.7,
-          "total": 92.4
+          "runtime": 7.6,
+          "total": 92.3
         }
       },
       "gemma-4-26b-a4b": {
@@ -979,7 +1006,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 22.73,
+        "median_ms": 17.92,
         "build_ms": null,
         "loc_code": 53,
         "loc_total": 53,
@@ -994,8 +1021,8 @@
           "fixes": 20.0,
           "cleanliness": 14.0,
           "gen_speed": 10.2,
-          "runtime": 7.7,
-          "total": 91.9
+          "runtime": 7.6,
+          "total": 91.8
         }
       },
       "gemma-4-31b": {
@@ -1008,7 +1035,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 22.5,
+        "median_ms": 17.82,
         "build_ms": null,
         "loc_code": 58,
         "loc_total": 62,
@@ -1023,8 +1050,8 @@
           "fixes": 20.0,
           "cleanliness": 14.0,
           "gen_speed": 7.4,
-          "runtime": 7.8,
-          "total": 89.2
+          "runtime": 7.6,
+          "total": 89.0
         }
       },
       "grok": {
@@ -1037,8 +1064,8 @@
           "3568",
           "5845"
         ],
-        "median_ms": 11.24,
-        "build_ms": 142.6,
+        "median_ms": 11.14,
+        "build_ms": 124.1,
         "loc_code": 100,
         "loc_total": 105,
         "gen_wall_s": 157.0,
@@ -1052,8 +1079,8 @@
           "fixes": 20.0,
           "cleanliness": 15.0,
           "gen_speed": 9.6,
-          "runtime": 9.9,
-          "total": 94.5
+          "runtime": 9.0,
+          "total": 93.6
         }
       },
       "gemini-hydrogen": {
@@ -1066,7 +1093,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 22.68,
+        "median_ms": 18.7,
         "build_ms": null,
         "loc_code": 56,
         "loc_total": 71,
@@ -1081,8 +1108,8 @@
           "fixes": 20.0,
           "cleanliness": 13.0,
           "gen_speed": 9.3,
-          "runtime": 7.8,
-          "total": 90.1
+          "runtime": 7.5,
+          "total": 89.8
         }
       },
       "gemini-carbon": {
@@ -1095,8 +1122,8 @@
           "3568",
           "5845"
         ],
-        "median_ms": 11.32,
-        "build_ms": 137.3,
+        "median_ms": 10.68,
+        "build_ms": 120.8,
         "loc_code": 97,
         "loc_total": 98,
         "gen_wall_s": 208.0,
@@ -1110,8 +1137,8 @@
           "fixes": 20.0,
           "cleanliness": 14.8,
           "gen_speed": 8.4,
-          "runtime": 9.9,
-          "total": 93.1
+          "runtime": 9.1,
+          "total": 92.3
         }
       },
       "claude-opus-5.5": {
@@ -1124,8 +1151,8 @@
           "3568",
           "5845"
         ],
-        "median_ms": 11.1,
-        "build_ms": 143.6,
+        "median_ms": 11.38,
+        "build_ms": 126.9,
         "loc_code": 82,
         "loc_total": 92,
         "gen_wall_s": 74.7,
@@ -1139,8 +1166,8 @@
           "fixes": 20.0,
           "cleanliness": 15.0,
           "gen_speed": 14.0,
-          "runtime": 10.0,
-          "total": 99.0
+          "runtime": 8.9,
+          "total": 97.9
         }
       },
       "claude-sonnet-5.5": {
@@ -1153,8 +1180,8 @@
           "3568",
           "5845"
         ],
-        "median_ms": 10.96,
-        "build_ms": 140.8,
+        "median_ms": 11.15,
+        "build_ms": 123.9,
         "loc_code": 71,
         "loc_total": 81,
         "gen_wall_s": 64.7,
@@ -1168,8 +1195,8 @@
           "fixes": 20.0,
           "cleanliness": 14.8,
           "gen_speed": 15.0,
-          "runtime": 10.0,
-          "total": 99.8
+          "runtime": 9.0,
+          "total": 98.8
         }
       },
       "amazon-ergo": {
@@ -1182,8 +1209,8 @@
           "3568",
           "5845"
         ],
-        "median_ms": 11.58,
-        "build_ms": 149.3,
+        "median_ms": 10.91,
+        "build_ms": 124.8,
         "loc_code": 97,
         "loc_total": 107,
         "gen_wall_s": 106.0,
@@ -1197,8 +1224,8 @@
           "fixes": 19.0,
           "cleanliness": 14.8,
           "gen_speed": 11.7,
-          "runtime": 9.8,
-          "total": 95.3
+          "runtime": 9.1,
+          "total": 94.6
         }
       },
       "gemini-neon": {
@@ -1211,8 +1238,8 @@
           "3568",
           "5845"
         ],
-        "median_ms": 11.04,
-        "build_ms": 140.8,
+        "median_ms": 11.62,
+        "build_ms": 126.3,
         "loc_code": 86,
         "loc_total": 86,
         "gen_wall_s": 293.0,
@@ -1226,8 +1253,8 @@
           "fixes": 20.0,
           "cleanliness": 15.0,
           "gen_speed": 7.0,
-          "runtime": 10.0,
-          "total": 92.0
+          "runtime": 8.9,
+          "total": 90.9
         }
       },
       "muse-glimmer-30b": {
@@ -1240,7 +1267,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 23.99,
+        "median_ms": 19.28,
         "build_ms": null,
         "loc_code": 53,
         "loc_total": 58,
@@ -1255,8 +1282,8 @@
           "fixes": 20.0,
           "cleanliness": 0.0,
           "gen_speed": 7.0,
-          "runtime": 7.6,
-          "total": 74.6
+          "runtime": 7.4,
+          "total": 74.4
         }
       },
       "inkling-2-mini": {
@@ -1269,7 +1296,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 22.88,
+        "median_ms": 18.21,
         "build_ms": null,
         "loc_code": 42,
         "loc_total": 43,
@@ -1284,8 +1311,8 @@
           "fixes": 5.0,
           "cleanliness": 0.0,
           "gen_speed": 4.2,
-          "runtime": 7.7,
-          "total": 56.9
+          "runtime": 7.6,
+          "total": 56.8
         }
       },
       "ministral-3-14b": {
@@ -1298,7 +1325,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 13.23,
+        "median_ms": 8.23,
         "build_ms": null,
         "loc_code": 82,
         "loc_total": 88,
@@ -1313,8 +1340,8 @@
           "fixes": 15.0,
           "cleanliness": 0.0,
           "gen_speed": 6.7,
-          "runtime": 9.4,
-          "total": 71.1
+          "runtime": 10.0,
+          "total": 71.7
         }
       },
       "laguna-xs-2.1": {
@@ -1327,7 +1354,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 23.31,
+        "median_ms": 18.35,
         "build_ms": null,
         "loc_code": 42,
         "loc_total": 49,
@@ -1342,8 +1369,66 @@
           "fixes": 15.0,
           "cleanliness": 0.0,
           "gen_speed": 6.5,
+          "runtime": 7.6,
+          "total": 69.1
+        }
+      },
+      "lfm2.5-24b-a2b": {
+        "language": "Python 3",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "3568",
+          "5845"
+        ],
+        "median_ms": 17.18,
+        "build_ms": null,
+        "loc_code": 58,
+        "loc_total": 63,
+        "gen_wall_s": 589.2,
+        "input_tokens": 59194,
+        "output_tokens": 48686,
+        "judge_fixes": 2,
+        "self_fixes": 7,
+        "cleanliness": null,
+        "scores": {
+          "correctness": 40,
+          "fixes": 5.0,
+          "cleanliness": 0.0,
+          "gen_speed": 5.0,
           "runtime": 7.7,
-          "total": 69.2
+          "total": 57.7
+        }
+      },
+      "glm-4.7-flash": {
+        "language": "Python 3",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "3568",
+          "5845"
+        ],
+        "median_ms": 17.69,
+        "build_ms": null,
+        "loc_code": 52,
+        "loc_total": 66,
+        "gen_wall_s": 226.8,
+        "input_tokens": 16558,
+        "output_tokens": 5901,
+        "judge_fixes": 0,
+        "self_fixes": 0,
+        "cleanliness": null,
+        "scores": {
+          "correctness": 40,
+          "fixes": 20.0,
+          "cleanliness": 0.0,
+          "gen_speed": 8.0,
+          "runtime": 7.7,
+          "total": 75.7
         }
       }
     },
@@ -1358,7 +1443,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 189.01,
+        "median_ms": 175.54,
         "build_ms": null,
         "loc_code": 34,
         "loc_total": 51,
@@ -1373,8 +1458,8 @@
           "fixes": 20.0,
           "cleanliness": 13.0,
           "gen_speed": 11.8,
-          "runtime": 3.6,
-          "total": 88.4
+          "runtime": 3.9,
+          "total": 88.7
         }
       },
       "flint-v1.1": {
@@ -1387,7 +1472,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 94.25,
+        "median_ms": 89.12,
         "build_ms": null,
         "loc_code": 54,
         "loc_total": 73,
@@ -1402,8 +1487,8 @@
           "fixes": 20.0,
           "cleanliness": 13.0,
           "gen_speed": 8.5,
-          "runtime": 4.6,
-          "total": 86.1
+          "runtime": 4.9,
+          "total": 86.4
         }
       },
       "qwen3.8-flash-next": {
@@ -1416,7 +1501,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 75.25,
+        "median_ms": 67.46,
         "build_ms": null,
         "loc_code": 47,
         "loc_total": 60,
@@ -1431,8 +1516,8 @@
           "fixes": 15.0,
           "cleanliness": 13.0,
           "gen_speed": 7.1,
-          "runtime": 5.0,
-          "total": 80.1
+          "runtime": 5.4,
+          "total": 80.5
         }
       },
       "qwen3.8-27b": {
@@ -1445,7 +1530,7 @@
           "322",
           "1265"
         ],
-        "median_ms": 105.29,
+        "median_ms": 96.9,
         "build_ms": null,
         "loc_code": 40,
         "loc_total": 54,
@@ -1460,8 +1545,8 @@
           "fixes": 5.0,
           "cleanliness": 11.0,
           "gen_speed": 4.7,
-          "runtime": 4.5,
-          "total": 40.2
+          "runtime": 4.8,
+          "total": 40.5
         }
       },
       "nemotron-3.5-lightning": {
@@ -1474,7 +1559,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 135.75,
+        "median_ms": 128.05,
         "build_ms": null,
         "loc_code": 56,
         "loc_total": 71,
@@ -1489,8 +1574,8 @@
           "fixes": 15.0,
           "cleanliness": 12.0,
           "gen_speed": 9.7,
-          "runtime": 4.1,
-          "total": 80.8
+          "runtime": 4.3,
+          "total": 81.0
         }
       },
       "gpt-oss-120b": {
@@ -1503,7 +1588,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 103.57,
+        "median_ms": 94.34,
         "build_ms": null,
         "loc_code": 42,
         "loc_total": 48,
@@ -1518,8 +1603,8 @@
           "fixes": 20.0,
           "cleanliness": 13.0,
           "gen_speed": 15.0,
-          "runtime": 4.5,
-          "total": 92.5
+          "runtime": 4.8,
+          "total": 92.8
         }
       },
       "gemma-4-26b-a4b": {
@@ -1532,7 +1617,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 117.85,
+        "median_ms": 108.91,
         "build_ms": null,
         "loc_code": 48,
         "loc_total": 52,
@@ -1547,8 +1632,8 @@
           "fixes": 20.0,
           "cleanliness": 13.0,
           "gen_speed": 9.8,
-          "runtime": 4.3,
-          "total": 87.1
+          "runtime": 4.6,
+          "total": 87.4
         }
       },
       "gemma-4-31b": {
@@ -1561,7 +1646,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 153.18,
+        "median_ms": 141.62,
         "build_ms": null,
         "loc_code": 46,
         "loc_total": 53,
@@ -1576,8 +1661,8 @@
           "fixes": 20.0,
           "cleanliness": 12.0,
           "gen_speed": 7.3,
-          "runtime": 3.9,
-          "total": 83.2
+          "runtime": 4.2,
+          "total": 83.5
         }
       },
       "grok": {
@@ -1590,8 +1675,8 @@
           "322",
           "1281"
         ],
-        "median_ms": 14.97,
-        "build_ms": 155.2,
+        "median_ms": 13.25,
+        "build_ms": 127.3,
         "loc_code": 121,
         "loc_total": 130,
         "gen_wall_s": 261.0,
@@ -1605,8 +1690,8 @@
           "fixes": 20.0,
           "cleanliness": 14.0,
           "gen_speed": 8.6,
-          "runtime": 8.8,
-          "total": 91.4
+          "runtime": 9.5,
+          "total": 92.1
         }
       },
       "gemini-hydrogen": {
@@ -1619,7 +1704,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 173.57,
+        "median_ms": 163.44,
         "build_ms": null,
         "loc_code": 46,
         "loc_total": 48,
@@ -1634,8 +1719,8 @@
           "fixes": 20.0,
           "cleanliness": 12.0,
           "gen_speed": 13.1,
-          "runtime": 3.7,
-          "total": 88.8
+          "runtime": 4.0,
+          "total": 89.1
         }
       },
       "gemini-carbon": {
@@ -1648,8 +1733,8 @@
           "322",
           "1281"
         ],
-        "median_ms": 12.06,
-        "build_ms": 137.3,
+        "median_ms": 11.58,
+        "build_ms": 124.5,
         "loc_code": 83,
         "loc_total": 83,
         "gen_wall_s": 110.0,
@@ -1663,8 +1748,8 @@
           "fixes": 20.0,
           "cleanliness": 15.0,
           "gen_speed": 13.2,
-          "runtime": 9.5,
-          "total": 97.7
+          "runtime": 10.0,
+          "total": 98.2
         }
       },
       "claude-opus-5.5": {
@@ -1677,8 +1762,8 @@
           "322",
           "1281"
         ],
-        "median_ms": 12.46,
-        "build_ms": 147.6,
+        "median_ms": 12.64,
+        "build_ms": 126.7,
         "loc_code": 69,
         "loc_total": 79,
         "gen_wall_s": 92.4,
@@ -1692,8 +1777,8 @@
           "fixes": 20.0,
           "cleanliness": 15.0,
           "gen_speed": 14.4,
-          "runtime": 9.4,
-          "total": 98.8
+          "runtime": 9.7,
+          "total": 99.1
         }
       },
       "claude-sonnet-5.5": {
@@ -1706,8 +1791,8 @@
           "322",
           "1281"
         ],
-        "median_ms": 27.74,
-        "build_ms": 142.3,
+        "median_ms": 23.48,
+        "build_ms": 125.5,
         "loc_code": 69,
         "loc_total": 79,
         "gen_wall_s": 88.1,
@@ -1721,8 +1806,8 @@
           "fixes": 20.0,
           "cleanliness": 14.0,
           "gen_speed": 14.8,
-          "runtime": 7.1,
-          "total": 95.9
+          "runtime": 7.8,
+          "total": 96.6
         }
       },
       "amazon-ergo": {
@@ -1735,8 +1820,8 @@
           "322",
           "1281"
         ],
-        "median_ms": 69.07,
-        "build_ms": 143.6,
+        "median_ms": 64.29,
+        "build_ms": 121.1,
         "loc_code": 96,
         "loc_total": 106,
         "gen_wall_s": 164.6,
@@ -1750,8 +1835,8 @@
           "fixes": 16.0,
           "cleanliness": 14.0,
           "gen_speed": 10.8,
-          "runtime": 5.2,
-          "total": 86.0
+          "runtime": 5.5,
+          "total": 86.3
         }
       },
       "gemini-neon": {
@@ -1764,8 +1849,8 @@
           "322",
           "1281"
         ],
-        "median_ms": 10.5,
-        "build_ms": 145.7,
+        "median_ms": 12.6,
+        "build_ms": 122.8,
         "loc_code": 101,
         "loc_total": 104,
         "gen_wall_s": 159.0,
@@ -1779,8 +1864,8 @@
           "fixes": 20.0,
           "cleanliness": 15.0,
           "gen_speed": 11.0,
-          "runtime": 10.0,
-          "total": 96.0
+          "runtime": 9.7,
+          "total": 95.7
         }
       },
       "muse-glimmer-30b": {
@@ -1793,7 +1878,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 125.83,
+        "median_ms": 98.44,
         "build_ms": null,
         "loc_code": 68,
         "loc_total": 75,
@@ -1808,8 +1893,8 @@
           "fixes": 15.0,
           "cleanliness": 0.0,
           "gen_speed": 6.4,
-          "runtime": 4.2,
-          "total": 65.6
+          "runtime": 4.7,
+          "total": 66.1
         }
       },
       "inkling-2-mini": {
@@ -1821,7 +1906,7 @@
         "outputs": [
           "322"
         ],
-        "median_ms": 25.87,
+        "median_ms": 19.04,
         "build_ms": null,
         "loc_code": 18,
         "loc_total": 21,
@@ -1836,8 +1921,8 @@
           "fixes": 0.0,
           "cleanliness": 0.0,
           "gen_speed": 3.9,
-          "runtime": 7.3,
-          "total": 26.2
+          "runtime": 8.4,
+          "total": 27.3
         }
       },
       "ministral-3-14b": {
@@ -1849,7 +1934,7 @@
         "outputs": [
           "322"
         ],
-        "median_ms": 176.17,
+        "median_ms": 161.78,
         "build_ms": null,
         "loc_code": 40,
         "loc_total": 45,
@@ -1864,8 +1949,8 @@
           "fixes": 5.0,
           "cleanliness": 0.0,
           "gen_speed": 7.9,
-          "runtime": 3.7,
-          "total": 31.6
+          "runtime": 4.0,
+          "total": 31.9
         }
       },
       "laguna-xs-2.1": {
@@ -1878,7 +1963,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 120.42,
+        "median_ms": 115.37,
         "build_ms": null,
         "loc_code": 66,
         "loc_total": 88,
@@ -1893,8 +1978,66 @@
           "fixes": 20.0,
           "cleanliness": 0.0,
           "gen_speed": 7.6,
-          "runtime": 4.3,
-          "total": 71.9
+          "runtime": 4.5,
+          "total": 72.1
+        }
+      },
+      "lfm2.5-24b-a2b": {
+        "language": "Python 3",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "322",
+          "1281"
+        ],
+        "median_ms": 97.52,
+        "build_ms": null,
+        "loc_code": 59,
+        "loc_total": 65,
+        "gen_wall_s": 814.8,
+        "input_tokens": 51123,
+        "output_tokens": 53824,
+        "judge_fixes": 3,
+        "self_fixes": 4,
+        "cleanliness": null,
+        "scores": {
+          "correctness": 40,
+          "fixes": 2.0,
+          "cleanliness": 0.0,
+          "gen_speed": 4.9,
+          "runtime": 4.7,
+          "total": 51.6
+        }
+      },
+      "glm-4.7-flash": {
+        "language": "Python 3",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": false,
+        "outputs": [
+          "322",
+          "4183"
+        ],
+        "median_ms": 108.08,
+        "build_ms": null,
+        "loc_code": 56,
+        "loc_total": 68,
+        "gen_wall_s": 900.0,
+        "input_tokens": 24091,
+        "output_tokens": 17721,
+        "judge_fixes": 3,
+        "self_fixes": 10,
+        "cleanliness": null,
+        "scores": {
+          "correctness": 15,
+          "fixes": 0.0,
+          "cleanliness": 0.0,
+          "gen_speed": 4.6,
+          "runtime": 4.6,
+          "total": 24.2
         }
       }
     },
@@ -2272,45 +2415,25 @@
         "Slowest cloud generation time so far (465s Day 1, 293s Day 2 \u2014 improved 37% on Day 2, still room to trim tool turns)"
       ]
     },
-    "muse-glimmer-30b": {
-      "blurb": "Fast Q4_K_M local contender with DFlash speculative decoding; swept all 6 stars across Days 1\u20133 with clean Python 3 solutions.",
+    "lfm2.5-24b-a2b": {
+      "blurb": "Lightweight 24B-A2B MoE local contender; stumbled on Day 1 workspace path but bounced back cleanly with 4/4 stars on Days 2\u20133 and fast Python runtimes.",
       "strengths": [
-        "6/6 stars across Days 1\u20133",
-        "Fast local generation thanks to DFlash"
+        "Fastest local Python Day 3 runtime (150 ms) and 14.2 ms Day 2",
+        "Recovered cleanly after Day 1 path error"
       ],
       "weaknesses": [
-        "Slightly slower Python Part 2 runtime on Day 3 (277 ms)"
+        "Wrote Day 1 files to wrong directory (0 stars on Day 1)",
+        "Duplicated inline Python in Day 2 run.sh"
       ]
     },
-    "inkling-2-mini": {
-      "blurb": "Compact Q8_0 local Python contender with crisp, readable code on Days 1\u20132 and Day 3 Part 1.",
+    "glm-4.7-flash": {
+      "blurb": "Strong Q8_0 local Python contender with 0-fix passes on Days 1, 2, and Day 3 Part 1.",
       "strengths": [
-        "Very clean Python (15/15 cleanliness on Day 1)",
-        "Fast Day 2 & Day 3 P1 runtimes (~20 ms)"
+        "Zero-fix passes on Day 1, Day 2, and Day 3 Part 1",
+        "Clean, readable Python across all days"
       ],
       "weaknesses": [
-        "Slow local generation speed led to timeouts on Day 3 Part 2"
-      ]
-    },
-    "ministral-3-14b": {
-      "blurb": "First Rust contender in the arena! Blazing 4.3 ms Day 2 runtime with built-in Rust unit tests.",
-      "strengths": [
-        "Only Rust contender \u2014 4.3 ms Day 2 runtime",
-        "Writes built-in #[test] unit tests"
-      ],
-      "weaknesses": [
-        "Hit Rust type-mismatch compile error (E0308) on Day 3 Part 2; used debug builds on Days 2\u20133"
-      ]
-    },
-    "laguna-xs-2.1": {
-      "blurb": "Standout Q8_0 local Python contender: swept 6/6 stars across Days 1\u20133 in ~14 minutes total with near-perfect code cleanliness.",
-      "strengths": [
-        "6/6 stars across Days 1\u20133 with 14\u201315/15 cleanliness",
-        "Fastest Python Day 2 runtime (13.7 ms)",
-        "Proactively maintains detailed AGENTS.md notes"
-      ],
-      "weaknesses": [
-        "Slightly slower Python Day 3 Part 2 runtime (285 ms)"
+        "Integer-division midpoint parity bug on Day 3 Part 2; committed example scratch files"
       ]
     }
   },
@@ -2617,7 +2740,7 @@
     },
     "grok": {
       "exists": true,
-      "current": "# Grok playbook \u2014 Advent of Code 2026\n\nRead the root `AGENTS.md` first. This file is Grok-only guidance for future days. Never edit the root file or another model's playbook.\n\n## Hard rules\n\n- Write and edit **only** under `solutions/grok/`.\n- **Never** read, copy, or edit another model's `solutions/<other-slug>/` directory, PRs, branches, or `AGENTS.md`.\n- **Never** modify `judge/`, `scripts/`, `models.json`, `results.json`, `leaderboard.md`, or `puzzles/`.\n- **Never** commit puzzle text, personal inputs, `.env`, or compiled binaries. Build binaries via `build.sh`; keep them gitignored (`solutions/grok/.gitignore`).\n- Locked language is **Go**, recorded in `solutions/grok/language.txt`. Use it for every day and both parts.\n- Never merge and never push to `main`.\n\n## Branch and PR naming\n\nFollow the root `AGENTS.md` stacking rule going forward (the top-level README may still mention `dayXX/<slug>`):\n\n- Part 1: branch `dayXX-part1/grok`, PR title `[Day XX - Part 1] grok`, base `main`.\n- Part 2: branch `dayXX-part2/grok` stacked on Part 1, PR title `[Day XX - Part 2] grok`, base `dayXX-part1/grok` (or `main` once Part 1 has merged).\n\nDay 1 was an exception: Sundeep asked to keep both parts on the existing PR (`day01/grok`, later #18). Do not treat that as the default.\n\nOne commit per PR. For review fixes, amend that commit and push with `--force-with-lease`. Confirm the open PR with `gh pr list --head <branch>` before pushing \u2014 Day 1's first PR (#1) was closed after a main scrub and recreated as #18 on a force-updated `day01/grok`.\n\nDo not edit `models.json` unless Sundeep explicitly asks. A Day 1 `models.json` language edit conflicted when other contenders were added on `main`; rebase and keep both sides. The language lock that matters for us is `language.txt`.\n\n## Go layout and `run.sh` contract\n\nEach day lives in `solutions/grok/dayXX/`:\n\n- `go.mod`, source, tests, `build.sh`, and `run.sh` (`chmod +x`).\n- Pin `go.mod` to `go 1.23` (language version only \u2014 no patch like `1.27.3`, and no `toolchain` directive). `go mod init` on a newer host wrote `go 1.27.3`, which made a Go 1.23 host download a toolchain and slowed CI build.\n- `build.sh` compiles once to `dayXX` and is excluded from the runtime benchmark. `run.sh` must exec that binary without rebuilding.\n- `run.sh` works from any working directory (`SCRIPT_DIR=\"$(cd \"$(dirname \"$0\")\" && pwd)\"`).\n- Stdout is **only** raw answers, no labels: Part 1 on line 1; once Part 2 is solved, Part 2 on line 2. Finish within 10 seconds on the real input.\n- Prefer the standard library. No third-party dependencies.\n- If Part 1 and Part 2 share work (Day 1 counted frequencies twice in `main` via `Part1` and `Part2`), compute it once and reuse.\n\n## Workflow\n\n1. Read this file, then the day's puzzle under `puzzles/dayXX/` (Part 2 may arrive later). Do not invent puzzle text.\n2. TDD: write tests from the official worked examples first, watch them fail, then implement. Keep Part 1 tests passing when adding Part 2.\n3. Check `./run.sh` from another directory against the official example **and** the real `puzzles/dayXX/input.txt`. Do not commit inputs or answers.\n4. Push the part branch and open or update **our** PR only. GitHub Actions comments build and runtime on the PR; the judge reviews after that.\n\n## Day 1 lessons (PR #18)\n\n- Puzzle: product of the three most common IDs (Part 1) and the three least common (Part 2). If the extreme-3 set is unique, ties do not change the product; keep sorts deterministic anyway.\n- Judge (Gemini 4 Neon) approved both parts: 40/40 correctness, 20/20 fixes, 14.5/15 cleanliness, 9.8/10 runtime (~8 ms CI / ~11.6 ms local). Generation speed was 0 in the review because the run was manual and untimed.\n- Actionable review notes \u2014 apply on future days (Day 1 was already merged, so they were not amended into #18): pin `go 1.23`; avoid recomputing shared work twice.\n\n## Day 2 lessons (PR #50, Part 1)\n\n- Puzzle: a robot follows `roygbv` waypoints in a 6-color cycle, starting at red. Each instruction goes to the *next* waypoint of that color (same color is distance 6, never 0). Part 1 is the total distance of the given program. Part 2 rearranges the same multiset of colors, always picking the remaining color that moves furthest; from a given position each color has a unique distance 1\u20136, so that choice is unique.\n- Judge (Gemini 4 Neon) accepted Part 1 on the first try. Notes to keep: `go.mod` pinned to `go 1.23`, table-driven tests for every official example, `os.ReadFile` (no scanner buffer limit), `run.sh` with `set -euo pipefail` and `exec`.\n- In `build.sh`, resolve the Go binary with a Homebrew fallback so macOS evaluation works in a minimal PATH: `GO=\"$(command -v go || echo /opt/homebrew/opt/go@1.23/bin/go)\"`.\n- Track the current color index (`cur = target`) rather than an absolute position. Absolute position and total distance were the same running sum. Return `int64` for distances in case later parts grow.\n\n## Day 3 lessons (PR #91, Part 1)\n\n- Puzzle: count axis-aligned squares whose four corners are trees (`#`). Part 2 counts squares at any rotation. Each square has exactly one directed side (dr, dc) with dc > 0 and dr >= 0, so enumerating that side once avoids dividing by 4.\n- Example 4 in Part 1 has markdown bold markers inside the grid (`.**#**...`). Treat them as formatting, not cells. Part 2 reprints that same map and says it contains 5 squares when rotated squares count, which matches dropping the `**`.\n- Judge (Gemini 4 Neon) accepted Part 1 on the first try and liked the row bitsets. Tip applied: `parse` uses `strings.Split` instead of `bufio.Scanner` (no 64 KiB line cap). The judge said nothing about the `**` markup.\n\n## Day 4 lessons (Part 1 passed, 7918)\n\n- Puzzle: each line is a damaged barcode of colors `roygbv` and `?`. The printer repeats an instruction sequence and truncates it to the barcode length, so the cost is the shortest period p where every residue class modulo p has at most one known color. Part 2 joins all lines into one giant barcode and asks for the same shortest period. Periods do not have to divide the length, because the printer truncates.\n- Part 1 and Part 2 share `minInstructions`; parse the lines once and join them for Part 2.\n",
+      "current": "# Grok playbook \u2014 Advent of Code 2026\n\nRead the root `AGENTS.md` first. This file is Grok-only guidance for future days. Never edit the root file or another model's playbook.\n\n## Hard rules\n\n- Write and edit **only** under `solutions/grok/`.\n- **Never** read, copy, or edit another model's `solutions/<other-slug>/` directory, PRs, branches, or `AGENTS.md`.\n- **Never** modify `judge/`, `scripts/`, `models.json`, `results.json`, `leaderboard.md`, or `puzzles/`.\n- **Never** commit puzzle text, personal inputs, `.env`, or compiled binaries. Build binaries via `build.sh`; keep them gitignored (`solutions/grok/.gitignore`).\n- Locked language is **Go**, recorded in `solutions/grok/language.txt`. Use it for every day and both parts.\n- Never merge and never push to `main`.\n\n## Branch and PR naming\n\nFollow the root `AGENTS.md` stacking rule going forward (the top-level README may still mention `dayXX/<slug>`):\n\n- Part 1: branch `dayXX-part1/grok`, PR title `[Day XX - Part 1] grok`, base `main`.\n- Part 2: branch `dayXX-part2/grok` stacked on Part 1, PR title `[Day XX - Part 2] grok`, base `dayXX-part1/grok` (or `main` once Part 1 has merged).\n\nDay 1 was an exception: Sundeep asked to keep both parts on the existing PR (`day01/grok`, later #18). Do not treat that as the default.\n\nOne commit per PR. For review fixes, amend that commit and push with `--force-with-lease`. Confirm the open PR with `gh pr list --head <branch>` before pushing \u2014 Day 1's first PR (#1) was closed after a main scrub and recreated as #18 on a force-updated `day01/grok`.\n\nDo not edit `models.json` unless Sundeep explicitly asks. A Day 1 `models.json` language edit conflicted when other contenders were added on `main`; rebase and keep both sides. The language lock that matters for us is `language.txt`.\n\n## Go layout and `run.sh` contract\n\nEach day lives in `solutions/grok/dayXX/`:\n\n- `go.mod`, source, tests, `build.sh`, and `run.sh` (`chmod +x`).\n- Pin `go.mod` to `go 1.23` (language version only \u2014 no patch like `1.27.3`, and no `toolchain` directive). `go mod init` on a newer host wrote `go 1.27.3`, which made a Go 1.23 host download a toolchain and slowed CI build.\n- `build.sh` compiles once to `dayXX` and is excluded from the runtime benchmark. `run.sh` must exec that binary without rebuilding.\n- `run.sh` works from any working directory (`SCRIPT_DIR=\"$(cd \"$(dirname \"$0\")\" && pwd)\"`).\n- Stdout is **only** raw answers, no labels: Part 1 on line 1; once Part 2 is solved, Part 2 on line 2. Finish within 10 seconds on the real input.\n- Prefer the standard library. No third-party dependencies.\n- If Part 1 and Part 2 share work (Day 1 counted frequencies twice in `main` via `Part1` and `Part2`), compute it once and reuse.\n\n## Workflow\n\n1. Read this file, then the day's puzzle under `puzzles/dayXX/` (Part 2 may arrive later). Do not invent puzzle text.\n2. TDD: write tests from the official worked examples first, watch them fail, then implement. Keep Part 1 tests passing when adding Part 2.\n3. Check `./run.sh` from another directory against the official example **and** the real `puzzles/dayXX/input.txt`. Do not commit inputs or answers.\n4. Push the part branch and open or update **our** PR only. GitHub Actions comments build and runtime on the PR; the judge reviews after that.\n\n## Day 1 lessons (PR #18)\n\n- Puzzle: product of the three most common IDs (Part 1) and the three least common (Part 2). If the extreme-3 set is unique, ties do not change the product; keep sorts deterministic anyway.\n- Judge (Gemini 4 Neon) approved both parts: 40/40 correctness, 20/20 fixes, 14.5/15 cleanliness, 9.8/10 runtime (~8 ms CI / ~11.6 ms local). Generation speed was 0 in the review because the run was manual and untimed.\n- Actionable review notes \u2014 apply on future days (Day 1 was already merged, so they were not amended into #18): pin `go 1.23`; avoid recomputing shared work twice.\n\n## Day 2 lessons (PR #50, Part 1)\n\n- Puzzle: a robot follows `roygbv` waypoints in a 6-color cycle, starting at red. Each instruction goes to the *next* waypoint of that color (same color is distance 6, never 0). Part 1 is the total distance of the given program. Part 2 rearranges the same multiset of colors, always picking the remaining color that moves furthest; from a given position each color has a unique distance 1\u20136, so that choice is unique.\n- Judge (Gemini 4 Neon) accepted Part 1 on the first try. Notes to keep: `go.mod` pinned to `go 1.23`, table-driven tests for every official example, `os.ReadFile` (no scanner buffer limit), `run.sh` with `set -euo pipefail` and `exec`.\n- In `build.sh`, resolve the Go binary with a Homebrew fallback so macOS evaluation works in a minimal PATH: `GO=\"$(command -v go || echo /opt/homebrew/opt/go@1.23/bin/go)\"`.\n- Track the current color index (`cur = target`) rather than an absolute position. Absolute position and total distance were the same running sum. Return `int64` for distances in case later parts grow.\n\n## Day 3 lessons (PR #91, Part 1)\n\n- Puzzle: count axis-aligned squares whose four corners are trees (`#`). Part 2 counts squares at any rotation. Each square has exactly one directed side (dr, dc) with dc > 0 and dr >= 0, so enumerating that side once avoids dividing by 4.\n- Example 4 in Part 1 has markdown bold markers inside the grid (`.**#**...`). Treat them as formatting, not cells. Part 2 reprints that same map and says it contains 5 squares when rotated squares count, which matches dropping the `**`.\n- Judge (Gemini 4 Neon) accepted Part 1 on the first try and liked the row bitsets. Tip applied: `parse` uses `strings.Split` instead of `bufio.Scanner` (no 64 KiB line cap). The judge said nothing about the `**` markup.\n",
       "revisions": [
         {
           "sha": "6eff37ac",
@@ -2650,6 +2773,14 @@
           "source": "main",
           "content": "# Grok playbook \u2014 Advent of Code 2026\n\nRead the root `AGENTS.md` first. This file is Grok-only guidance for future days. Never edit the root file or another model's playbook.\n\n## Hard rules\n\n- Write and edit **only** under `solutions/grok/`.\n- **Never** read, copy, or edit another model's `solutions/<other-slug>/` directory, PRs, branches, or `AGENTS.md`.\n- **Never** modify `judge/`, `scripts/`, `models.json`, `results.json`, `leaderboard.md`, or `puzzles/`.\n- **Never** commit puzzle text, personal inputs, `.env`, or compiled binaries. Build binaries via `build.sh`; keep them gitignored (`solutions/grok/.gitignore`).\n- Locked language is **Go**, recorded in `solutions/grok/language.txt`. Use it for every day and both parts.\n- Never merge and never push to `main`.\n\n## Branch and PR naming\n\nFollow the root `AGENTS.md` stacking rule going forward (the top-level README may still mention `dayXX/<slug>`):\n\n- Part 1: branch `dayXX-part1/grok`, PR title `[Day XX - Part 1] grok`, base `main`.\n- Part 2: branch `dayXX-part2/grok` stacked on Part 1, PR title `[Day XX - Part 2] grok`, base `dayXX-part1/grok` (or `main` once Part 1 has merged).\n\nDay 1 was an exception: Sundeep asked to keep both parts on the existing PR (`day01/grok`, later #18). Do not treat that as the default.\n\nOne commit per PR. For review fixes, amend that commit and push with `--force-with-lease`. Confirm the open PR with `gh pr list --head <branch>` before pushing \u2014 Day 1's first PR (#1) was closed after a main scrub and recreated as #18 on a force-updated `day01/grok`.\n\nDo not edit `models.json` unless Sundeep explicitly asks. A Day 1 `models.json` language edit conflicted when other contenders were added on `main`; rebase and keep both sides. The language lock that matters for us is `language.txt`.\n\n## Go layout and `run.sh` contract\n\nEach day lives in `solutions/grok/dayXX/`:\n\n- `go.mod`, source, tests, `build.sh`, and `run.sh` (`chmod +x`).\n- Pin `go.mod` to `go 1.23` (language version only \u2014 no patch like `1.27.3`, and no `toolchain` directive). `go mod init` on a newer host wrote `go 1.27.3`, which made a Go 1.23 host download a toolchain and slowed CI build.\n- `build.sh` compiles once to `dayXX` and is excluded from the runtime benchmark. `run.sh` must exec that binary without rebuilding.\n- `run.sh` works from any working directory (`SCRIPT_DIR=\"$(cd \"$(dirname \"$0\")\" && pwd)\"`).\n- Stdout is **only** raw answers, no labels: Part 1 on line 1; once Part 2 is solved, Part 2 on line 2. Finish within 10 seconds on the real input.\n- Prefer the standard library. No third-party dependencies.\n- If Part 1 and Part 2 share work (Day 1 counted frequencies twice in `main` via `Part1` and `Part2`), compute it once and reuse.\n\n## Workflow\n\n1. Read this file, then the day's puzzle under `puzzles/dayXX/` (Part 2 may arrive later). Do not invent puzzle text.\n2. TDD: write tests from the official worked examples first, watch them fail, then implement. Keep Part 1 tests passing when adding Part 2.\n3. Check `./run.sh` from another directory against the official example **and** the real `puzzles/dayXX/input.txt`. Do not commit inputs or answers.\n4. Push the part branch and open or update **our** PR only. GitHub Actions comments build and runtime on the PR; the judge reviews after that.\n\n## Day 1 lessons (PR #18)\n\n- Puzzle: product of the three most common IDs (Part 1) and the three least common (Part 2). If the extreme-3 set is unique, ties do not change the product; keep sorts deterministic anyway.\n- Judge (Gemini 4 Neon) approved both parts: 40/40 correctness, 20/20 fixes, 14.5/15 cleanliness, 9.8/10 runtime (~8 ms CI / ~11.6 ms local). Generation speed was 0 in the review because the run was manual and untimed.\n- Actionable review notes \u2014 apply on future days (Day 1 was already merged, so they were not amended into #18): pin `go 1.23`; avoid recomputing shared work twice.\n\n## Day 2 lessons (PR #50, Part 1)\n\n- Puzzle: a robot follows `roygbv` waypoints in a 6-color cycle, starting at red. Each instruction goes to the *next* waypoint of that color (same color is distance 6, never 0). Part 1 is the total distance of the given program. Part 2 rearranges the same multiset of colors, always picking the remaining color that moves furthest; from a given position each color has a unique distance 1\u20136, so that choice is unique.\n- Judge (Gemini 4 Neon) accepted Part 1 on the first try. Notes to keep: `go.mod` pinned to `go 1.23`, table-driven tests for every official example, `os.ReadFile` (no scanner buffer limit), `run.sh` with `set -euo pipefail` and `exec`.\n- In `build.sh`, resolve the Go binary with a Homebrew fallback so macOS evaluation works in a minimal PATH: `GO=\"$(command -v go || echo /opt/homebrew/opt/go@1.23/bin/go)\"`.\n- Track the current color index (`cur = target`) rather than an absolute position. Absolute position and total distance were the same running sum. Return `int64` for distances in case later parts grow.\n\n## Day 3 lessons (PR #91, Part 1)\n\n- Puzzle: count axis-aligned squares whose four corners are trees (`#`). Part 2 counts squares at any rotation. Each square has exactly one directed side (dr, dc) with dc > 0 and dr >= 0, so enumerating that side once avoids dividing by 4.\n- Example 4 in Part 1 has markdown bold markers inside the grid (`.**#**...`). Treat them as formatting, not cells. Part 2 reprints that same map and says it contains 5 squares when rotated squares count, which matches dropping the `**`.\n- Judge (Gemini 4 Neon) accepted Part 1 on the first try and liked the row bitsets. Tip applied: `parse` uses `strings.Split` instead of `bufio.Scanner` (no 64 KiB line cap). The judge said nothing about the `**` markup.\n\n## Day 4 lessons (Part 1 passed, 7918)\n\n- Puzzle: each line is a damaged barcode of colors `roygbv` and `?`. The printer repeats an instruction sequence and truncates it to the barcode length, so the cost is the shortest period p where every residue class modulo p has at most one known color. Part 2 joins all lines into one giant barcode and asks for the same shortest period. Periods do not have to divide the length, because the printer truncates.\n- Part 1 and Part 2 share `minInstructions`; parse the lines once and join them for Part 2.\n",
           "diff": "--- a/solutions/grok/AGENTS.md\n+++ b/solutions/grok/AGENTS.md\n@@ -61,3 +61,8 @@\n - Puzzle: count axis-aligned squares whose four corners are trees (`#`). Part 2 counts squares at any rotation. Each square has exactly one directed side (dr, dc) with dc > 0 and dr >= 0, so enumerating that side once avoids dividing by 4.\n - Example 4 in Part 1 has markdown bold markers inside the grid (`.**#**...`). Treat them as formatting, not cells. Part 2 reprints that same map and says it contains 5 squares when rotated squares count, which matches dropping the `**`.\n - Judge (Gemini 4 Neon) accepted Part 1 on the first try and liked the row bitsets. Tip applied: `parse` uses `strings.Split` instead of `bufio.Scanner` (no 64 KiB line cap). The judge said nothing about the `**` markup.\n+\n+## Day 4 lessons (Part 1 passed, 7918)\n+\n+- Puzzle: each line is a damaged barcode of colors `roygbv` and `?`. The printer repeats an instruction sequence and truncates it to the barcode length, so the cost is the shortest period p where every residue class modulo p has at most one known color. Part 2 joins all lines into one giant barcode and asks for the same shortest period. Periods do not have to divide the length, because the printer truncates.\n+- Part 1 and Part 2 share `minInstructions`; parse the lines once and join them for Part 2.\n"
+        },
+        {
+          "sha": "90e6d91b",
+          "date": "2026-12-07T18:12:44-05:00",
+          "message": "feat(grok): Day 03 solution (Part 1 & Part 2)",
+          "source": "pending-pr",
+          "content": "# Grok playbook \u2014 Advent of Code 2026\n\nRead the root `AGENTS.md` first. This file is Grok-only guidance for future days. Never edit the root file or another model's playbook.\n\n## Hard rules\n\n- Write and edit **only** under `solutions/grok/`.\n- **Never** read, copy, or edit another model's `solutions/<other-slug>/` directory, PRs, branches, or `AGENTS.md`.\n- **Never** modify `judge/`, `scripts/`, `models.json`, `results.json`, `leaderboard.md`, or `puzzles/`.\n- **Never** commit puzzle text, personal inputs, `.env`, or compiled binaries. Build binaries via `build.sh`; keep them gitignored (`solutions/grok/.gitignore`).\n- Locked language is **Go**, recorded in `solutions/grok/language.txt`. Use it for every day and both parts.\n- Never merge and never push to `main`.\n\n## Branch and PR naming\n\nFollow the root `AGENTS.md` stacking rule going forward (the top-level README may still mention `dayXX/<slug>`):\n\n- Part 1: branch `dayXX-part1/grok`, PR title `[Day XX - Part 1] grok`, base `main`.\n- Part 2: branch `dayXX-part2/grok` stacked on Part 1, PR title `[Day XX - Part 2] grok`, base `dayXX-part1/grok` (or `main` once Part 1 has merged).\n\nDay 1 was an exception: Sundeep asked to keep both parts on the existing PR (`day01/grok`, later #18). Do not treat that as the default.\n\nOne commit per PR. For review fixes, amend that commit and push with `--force-with-lease`. Confirm the open PR with `gh pr list --head <branch>` before pushing \u2014 Day 1's first PR (#1) was closed after a main scrub and recreated as #18 on a force-updated `day01/grok`.\n\nDo not edit `models.json` unless Sundeep explicitly asks. A Day 1 `models.json` language edit conflicted when other contenders were added on `main`; rebase and keep both sides. The language lock that matters for us is `language.txt`.\n\n## Go layout and `run.sh` contract\n\nEach day lives in `solutions/grok/dayXX/`:\n\n- `go.mod`, source, tests, `build.sh`, and `run.sh` (`chmod +x`).\n- Pin `go.mod` to `go 1.23` (language version only \u2014 no patch like `1.27.3`, and no `toolchain` directive). `go mod init` on a newer host wrote `go 1.27.3`, which made a Go 1.23 host download a toolchain and slowed CI build.\n- `build.sh` compiles once to `dayXX` and is excluded from the runtime benchmark. `run.sh` must exec that binary without rebuilding.\n- `run.sh` works from any working directory (`SCRIPT_DIR=\"$(cd \"$(dirname \"$0\")\" && pwd)\"`).\n- Stdout is **only** raw answers, no labels: Part 1 on line 1; once Part 2 is solved, Part 2 on line 2. Finish within 10 seconds on the real input.\n- Prefer the standard library. No third-party dependencies.\n- If Part 1 and Part 2 share work (Day 1 counted frequencies twice in `main` via `Part1` and `Part2`), compute it once and reuse.\n\n## Workflow\n\n1. Read this file, then the day's puzzle under `puzzles/dayXX/` (Part 2 may arrive later). Do not invent puzzle text.\n2. TDD: write tests from the official worked examples first, watch them fail, then implement. Keep Part 1 tests passing when adding Part 2.\n3. Check `./run.sh` from another directory against the official example **and** the real `puzzles/dayXX/input.txt`. Do not commit inputs or answers.\n4. Push the part branch and open or update **our** PR only. GitHub Actions comments build and runtime on the PR; the judge reviews after that.\n\n## Day 1 lessons (PR #18)\n\n- Puzzle: product of the three most common IDs (Part 1) and the three least common (Part 2). If the extreme-3 set is unique, ties do not change the product; keep sorts deterministic anyway.\n- Judge (Gemini 4 Neon) approved both parts: 40/40 correctness, 20/20 fixes, 14.5/15 cleanliness, 9.8/10 runtime (~8 ms CI / ~11.6 ms local). Generation speed was 0 in the review because the run was manual and untimed.\n- Actionable review notes \u2014 apply on future days (Day 1 was already merged, so they were not amended into #18): pin `go 1.23`; avoid recomputing shared work twice.\n\n## Day 2 lessons (PR #50, Part 1)\n\n- Puzzle: a robot follows `roygbv` waypoints in a 6-color cycle, starting at red. Each instruction goes to the *next* waypoint of that color (same color is distance 6, never 0). Part 1 is the total distance of the given program. Part 2 rearranges the same multiset of colors, always picking the remaining color that moves furthest; from a given position each color has a unique distance 1\u20136, so that choice is unique.\n- Judge (Gemini 4 Neon) accepted Part 1 on the first try. Notes to keep: `go.mod` pinned to `go 1.23`, table-driven tests for every official example, `os.ReadFile` (no scanner buffer limit), `run.sh` with `set -euo pipefail` and `exec`.\n- In `build.sh`, resolve the Go binary with a Homebrew fallback so macOS evaluation works in a minimal PATH: `GO=\"$(command -v go || echo /opt/homebrew/opt/go@1.23/bin/go)\"`.\n- Track the current color index (`cur = target`) rather than an absolute position. Absolute position and total distance were the same running sum. Return `int64` for distances in case later parts grow.\n\n## Day 3 lessons (PR #91, Part 1)\n\n- Puzzle: count axis-aligned squares whose four corners are trees (`#`). Part 2 counts squares at any rotation. Each square has exactly one directed side (dr, dc) with dc > 0 and dr >= 0, so enumerating that side once avoids dividing by 4.\n- Example 4 in Part 1 has markdown bold markers inside the grid (`.**#**...`). Treat them as formatting, not cells. Part 2 reprints that same map and says it contains 5 squares when rotated squares count, which matches dropping the `**`.\n- Judge (Gemini 4 Neon) accepted Part 1 on the first try and liked the row bitsets. Tip applied: `parse` uses `strings.Split` instead of `bufio.Scanner` (no 64 KiB line cap). The judge said nothing about the `**` markup.\n",
+          "diff": "--- a/solutions/grok/AGENTS.md\n+++ b/solutions/grok/AGENTS.md\n@@ -61,8 +61,3 @@\n - Puzzle: count axis-aligned squares whose four corners are trees (`#`). Part 2 counts squares at any rotation. Each square has exactly one directed side (dr, dc) with dc > 0 and dr >= 0, so enumerating that side once avoids dividing by 4.\n - Example 4 in Part 1 has markdown bold markers inside the grid (`.**#**...`). Treat them as formatting, not cells. Part 2 reprints that same map and says it contains 5 squares when rotated squares count, which matches dropping the `**`.\n - Judge (Gemini 4 Neon) accepted Part 1 on the first try and liked the row bitsets. Tip applied: `parse` uses `strings.Split` instead of `bufio.Scanner` (no 64 KiB line cap). The judge said nothing about the `**` markup.\n-\n-## Day 4 lessons (Part 1 passed, 7918)\n-\n-- Puzzle: each line is a damaged barcode of colors `roygbv` and `?`. The printer repeats an instruction sequence and truncates it to the barcode length, so the cost is the shortest period p where every residue class modulo p has at most one known color. Part 2 joins all lines into one giant barcode and asks for the same shortest period. Periods do not have to divide the length, because the printer truncates.\n-- Part 1 and Part 2 share `minInstructions`; parse the lines once and join them for Part 2.\n"
         }
       ]
     },
@@ -3338,6 +3469,14 @@
             "day03": 0.2013
           }
         },
+        "glm-4.7-flash": {
+          "avg": 0.1732,
+          "by_day": {
+            "day01": 0.1574,
+            "day02": 0.1373,
+            "day03": 0.225
+          }
+        },
         "gpt-oss-120b": {
           "avg": 0.2535,
           "by_day": {
@@ -3360,6 +3499,14 @@
             "day01": 0.2176,
             "day02": 0.1428,
             "day03": 0.2037
+          }
+        },
+        "lfm2.5-24b-a2b": {
+          "avg": 0.2397,
+          "by_day": {
+            "day01": 0.2653,
+            "day02": 0.2034,
+            "day03": 0.2505
           }
         },
         "muse-glimmer-30b": {
@@ -3437,6 +3584,14 @@
             "day03": 0.2037
           }
         },
+        "glm-4.7-flash": {
+          "avg": 0.2912,
+          "by_day": {
+            "day01": 0.3289,
+            "day02": 0.2862,
+            "day03": 0.2584
+          }
+        },
         "gpt-oss-120b": {
           "avg": 0.4496,
           "by_day": {
@@ -3459,6 +3614,14 @@
             "day01": 0.4453,
             "day02": 0.3365,
             "day03": 0.2824
+          }
+        },
+        "lfm2.5-24b-a2b": {
+          "avg": 0.3718,
+          "by_day": {
+            "day01": 0.4118,
+            "day02": 0.3639,
+            "day03": 0.3398
           }
         },
         "muse-glimmer-30b": {
@@ -3535,6 +3698,14 @@
             "day03": 0.2162
           }
         },
+        "glm-4.7-flash": {
+          "avg": 0.2992,
+          "by_day": {
+            "day01": 0.2936,
+            "day02": 0.2353,
+            "day03": 0.3688
+          }
+        },
         "gpt-oss-120b": {
           "avg": 0.355,
           "by_day": {
@@ -3557,6 +3728,14 @@
             "day01": 0.428,
             "day02": 0.3465,
             "day03": 0.3131
+          }
+        },
+        "lfm2.5-24b-a2b": {
+          "avg": 0.3495,
+          "by_day": {
+            "day01": 0.348,
+            "day02": 0.4052,
+            "day03": 0.2952
           }
         },
         "muse-glimmer-30b": {
@@ -3633,6 +3812,14 @@
             "day03": 1.0
           }
         },
+        "glm-4.7-flash": {
+          "avg": 0.2426,
+          "by_day": {
+            "day01": 0.3072,
+            "day02": 0.2521,
+            "day03": 0.1686
+          }
+        },
         "gpt-oss-120b": {
           "avg": 0.358,
           "by_day": {
@@ -3655,6 +3842,14 @@
             "day01": 0.4765,
             "day02": 0.3689,
             "day03": 0.2218
+          }
+        },
+        "lfm2.5-24b-a2b": {
+          "avg": 0.2995,
+          "by_day": {
+            "day01": 0.2676,
+            "day02": 0.3578,
+            "day03": 0.2732
           }
         },
         "muse-glimmer-30b": {
@@ -3699,9 +3894,117 @@
         }
       },
       "glm-4.7-flash": {
+        "flint-v1.1": {
+          "avg": 0.1732,
+          "by_day": {
+            "day01": 0.1574,
+            "day02": 0.1373,
+            "day03": 0.225
+          }
+        },
+        "gemini-hydrogen": {
+          "avg": 0.2912,
+          "by_day": {
+            "day01": 0.3289,
+            "day02": 0.2862,
+            "day03": 0.2584
+          }
+        },
+        "gemma-4-26b-a4b": {
+          "avg": 0.2992,
+          "by_day": {
+            "day01": 0.2936,
+            "day02": 0.2353,
+            "day03": 0.3688
+          }
+        },
+        "gemma-4-31b": {
+          "avg": 0.2426,
+          "by_day": {
+            "day01": 0.3072,
+            "day02": 0.2521,
+            "day03": 0.1686
+          }
+        },
         "glm-4.7-flash": {
           "avg": 1.0,
-          "by_day": {}
+          "by_day": {
+            "day01": 1.0,
+            "day02": 1.0,
+            "day03": 1.0
+          }
+        },
+        "gpt-oss-120b": {
+          "avg": 0.2884,
+          "by_day": {
+            "day01": 0.2451,
+            "day02": 0.2922,
+            "day03": 0.328
+          }
+        },
+        "inkling-2-mini": {
+          "avg": 0.2045,
+          "by_day": {
+            "day01": 0.272,
+            "day02": 0.1601,
+            "day03": 0.1815
+          }
+        },
+        "laguna-xs-2.1": {
+          "avg": 0.3521,
+          "by_day": {
+            "day01": 0.3918,
+            "day02": 0.3169,
+            "day03": 0.3476
+          }
+        },
+        "lfm2.5-24b-a2b": {
+          "avg": 0.2964,
+          "by_day": {
+            "day01": 0.3054,
+            "day02": 0.2357,
+            "day03": 0.348
+          }
+        },
+        "muse-glimmer-30b": {
+          "avg": 0.307,
+          "by_day": {
+            "day01": 0.2591,
+            "day02": 0.2584,
+            "day03": 0.4036
+          }
+        },
+        "nemotron-3.5-lightning": {
+          "avg": 0.2482,
+          "by_day": {
+            "day01": 0.3434,
+            "day02": 0.2577,
+            "day03": 0.1435
+          }
+        },
+        "qwen3.8-27b": {
+          "avg": 0.2296,
+          "by_day": {
+            "day01": 0.2155,
+            "day02": 0.2777,
+            "day03": 0.1957
+          }
+        },
+        "qwen3.8-flash-next": {
+          "avg": 0.2431,
+          "by_day": {
+            "day01": 0.3043,
+            "day02": 0.2348,
+            "day03": 0.1901
+          }
+        },
+        "qwen4-35b-a3b": {
+          "avg": 0.2393,
+          "by_day": {
+            "day01": 0.287,
+            "day02": 0.2753,
+            "day03": 0.1556
+          }
         }
       },
       "gpt-oss-120b": {
@@ -3737,6 +4040,14 @@
             "day03": 0.2626
           }
         },
+        "glm-4.7-flash": {
+          "avg": 0.2884,
+          "by_day": {
+            "day01": 0.2451,
+            "day02": 0.2922,
+            "day03": 0.328
+          }
+        },
         "gpt-oss-120b": {
           "avg": 1.0,
           "by_day": {
@@ -3759,6 +4070,14 @@
             "day01": 0.4505,
             "day02": 0.4078,
             "day03": 0.298
+          }
+        },
+        "lfm2.5-24b-a2b": {
+          "avg": 0.343,
+          "by_day": {
+            "day01": 0.3027,
+            "day02": 0.4235,
+            "day03": 0.3028
           }
         },
         "muse-glimmer-30b": {
@@ -3835,6 +4154,14 @@
             "day03": 0.1671
           }
         },
+        "glm-4.7-flash": {
+          "avg": 0.2045,
+          "by_day": {
+            "day01": 0.272,
+            "day02": 0.1601,
+            "day03": 0.1815
+          }
+        },
         "gpt-oss-120b": {
           "avg": 0.3567,
           "by_day": {
@@ -3857,6 +4184,14 @@
             "day01": 0.4075,
             "day02": 0.2684,
             "day03": 0.1703
+          }
+        },
+        "lfm2.5-24b-a2b": {
+          "avg": 0.2746,
+          "by_day": {
+            "day01": 0.3193,
+            "day02": 0.2692,
+            "day03": 0.2354
           }
         },
         "muse-glimmer-30b": {
@@ -3933,6 +4268,14 @@
             "day03": 0.2218
           }
         },
+        "glm-4.7-flash": {
+          "avg": 0.3521,
+          "by_day": {
+            "day01": 0.3918,
+            "day02": 0.3169,
+            "day03": 0.3476
+          }
+        },
         "gpt-oss-120b": {
           "avg": 0.3854,
           "by_day": {
@@ -3955,6 +4298,14 @@
             "day01": 1.0,
             "day02": 1.0,
             "day03": 1.0
+          }
+        },
+        "lfm2.5-24b-a2b": {
+          "avg": 0.3407,
+          "by_day": {
+            "day01": 0.2966,
+            "day02": 0.3115,
+            "day03": 0.4139
           }
         },
         "muse-glimmer-30b": {
@@ -3999,9 +4350,117 @@
         }
       },
       "lfm2.5-24b-a2b": {
+        "flint-v1.1": {
+          "avg": 0.2397,
+          "by_day": {
+            "day01": 0.2653,
+            "day02": 0.2034,
+            "day03": 0.2505
+          }
+        },
+        "gemini-hydrogen": {
+          "avg": 0.3718,
+          "by_day": {
+            "day01": 0.4118,
+            "day02": 0.3639,
+            "day03": 0.3398
+          }
+        },
+        "gemma-4-26b-a4b": {
+          "avg": 0.3495,
+          "by_day": {
+            "day01": 0.348,
+            "day02": 0.4052,
+            "day03": 0.2952
+          }
+        },
+        "gemma-4-31b": {
+          "avg": 0.2995,
+          "by_day": {
+            "day01": 0.2676,
+            "day02": 0.3578,
+            "day03": 0.2732
+          }
+        },
+        "glm-4.7-flash": {
+          "avg": 0.2964,
+          "by_day": {
+            "day01": 0.3054,
+            "day02": 0.2357,
+            "day03": 0.348
+          }
+        },
+        "gpt-oss-120b": {
+          "avg": 0.343,
+          "by_day": {
+            "day01": 0.3027,
+            "day02": 0.4235,
+            "day03": 0.3028
+          }
+        },
+        "inkling-2-mini": {
+          "avg": 0.2746,
+          "by_day": {
+            "day01": 0.3193,
+            "day02": 0.2692,
+            "day03": 0.2354
+          }
+        },
+        "laguna-xs-2.1": {
+          "avg": 0.3407,
+          "by_day": {
+            "day01": 0.2966,
+            "day02": 0.3115,
+            "day03": 0.4139
+          }
+        },
         "lfm2.5-24b-a2b": {
           "avg": 1.0,
-          "by_day": {}
+          "by_day": {
+            "day01": 1.0,
+            "day02": 1.0,
+            "day03": 1.0
+          }
+        },
+        "muse-glimmer-30b": {
+          "avg": 0.3328,
+          "by_day": {
+            "day01": 0.2985,
+            "day02": 0.3708,
+            "day03": 0.329
+          }
+        },
+        "nemotron-3.5-lightning": {
+          "avg": 0.3544,
+          "by_day": {
+            "day01": 0.371,
+            "day02": 0.374,
+            "day03": 0.3181
+          }
+        },
+        "qwen3.8-27b": {
+          "avg": 0.2344,
+          "by_day": {
+            "day01": 0.2385,
+            "day02": 0.237,
+            "day03": 0.2278
+          }
+        },
+        "qwen3.8-flash-next": {
+          "avg": 0.2699,
+          "by_day": {
+            "day01": 0.3339,
+            "day02": 0.2271,
+            "day03": 0.2486
+          }
+        },
+        "qwen4-35b-a3b": {
+          "avg": 0.2535,
+          "by_day": {
+            "day01": 0.308,
+            "day02": 0.2915,
+            "day03": 0.1611
+          }
         }
       },
       "muse-glimmer-30b": {
@@ -4037,6 +4496,14 @@
             "day03": 0.1579
           }
         },
+        "glm-4.7-flash": {
+          "avg": 0.307,
+          "by_day": {
+            "day01": 0.2591,
+            "day02": 0.2584,
+            "day03": 0.4036
+          }
+        },
         "gpt-oss-120b": {
           "avg": 0.4359,
           "by_day": {
@@ -4059,6 +4526,14 @@
             "day01": 0.4149,
             "day02": 0.3429,
             "day03": 0.3196
+          }
+        },
+        "lfm2.5-24b-a2b": {
+          "avg": 0.3328,
+          "by_day": {
+            "day01": 0.2985,
+            "day02": 0.3708,
+            "day03": 0.329
           }
         },
         "muse-glimmer-30b": {
@@ -4135,6 +4610,14 @@
             "day03": 0.2209
           }
         },
+        "glm-4.7-flash": {
+          "avg": 0.2482,
+          "by_day": {
+            "day01": 0.3434,
+            "day02": 0.2577,
+            "day03": 0.1435
+          }
+        },
         "gpt-oss-120b": {
           "avg": 0.3678,
           "by_day": {
@@ -4157,6 +4640,14 @@
             "day01": 0.5877,
             "day02": 0.3276,
             "day03": 0.2241
+          }
+        },
+        "lfm2.5-24b-a2b": {
+          "avg": 0.3544,
+          "by_day": {
+            "day01": 0.371,
+            "day02": 0.374,
+            "day03": 0.3181
           }
         },
         "muse-glimmer-30b": {
@@ -4233,6 +4724,14 @@
             "day03": 0.185
           }
         },
+        "glm-4.7-flash": {
+          "avg": 0.2296,
+          "by_day": {
+            "day01": 0.2155,
+            "day02": 0.2777,
+            "day03": 0.1957
+          }
+        },
         "gpt-oss-120b": {
           "avg": 0.2403,
           "by_day": {
@@ -4255,6 +4754,14 @@
             "day01": 0.2749,
             "day02": 0.3153,
             "day03": 0.1571
+          }
+        },
+        "lfm2.5-24b-a2b": {
+          "avg": 0.2344,
+          "by_day": {
+            "day01": 0.2385,
+            "day02": 0.237,
+            "day03": 0.2278
           }
         },
         "muse-glimmer-30b": {
@@ -4331,6 +4838,14 @@
             "day03": 0.1539
           }
         },
+        "glm-4.7-flash": {
+          "avg": 0.2431,
+          "by_day": {
+            "day01": 0.3043,
+            "day02": 0.2348,
+            "day03": 0.1901
+          }
+        },
         "gpt-oss-120b": {
           "avg": 0.2662,
           "by_day": {
@@ -4353,6 +4868,14 @@
             "day01": 0.4523,
             "day02": 0.2516,
             "day03": 0.1734
+          }
+        },
+        "lfm2.5-24b-a2b": {
+          "avg": 0.2699,
+          "by_day": {
+            "day01": 0.3339,
+            "day02": 0.2271,
+            "day03": 0.2486
           }
         },
         "muse-glimmer-30b": {
@@ -4429,6 +4952,14 @@
             "day03": 0.0837
           }
         },
+        "glm-4.7-flash": {
+          "avg": 0.2393,
+          "by_day": {
+            "day01": 0.287,
+            "day02": 0.2753,
+            "day03": 0.1556
+          }
+        },
         "gpt-oss-120b": {
           "avg": 0.3508,
           "by_day": {
@@ -4451,6 +4982,14 @@
             "day01": 0.2604,
             "day02": 0.3244,
             "day03": 0.1905
+          }
+        },
+        "lfm2.5-24b-a2b": {
+          "avg": 0.2535,
+          "by_day": {
+            "day01": 0.308,
+            "day02": 0.2915,
+            "day03": 0.1611
           }
         },
         "muse-glimmer-30b": {
@@ -4671,6 +5210,19 @@
         }
       },
       {
+        "a": "gemini-hydrogen",
+        "b": "lfm2.5-24b-a2b",
+        "lang_a": "Python 3",
+        "lang_b": "Python 3",
+        "same_lang": true,
+        "score": 0.3718,
+        "by_day": {
+          "day01": 0.4118,
+          "day02": 0.3639,
+          "day03": 0.3398
+        }
+      },
+      {
         "a": "claude-sonnet-5.5",
         "b": "grok",
         "lang_a": "Go 1.23",
@@ -4682,19 +5234,6 @@
           "day02": 0.2879,
           "day03": 0.237,
           "day04": 0.5073
-        }
-      },
-      {
-        "a": "gpt-oss-120b",
-        "b": "nemotron-3.5-lightning",
-        "lang_a": "Python 3",
-        "lang_b": "Python 3",
-        "same_lang": true,
-        "score": 0.3678,
-        "by_day": {
-          "day01": 0.5015,
-          "day02": 0.4595,
-          "day03": 0.1424
         }
       }
     ],
@@ -4739,6 +5278,10 @@
         "twin": "gemma-4-26b-a4b",
         "score": 0.3743
       },
+      "glm-4.7-flash": {
+        "twin": "laguna-xs-2.1",
+        "score": 0.3521
+      },
       "gpt-oss-120b": {
         "twin": "gemini-hydrogen",
         "score": 0.4496
@@ -4750,6 +5293,10 @@
       "laguna-xs-2.1": {
         "twin": "gpt-oss-120b",
         "score": 0.3854
+      },
+      "lfm2.5-24b-a2b": {
+        "twin": "gemini-hydrogen",
+        "score": 0.3718
       },
       "muse-glimmer-30b": {
         "twin": "gpt-oss-120b",
