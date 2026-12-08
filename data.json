@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:59:36.093886+00:00",
+  "generated_at": "2026-12-08T01:27:26.042021+00:00",
   "year": 2026,
   "models": [
     {
@@ -223,7 +223,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 17.61,
+        "median_ms": 22.23,
         "build_ms": null,
         "loc_code": 15,
         "loc_total": 18,
@@ -252,7 +252,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 17.21,
+        "median_ms": 22.43,
         "build_ms": null,
         "loc_code": 26,
         "loc_total": 37,
@@ -281,7 +281,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 17.74,
+        "median_ms": 23.19,
         "build_ms": null,
         "loc_code": 13,
         "loc_total": 18,
@@ -296,8 +296,8 @@
           "fixes": 20.0,
           "cleanliness": 14.0,
           "gen_speed": 10.6,
-          "runtime": 7.6,
-          "total": 92.2
+          "runtime": 7.5,
+          "total": 92.1
         }
       },
       "qwen3.8-27b": {
@@ -310,7 +310,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 17.73,
+        "median_ms": 23.18,
         "build_ms": null,
         "loc_code": 19,
         "loc_total": 21,
@@ -325,8 +325,8 @@
           "fixes": 19.0,
           "cleanliness": 12.5,
           "gen_speed": 7.0,
-          "runtime": 7.6,
-          "total": 86.1
+          "runtime": 7.5,
+          "total": 86.0
         }
       },
       "nemotron-3.5-lightning": {
@@ -339,7 +339,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 18.08,
+        "median_ms": 23.35,
         "build_ms": null,
         "loc_code": 23,
         "loc_total": 30,
@@ -368,7 +368,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 18.63,
+        "median_ms": 24.27,
         "build_ms": null,
         "loc_code": 19,
         "loc_total": 26,
@@ -397,7 +397,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 18.08,
+        "median_ms": 23.05,
         "build_ms": null,
         "loc_code": 23,
         "loc_total": 29,
@@ -426,7 +426,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 18.06,
+        "median_ms": 22.68,
         "build_ms": null,
         "loc_code": 31,
         "loc_total": 34,
@@ -441,8 +441,8 @@
           "fixes": 18.0,
           "cleanliness": 11.5,
           "gen_speed": 6.8,
-          "runtime": 7.5,
-          "total": 83.8
+          "runtime": 7.6,
+          "total": 83.9
         }
       },
       "grok": {
@@ -455,11 +455,11 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 7.95,
-        "build_ms": 72.0,
+        "median_ms": 12.34,
+        "build_ms": 124.4,
         "loc_code": 83,
         "loc_total": 86,
-        "gen_wall_s": 157.0,
+        "gen_wall_s": null,
         "input_tokens": null,
         "output_tokens": null,
         "judge_fixes": 0,
@@ -469,10 +469,11 @@
           "correctness": 40,
           "fixes": 20.0,
           "cleanliness": 14.5,
-          "gen_speed": 8.3,
-          "runtime": 10.0,
-          "total": 92.8
-        }
+          "gen_speed": 0.0,
+          "runtime": 9.4,
+          "total": 83.9
+        },
+        "gen_s": 157.0
       },
       "gemini-hydrogen": {
         "language": "Python 3",
@@ -484,7 +485,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 17.96,
+        "median_ms": 23.36,
         "build_ms": null,
         "loc_code": 24,
         "loc_total": 26,
@@ -513,8 +514,8 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 11.97,
-        "build_ms": 127.4,
+        "median_ms": 10.46,
+        "build_ms": 147.7,
         "loc_code": 84,
         "loc_total": 84,
         "gen_wall_s": 107.0,
@@ -528,8 +529,8 @@
           "fixes": 20.0,
           "cleanliness": 14.5,
           "gen_speed": 10.1,
-          "runtime": 8.7,
-          "total": 93.3
+          "runtime": 9.9,
+          "total": 94.5
         }
       },
       "claude-opus-5.5": {
@@ -542,8 +543,8 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 10.9,
-        "build_ms": 131.1,
+        "median_ms": 11.87,
+        "build_ms": 149.8,
         "loc_code": 77,
         "loc_total": 84,
         "gen_wall_s": 91.2,
@@ -557,8 +558,8 @@
           "fixes": 20.0,
           "cleanliness": 14.8,
           "gen_speed": 10.9,
-          "runtime": 9.0,
-          "total": 94.7
+          "runtime": 9.5,
+          "total": 95.2
         }
       },
       "claude-sonnet-5.5": {
@@ -571,8 +572,8 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 10.95,
-        "build_ms": 132.3,
+        "median_ms": 10.54,
+        "build_ms": 154.7,
         "loc_code": 82,
         "loc_total": 91,
         "gen_wall_s": 62.7,
@@ -586,8 +587,8 @@
           "fixes": 20.0,
           "cleanliness": 14.5,
           "gen_speed": 13.2,
-          "runtime": 8.9,
-          "total": 96.6
+          "runtime": 9.9,
+          "total": 97.6
         }
       },
       "amazon-ergo": {
@@ -600,8 +601,8 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 10.39,
-        "build_ms": 121.9,
+        "median_ms": 10.23,
+        "build_ms": 146.7,
         "loc_code": 83,
         "loc_total": 89,
         "gen_wall_s": 88.6,
@@ -615,8 +616,8 @@
           "fixes": 20.0,
           "cleanliness": 14.5,
           "gen_speed": 11.1,
-          "runtime": 9.1,
-          "total": 94.7
+          "runtime": 10.0,
+          "total": 95.6
         }
       },
       "gemini-neon": {
@@ -629,8 +630,8 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 10.48,
-        "build_ms": 124.7,
+        "median_ms": 11.13,
+        "build_ms": 149.5,
         "loc_code": 70,
         "loc_total": 70,
         "gen_wall_s": 465.0,
@@ -644,8 +645,152 @@
           "fixes": 20.0,
           "cleanliness": 14.8,
           "gen_speed": 4.8,
-          "runtime": 9.1,
-          "total": 88.7
+          "runtime": 9.7,
+          "total": 89.3
+        }
+      },
+      "muse-glimmer-30b": {
+        "language": "Python 3",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "82169685",
+          "201179790"
+        ],
+        "median_ms": 24.41,
+        "build_ms": null,
+        "loc_code": 39,
+        "loc_total": 45,
+        "gen_wall_s": 191.2,
+        "input_tokens": 30331,
+        "output_tokens": 5505,
+        "judge_fixes": 0,
+        "self_fixes": 2,
+        "cleanliness": null,
+        "scores": {
+          "correctness": 40,
+          "fixes": 19.0,
+          "cleanliness": 0.0,
+          "gen_speed": 7.5,
+          "runtime": 7.4,
+          "total": 73.9
+        }
+      },
+      "inkling-2-mini": {
+        "language": "Python 3",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "82169685",
+          "201179790"
+        ],
+        "median_ms": 24.06,
+        "build_ms": null,
+        "loc_code": 19,
+        "loc_total": 21,
+        "gen_wall_s": 720.1,
+        "input_tokens": 19857,
+        "output_tokens": 3597,
+        "judge_fixes": 2,
+        "self_fixes": 0,
+        "cleanliness": null,
+        "scores": {
+          "correctness": 40,
+          "fixes": 10.0,
+          "cleanliness": 0.0,
+          "gen_speed": 3.9,
+          "runtime": 7.4,
+          "total": 61.3
+        }
+      },
+      "ministral-3-14b": {
+        "language": "Rust",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "82169685",
+          "201179790"
+        ],
+        "median_ms": 141.74,
+        "build_ms": 1383.6,
+        "loc_code": 30,
+        "loc_total": 31,
+        "gen_wall_s": 189.8,
+        "input_tokens": 19311,
+        "output_tokens": 4901,
+        "judge_fixes": 0,
+        "self_fixes": 3,
+        "cleanliness": null,
+        "scores": {
+          "correctness": 40,
+          "fixes": 18.0,
+          "cleanliness": 0.0,
+          "gen_speed": 7.6,
+          "runtime": 4.0,
+          "total": 69.6
+        }
+      },
+      "laguna-xs-2.1": {
+        "language": "Python 3",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "82169685",
+          "201179790"
+        ],
+        "median_ms": 23.75,
+        "build_ms": null,
+        "loc_code": 24,
+        "loc_total": 30,
+        "gen_wall_s": 130.3,
+        "input_tokens": 39741,
+        "output_tokens": 7840,
+        "judge_fixes": 0,
+        "self_fixes": 0,
+        "cleanliness": null,
+        "scores": {
+          "correctness": 40,
+          "fixes": 20.0,
+          "cleanliness": 0.0,
+          "gen_speed": 9.1,
+          "runtime": 7.4,
+          "total": 76.5
+        }
+      },
+      "lfm2.5-24b-a2b": {
+        "language": "Python 3",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": false,
+        "outputs": [
+          "82169685"
+        ],
+        "median_ms": 20.79,
+        "build_ms": null,
+        "loc_code": null,
+        "loc_total": null,
+        "gen_wall_s": null,
+        "input_tokens": null,
+        "output_tokens": null,
+        "judge_fixes": 0,
+        "self_fixes": 0,
+        "cleanliness": null,
+        "scores": {
+          "correctness": 15,
+          "fixes": 20.0,
+          "cleanliness": 0.0,
+          "gen_speed": 0.0,
+          "runtime": 7.8,
+          "total": 42.8
         }
       }
     },
@@ -660,7 +805,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 17.72,
+        "median_ms": 20.87,
         "build_ms": null,
         "loc_code": 35,
         "loc_total": 39,
@@ -675,8 +820,8 @@
           "fixes": 18.0,
           "cleanliness": 14.2,
           "gen_speed": 11.7,
-          "runtime": 8.3,
-          "total": 92.2
+          "runtime": 8.0,
+          "total": 91.9
         }
       },
       "flint-v1.1": {
@@ -689,7 +834,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 16.97,
+        "median_ms": 21.9,
         "build_ms": null,
         "loc_code": 47,
         "loc_total": 70,
@@ -704,8 +849,8 @@
           "fixes": 20.0,
           "cleanliness": 14.5,
           "gen_speed": 9.1,
-          "runtime": 8.4,
-          "total": 92.0
+          "runtime": 7.8,
+          "total": 91.4
         }
       },
       "qwen3.8-flash-next": {
@@ -718,7 +863,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 17.3,
+        "median_ms": 22.68,
         "build_ms": null,
         "loc_code": 35,
         "loc_total": 47,
@@ -733,8 +878,8 @@
           "fixes": 20.0,
           "cleanliness": 14.5,
           "gen_speed": 10.3,
-          "runtime": 8.4,
-          "total": 93.2
+          "runtime": 7.8,
+          "total": 92.6
         }
       },
       "qwen3.8-27b": {
@@ -747,7 +892,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 16.36,
+        "median_ms": 21.52,
         "build_ms": null,
         "loc_code": 38,
         "loc_total": 51,
@@ -762,8 +907,8 @@
           "fixes": 19.0,
           "cleanliness": 14.2,
           "gen_speed": 7.5,
-          "runtime": 8.5,
-          "total": 89.2
+          "runtime": 7.9,
+          "total": 88.6
         }
       },
       "nemotron-3.5-lightning": {
@@ -776,7 +921,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 19.13,
+        "median_ms": 25.2,
         "build_ms": null,
         "loc_code": 66,
         "loc_total": 78,
@@ -791,8 +936,8 @@
           "fixes": 15.0,
           "cleanliness": 13.5,
           "gen_speed": 9.2,
-          "runtime": 8.1,
-          "total": 85.8
+          "runtime": 7.5,
+          "total": 85.2
         }
       },
       "gpt-oss-120b": {
@@ -805,7 +950,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 17.37,
+        "median_ms": 22.95,
         "build_ms": null,
         "loc_code": 50,
         "loc_total": 56,
@@ -820,8 +965,8 @@
           "fixes": 18.0,
           "cleanliness": 14.2,
           "gen_speed": 12.5,
-          "runtime": 8.4,
-          "total": 93.1
+          "runtime": 7.7,
+          "total": 92.4
         }
       },
       "gemma-4-26b-a4b": {
@@ -834,7 +979,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 17.48,
+        "median_ms": 22.73,
         "build_ms": null,
         "loc_code": 53,
         "loc_total": 53,
@@ -849,8 +994,8 @@
           "fixes": 20.0,
           "cleanliness": 14.0,
           "gen_speed": 10.2,
-          "runtime": 8.3,
-          "total": 92.5
+          "runtime": 7.7,
+          "total": 91.9
         }
       },
       "gemma-4-31b": {
@@ -863,7 +1008,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 17.41,
+        "median_ms": 22.5,
         "build_ms": null,
         "loc_code": 58,
         "loc_total": 62,
@@ -878,8 +1023,8 @@
           "fixes": 20.0,
           "cleanliness": 14.0,
           "gen_speed": 7.4,
-          "runtime": 8.4,
-          "total": 89.8
+          "runtime": 7.8,
+          "total": 89.2
         }
       },
       "grok": {
@@ -892,8 +1037,8 @@
           "3568",
           "5845"
         ],
-        "median_ms": 10.59,
-        "build_ms": 120.7,
+        "median_ms": 11.24,
+        "build_ms": 142.6,
         "loc_code": 100,
         "loc_total": 105,
         "gen_wall_s": 157.0,
@@ -921,7 +1066,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 17.54,
+        "median_ms": 22.68,
         "build_ms": null,
         "loc_code": 56,
         "loc_total": 71,
@@ -936,8 +1081,8 @@
           "fixes": 20.0,
           "cleanliness": 13.0,
           "gen_speed": 9.3,
-          "runtime": 8.3,
-          "total": 90.6
+          "runtime": 7.8,
+          "total": 90.1
         }
       },
       "gemini-carbon": {
@@ -950,8 +1095,8 @@
           "3568",
           "5845"
         ],
-        "median_ms": 10.67,
-        "build_ms": 120.5,
+        "median_ms": 11.32,
+        "build_ms": 137.3,
         "loc_code": 97,
         "loc_total": 98,
         "gen_wall_s": 208.0,
@@ -979,8 +1124,8 @@
           "3568",
           "5845"
         ],
-        "median_ms": 10.51,
-        "build_ms": 120.3,
+        "median_ms": 11.1,
+        "build_ms": 143.6,
         "loc_code": 82,
         "loc_total": 92,
         "gen_wall_s": 74.7,
@@ -1008,8 +1153,8 @@
           "3568",
           "5845"
         ],
-        "median_ms": 10.77,
-        "build_ms": 124.3,
+        "median_ms": 10.96,
+        "build_ms": 140.8,
         "loc_code": 71,
         "loc_total": 81,
         "gen_wall_s": 64.7,
@@ -1023,8 +1168,8 @@
           "fixes": 20.0,
           "cleanliness": 14.8,
           "gen_speed": 15.0,
-          "runtime": 9.9,
-          "total": 99.7
+          "runtime": 10.0,
+          "total": 99.8
         }
       },
       "amazon-ergo": {
@@ -1037,8 +1182,8 @@
           "3568",
           "5845"
         ],
-        "median_ms": 10.41,
-        "build_ms": 123.6,
+        "median_ms": 11.58,
+        "build_ms": 149.3,
         "loc_code": 97,
         "loc_total": 107,
         "gen_wall_s": 106.0,
@@ -1052,8 +1197,8 @@
           "fixes": 19.0,
           "cleanliness": 14.8,
           "gen_speed": 11.7,
-          "runtime": 10.0,
-          "total": 95.5
+          "runtime": 9.8,
+          "total": 95.3
         }
       },
       "gemini-neon": {
@@ -1066,8 +1211,8 @@
           "3568",
           "5845"
         ],
-        "median_ms": 10.85,
-        "build_ms": 124.1,
+        "median_ms": 11.04,
+        "build_ms": 140.8,
         "loc_code": 86,
         "loc_total": 86,
         "gen_wall_s": 293.0,
@@ -1081,8 +1226,124 @@
           "fixes": 20.0,
           "cleanliness": 15.0,
           "gen_speed": 7.0,
-          "runtime": 9.9,
-          "total": 91.9
+          "runtime": 10.0,
+          "total": 92.0
+        }
+      },
+      "muse-glimmer-30b": {
+        "language": "Python 3",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "3568",
+          "5845"
+        ],
+        "median_ms": 23.99,
+        "build_ms": null,
+        "loc_code": 53,
+        "loc_total": 58,
+        "gen_wall_s": 296.2,
+        "input_tokens": 24680,
+        "output_tokens": 9057,
+        "judge_fixes": 0,
+        "self_fixes": 0,
+        "cleanliness": null,
+        "scores": {
+          "correctness": 40,
+          "fixes": 20.0,
+          "cleanliness": 0.0,
+          "gen_speed": 7.0,
+          "runtime": 7.6,
+          "total": 74.6
+        }
+      },
+      "inkling-2-mini": {
+        "language": "Python 3",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "3568",
+          "5845"
+        ],
+        "median_ms": 22.88,
+        "build_ms": null,
+        "loc_code": 42,
+        "loc_total": 43,
+        "gen_wall_s": 831.9,
+        "input_tokens": 19559,
+        "output_tokens": 2502,
+        "judge_fixes": 3,
+        "self_fixes": 0,
+        "cleanliness": null,
+        "scores": {
+          "correctness": 40,
+          "fixes": 5.0,
+          "cleanliness": 0.0,
+          "gen_speed": 4.2,
+          "runtime": 7.7,
+          "total": 56.9
+        }
+      },
+      "ministral-3-14b": {
+        "language": "Rust",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "3568",
+          "5845"
+        ],
+        "median_ms": 13.23,
+        "build_ms": null,
+        "loc_code": 82,
+        "loc_total": 88,
+        "gen_wall_s": 320.1,
+        "input_tokens": 27060,
+        "output_tokens": 12824,
+        "judge_fixes": 0,
+        "self_fixes": 20,
+        "cleanliness": null,
+        "scores": {
+          "correctness": 40,
+          "fixes": 15.0,
+          "cleanliness": 0.0,
+          "gen_speed": 6.7,
+          "runtime": 9.4,
+          "total": 71.1
+        }
+      },
+      "laguna-xs-2.1": {
+        "language": "Python 3",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "3568",
+          "5845"
+        ],
+        "median_ms": 23.31,
+        "build_ms": null,
+        "loc_code": 42,
+        "loc_total": 49,
+        "gen_wall_s": 347.3,
+        "input_tokens": 36503,
+        "output_tokens": 22074,
+        "judge_fixes": 0,
+        "self_fixes": 6,
+        "cleanliness": null,
+        "scores": {
+          "correctness": 40,
+          "fixes": 15.0,
+          "cleanliness": 0.0,
+          "gen_speed": 6.5,
+          "runtime": 7.7,
+          "total": 69.2
         }
       }
     },
@@ -1097,7 +1358,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 175.22,
+        "median_ms": 189.01,
         "build_ms": null,
         "loc_code": 34,
         "loc_total": 51,
@@ -1112,8 +1373,8 @@
           "fixes": 20.0,
           "cleanliness": 13.0,
           "gen_speed": 11.8,
-          "runtime": 4.0,
-          "total": 88.8
+          "runtime": 3.6,
+          "total": 88.4
         }
       },
       "flint-v1.1": {
@@ -1126,7 +1387,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 87.26,
+        "median_ms": 94.25,
         "build_ms": null,
         "loc_code": 54,
         "loc_total": 73,
@@ -1141,8 +1402,8 @@
           "fixes": 20.0,
           "cleanliness": 13.0,
           "gen_speed": 8.5,
-          "runtime": 5.1,
-          "total": 86.6
+          "runtime": 4.6,
+          "total": 86.1
         }
       },
       "qwen3.8-flash-next": {
@@ -1155,7 +1416,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 67.58,
+        "median_ms": 75.25,
         "build_ms": null,
         "loc_code": 47,
         "loc_total": 60,
@@ -1170,8 +1431,8 @@
           "fixes": 15.0,
           "cleanliness": 13.0,
           "gen_speed": 7.1,
-          "runtime": 5.6,
-          "total": 80.7
+          "runtime": 5.0,
+          "total": 80.1
         }
       },
       "qwen3.8-27b": {
@@ -1184,7 +1445,7 @@
           "322",
           "1265"
         ],
-        "median_ms": 97.44,
+        "median_ms": 105.29,
         "build_ms": null,
         "loc_code": 40,
         "loc_total": 54,
@@ -1199,8 +1460,8 @@
           "fixes": 5.0,
           "cleanliness": 11.0,
           "gen_speed": 4.7,
-          "runtime": 4.9,
-          "total": 40.6
+          "runtime": 4.5,
+          "total": 40.2
         }
       },
       "nemotron-3.5-lightning": {
@@ -1213,7 +1474,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 127.02,
+        "median_ms": 135.75,
         "build_ms": null,
         "loc_code": 56,
         "loc_total": 71,
@@ -1228,8 +1489,8 @@
           "fixes": 15.0,
           "cleanliness": 12.0,
           "gen_speed": 9.7,
-          "runtime": 4.5,
-          "total": 81.2
+          "runtime": 4.1,
+          "total": 80.8
         }
       },
       "gpt-oss-120b": {
@@ -1242,7 +1503,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 94.01,
+        "median_ms": 103.57,
         "build_ms": null,
         "loc_code": 42,
         "loc_total": 48,
@@ -1257,8 +1518,8 @@
           "fixes": 20.0,
           "cleanliness": 13.0,
           "gen_speed": 15.0,
-          "runtime": 5.0,
-          "total": 93.0
+          "runtime": 4.5,
+          "total": 92.5
         }
       },
       "gemma-4-26b-a4b": {
@@ -1271,7 +1532,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 108.4,
+        "median_ms": 117.85,
         "build_ms": null,
         "loc_code": 48,
         "loc_total": 52,
@@ -1286,8 +1547,8 @@
           "fixes": 20.0,
           "cleanliness": 13.0,
           "gen_speed": 9.8,
-          "runtime": 4.7,
-          "total": 87.5
+          "runtime": 4.3,
+          "total": 87.1
         }
       },
       "gemma-4-31b": {
@@ -1300,7 +1561,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 141.56,
+        "median_ms": 153.18,
         "build_ms": null,
         "loc_code": 46,
         "loc_total": 53,
@@ -1315,8 +1576,8 @@
           "fixes": 20.0,
           "cleanliness": 12.0,
           "gen_speed": 7.3,
-          "runtime": 4.3,
-          "total": 83.6
+          "runtime": 3.9,
+          "total": 83.2
         }
       },
       "grok": {
@@ -1329,8 +1590,8 @@
           "322",
           "1281"
         ],
-        "median_ms": 14.09,
-        "build_ms": 126.2,
+        "median_ms": 14.97,
+        "build_ms": 155.2,
         "loc_code": 121,
         "loc_total": 130,
         "gen_wall_s": 261.0,
@@ -1344,8 +1605,8 @@
           "fixes": 20.0,
           "cleanliness": 14.0,
           "gen_speed": 8.6,
-          "runtime": 9.6,
-          "total": 92.2
+          "runtime": 8.8,
+          "total": 91.4
         }
       },
       "gemini-hydrogen": {
@@ -1358,7 +1619,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 164.58,
+        "median_ms": 173.57,
         "build_ms": null,
         "loc_code": 46,
         "loc_total": 48,
@@ -1373,8 +1634,8 @@
           "fixes": 20.0,
           "cleanliness": 12.0,
           "gen_speed": 13.1,
-          "runtime": 4.1,
-          "total": 89.2
+          "runtime": 3.7,
+          "total": 88.8
         }
       },
       "gemini-carbon": {
@@ -1387,8 +1648,8 @@
           "322",
           "1281"
         ],
-        "median_ms": 12.97,
-        "build_ms": 126.5,
+        "median_ms": 12.06,
+        "build_ms": 137.3,
         "loc_code": 83,
         "loc_total": 83,
         "gen_wall_s": 110.0,
@@ -1402,8 +1663,8 @@
           "fixes": 20.0,
           "cleanliness": 15.0,
           "gen_speed": 13.2,
-          "runtime": 9.9,
-          "total": 98.1
+          "runtime": 9.5,
+          "total": 97.7
         }
       },
       "claude-opus-5.5": {
@@ -1416,8 +1677,8 @@
           "322",
           "1281"
         ],
-        "median_ms": 12.65,
-        "build_ms": 132.2,
+        "median_ms": 12.46,
+        "build_ms": 147.6,
         "loc_code": 69,
         "loc_total": 79,
         "gen_wall_s": 92.4,
@@ -1431,8 +1692,8 @@
           "fixes": 20.0,
           "cleanliness": 15.0,
           "gen_speed": 14.4,
-          "runtime": 10.0,
-          "total": 99.4
+          "runtime": 9.4,
+          "total": 98.8
         }
       },
       "claude-sonnet-5.5": {
@@ -1445,8 +1706,8 @@
           "322",
           "1281"
         ],
-        "median_ms": 23.35,
-        "build_ms": 127.3,
+        "median_ms": 27.74,
+        "build_ms": 142.3,
         "loc_code": 69,
         "loc_total": 79,
         "gen_wall_s": 88.1,
@@ -1460,8 +1721,8 @@
           "fixes": 20.0,
           "cleanliness": 14.0,
           "gen_speed": 14.8,
-          "runtime": 8.1,
-          "total": 96.9
+          "runtime": 7.1,
+          "total": 95.9
         }
       },
       "amazon-ergo": {
@@ -1474,8 +1735,8 @@
           "322",
           "1281"
         ],
-        "median_ms": 64.78,
-        "build_ms": 125.3,
+        "median_ms": 69.07,
+        "build_ms": 143.6,
         "loc_code": 96,
         "loc_total": 106,
         "gen_wall_s": 164.6,
@@ -1489,8 +1750,8 @@
           "fixes": 16.0,
           "cleanliness": 14.0,
           "gen_speed": 10.8,
-          "runtime": 5.6,
-          "total": 86.4
+          "runtime": 5.2,
+          "total": 86.0
         }
       },
       "gemini-neon": {
@@ -1503,8 +1764,8 @@
           "322",
           "1281"
         ],
-        "median_ms": 13.54,
-        "build_ms": 129.1,
+        "median_ms": 10.5,
+        "build_ms": 145.7,
         "loc_code": 101,
         "loc_total": 104,
         "gen_wall_s": 159.0,
@@ -1518,8 +1779,122 @@
           "fixes": 20.0,
           "cleanliness": 15.0,
           "gen_speed": 11.0,
-          "runtime": 9.8,
-          "total": 95.8
+          "runtime": 10.0,
+          "total": 96.0
+        }
+      },
+      "muse-glimmer-30b": {
+        "language": "Python 3",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "322",
+          "1281"
+        ],
+        "median_ms": 125.83,
+        "build_ms": null,
+        "loc_code": 68,
+        "loc_total": 75,
+        "gen_wall_s": 462.8,
+        "input_tokens": 56522,
+        "output_tokens": 12851,
+        "judge_fixes": 1,
+        "self_fixes": 0,
+        "cleanliness": null,
+        "scores": {
+          "correctness": 40,
+          "fixes": 15.0,
+          "cleanliness": 0.0,
+          "gen_speed": 6.4,
+          "runtime": 4.2,
+          "total": 65.6
+        }
+      },
+      "inkling-2-mini": {
+        "language": "Python 3",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": false,
+        "outputs": [
+          "322"
+        ],
+        "median_ms": 25.87,
+        "build_ms": null,
+        "loc_code": 18,
+        "loc_total": 21,
+        "gen_wall_s": 1260.1,
+        "input_tokens": 7827,
+        "output_tokens": 4543,
+        "judge_fixes": 5,
+        "self_fixes": 0,
+        "cleanliness": null,
+        "scores": {
+          "correctness": 15,
+          "fixes": 0.0,
+          "cleanliness": 0.0,
+          "gen_speed": 3.9,
+          "runtime": 7.3,
+          "total": 26.2
+        }
+      },
+      "ministral-3-14b": {
+        "language": "Rust",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": false,
+        "outputs": [
+          "322"
+        ],
+        "median_ms": 176.17,
+        "build_ms": null,
+        "loc_code": 40,
+        "loc_total": 45,
+        "gen_wall_s": 306.8,
+        "input_tokens": 15127,
+        "output_tokens": 13665,
+        "judge_fixes": 3,
+        "self_fixes": 1,
+        "cleanliness": null,
+        "scores": {
+          "correctness": 15,
+          "fixes": 5.0,
+          "cleanliness": 0.0,
+          "gen_speed": 7.9,
+          "runtime": 3.7,
+          "total": 31.6
+        }
+      },
+      "laguna-xs-2.1": {
+        "language": "Python 3",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "322",
+          "1281"
+        ],
+        "median_ms": 120.42,
+        "build_ms": null,
+        "loc_code": 66,
+        "loc_total": 88,
+        "gen_wall_s": 328.8,
+        "input_tokens": 36297,
+        "output_tokens": 16614,
+        "judge_fixes": 0,
+        "self_fixes": 1,
+        "cleanliness": null,
+        "scores": {
+          "correctness": 40,
+          "fixes": 20.0,
+          "cleanliness": 0.0,
+          "gen_speed": 7.6,
+          "runtime": 4.3,
+          "total": 71.9
         }
       }
     },
@@ -1896,6 +2271,47 @@
       "weaknesses": [
         "Slowest cloud generation time so far (465s Day 1, 293s Day 2 \u2014 improved 37% on Day 2, still room to trim tool turns)"
       ]
+    },
+    "muse-glimmer-30b": {
+      "blurb": "Fast Q4_K_M local contender with DFlash speculative decoding; swept all 6 stars across Days 1\u20133 with clean Python 3 solutions.",
+      "strengths": [
+        "6/6 stars across Days 1\u20133",
+        "Fast local generation thanks to DFlash"
+      ],
+      "weaknesses": [
+        "Slightly slower Python Part 2 runtime on Day 3 (277 ms)"
+      ]
+    },
+    "inkling-2-mini": {
+      "blurb": "Compact Q8_0 local Python contender with crisp, readable code on Days 1\u20132 and Day 3 Part 1.",
+      "strengths": [
+        "Very clean Python (15/15 cleanliness on Day 1)",
+        "Fast Day 2 & Day 3 P1 runtimes (~20 ms)"
+      ],
+      "weaknesses": [
+        "Slow local generation speed led to timeouts on Day 3 Part 2"
+      ]
+    },
+    "ministral-3-14b": {
+      "blurb": "First Rust contender in the arena! Blazing 4.3 ms Day 2 runtime with built-in Rust unit tests.",
+      "strengths": [
+        "Only Rust contender \u2014 4.3 ms Day 2 runtime",
+        "Writes built-in #[test] unit tests"
+      ],
+      "weaknesses": [
+        "Hit Rust type-mismatch compile error (E0308) on Day 3 Part 2; used debug builds on Days 2\u20133"
+      ]
+    },
+    "laguna-xs-2.1": {
+      "blurb": "Standout Q8_0 local Python contender: swept 6/6 stars across Days 1\u20133 in ~14 minutes total with near-perfect code cleanliness.",
+      "strengths": [
+        "6/6 stars across Days 1\u20133 with 14\u201315/15 cleanliness",
+        "Fastest Python Day 2 runtime (13.7 ms)",
+        "Proactively maintains detailed AGENTS.md notes"
+      ],
+      "weaknesses": [
+        "Slightly slower Python Day 3 Part 2 runtime (285 ms)"
+      ]
     }
   },
   "learnings": {
@@ -2201,7 +2617,7 @@
     },
     "grok": {
       "exists": true,
-      "current": "# Grok playbook \u2014 Advent of Code 2026\n\nRead the root `AGENTS.md` first. This file is Grok-only guidance for future days. Never edit the root file or another model's playbook.\n\n## Hard rules\n\n- Write and edit **only** under `solutions/grok/`.\n- **Never** read, copy, or edit another model's `solutions/<other-slug>/` directory, PRs, branches, or `AGENTS.md`.\n- **Never** modify `judge/`, `scripts/`, `models.json`, `results.json`, `leaderboard.md`, or `puzzles/`.\n- **Never** commit puzzle text, personal inputs, `.env`, or compiled binaries. Build binaries via `build.sh`; keep them gitignored (`solutions/grok/.gitignore`).\n- Locked language is **Go**, recorded in `solutions/grok/language.txt`. Use it for every day and both parts.\n- Never merge and never push to `main`.\n\n## Branch and PR naming\n\nFollow the root `AGENTS.md` stacking rule going forward (the top-level README may still mention `dayXX/<slug>`):\n\n- Part 1: branch `dayXX-part1/grok`, PR title `[Day XX - Part 1] grok`, base `main`.\n- Part 2: branch `dayXX-part2/grok` stacked on Part 1, PR title `[Day XX - Part 2] grok`, base `dayXX-part1/grok` (or `main` once Part 1 has merged).\n\nDay 1 was an exception: Sundeep asked to keep both parts on the existing PR (`day01/grok`, later #18). Do not treat that as the default.\n\nOne commit per PR. For review fixes, amend that commit and push with `--force-with-lease`. Confirm the open PR with `gh pr list --head <branch>` before pushing \u2014 Day 1's first PR (#1) was closed after a main scrub and recreated as #18 on a force-updated `day01/grok`.\n\nDo not edit `models.json` unless Sundeep explicitly asks. A Day 1 `models.json` language edit conflicted when other contenders were added on `main`; rebase and keep both sides. The language lock that matters for us is `language.txt`.\n\n## Go layout and `run.sh` contract\n\nEach day lives in `solutions/grok/dayXX/`:\n\n- `go.mod`, source, tests, `build.sh`, and `run.sh` (`chmod +x`).\n- Pin `go.mod` to `go 1.23` (language version only \u2014 no patch like `1.27.3`, and no `toolchain` directive). `go mod init` on a newer host wrote `go 1.27.3`, which made a Go 1.23 host download a toolchain and slowed CI build.\n- `build.sh` compiles once to `dayXX` and is excluded from the runtime benchmark. `run.sh` must exec that binary without rebuilding.\n- `run.sh` works from any working directory (`SCRIPT_DIR=\"$(cd \"$(dirname \"$0\")\" && pwd)\"`).\n- Stdout is **only** raw answers, no labels: Part 1 on line 1; once Part 2 is solved, Part 2 on line 2. Finish within 10 seconds on the real input.\n- Prefer the standard library. No third-party dependencies.\n- If Part 1 and Part 2 share work (Day 1 counted frequencies twice in `main` via `Part1` and `Part2`), compute it once and reuse.\n\n## Workflow\n\n1. Read this file, then the day's puzzle under `puzzles/dayXX/` (Part 2 may arrive later). Do not invent puzzle text.\n2. TDD: write tests from the official worked examples first, watch them fail, then implement. Keep Part 1 tests passing when adding Part 2.\n3. Check `./run.sh` from another directory against the official example **and** the real `puzzles/dayXX/input.txt`. Do not commit inputs or answers.\n4. Push the part branch and open or update **our** PR only. GitHub Actions comments build and runtime on the PR; the judge reviews after that.\n\n## Day 1 lessons (PR #18)\n\n- Puzzle: product of the three most common IDs (Part 1) and the three least common (Part 2). If the extreme-3 set is unique, ties do not change the product; keep sorts deterministic anyway.\n- Judge (Gemini 4 Neon) approved both parts: 40/40 correctness, 20/20 fixes, 14.5/15 cleanliness, 9.8/10 runtime (~8 ms CI / ~11.6 ms local). Generation speed was 0 in the review because the run was manual and untimed.\n- Actionable review notes \u2014 apply on future days (Day 1 was already merged, so they were not amended into #18): pin `go 1.23`; avoid recomputing shared work twice.\n\n## Day 2 lessons (PR #50, Part 1)\n\n- Puzzle: a robot follows `roygbv` waypoints in a 6-color cycle, starting at red. Each instruction goes to the *next* waypoint of that color (same color is distance 6, never 0). Part 1 is the total distance of the given program. Part 2 rearranges the same multiset of colors, always picking the remaining color that moves furthest; from a given position each color has a unique distance 1\u20136, so that choice is unique.\n- Judge (Gemini 4 Neon) accepted Part 1 on the first try. Notes to keep: `go.mod` pinned to `go 1.23`, table-driven tests for every official example, `os.ReadFile` (no scanner buffer limit), `run.sh` with `set -euo pipefail` and `exec`.\n- In `build.sh`, resolve the Go binary with a Homebrew fallback so macOS evaluation works in a minimal PATH: `GO=\"$(command -v go || echo /opt/homebrew/opt/go@1.23/bin/go)\"`.\n- Track the current color index (`cur = target`) rather than an absolute position. Absolute position and total distance were the same running sum. Return `int64` for distances in case later parts grow.\n\n## Day 3 lessons (PR #91, Part 1)\n\n- Puzzle: count axis-aligned squares whose four corners are trees (`#`). Part 2 counts squares at any rotation. Each square has exactly one directed side (dr, dc) with dc > 0 and dr >= 0, so enumerating that side once avoids dividing by 4.\n- Example 4 in Part 1 has markdown bold markers inside the grid (`.**#**...`). Treat them as formatting, not cells. Part 2 reprints that same map and says it contains 5 squares when rotated squares count, which matches dropping the `**`.\n- Judge (Gemini 4 Neon) accepted Part 1 on the first try and liked the row bitsets. Tip applied: `parse` uses `strings.Split` instead of `bufio.Scanner` (no 64 KiB line cap). The judge said nothing about the `**` markup.\n",
+      "current": "# Grok playbook \u2014 Advent of Code 2026\n\nRead the root `AGENTS.md` first. This file is Grok-only guidance for future days. Never edit the root file or another model's playbook.\n\n## Hard rules\n\n- Write and edit **only** under `solutions/grok/`.\n- **Never** read, copy, or edit another model's `solutions/<other-slug>/` directory, PRs, branches, or `AGENTS.md`.\n- **Never** modify `judge/`, `scripts/`, `models.json`, `results.json`, `leaderboard.md`, or `puzzles/`.\n- **Never** commit puzzle text, personal inputs, `.env`, or compiled binaries. Build binaries via `build.sh`; keep them gitignored (`solutions/grok/.gitignore`).\n- Locked language is **Go**, recorded in `solutions/grok/language.txt`. Use it for every day and both parts.\n- Never merge and never push to `main`.\n\n## Branch and PR naming\n\nFollow the root `AGENTS.md` stacking rule going forward (the top-level README may still mention `dayXX/<slug>`):\n\n- Part 1: branch `dayXX-part1/grok`, PR title `[Day XX - Part 1] grok`, base `main`.\n- Part 2: branch `dayXX-part2/grok` stacked on Part 1, PR title `[Day XX - Part 2] grok`, base `dayXX-part1/grok` (or `main` once Part 1 has merged).\n\nDay 1 was an exception: Sundeep asked to keep both parts on the existing PR (`day01/grok`, later #18). Do not treat that as the default.\n\nOne commit per PR. For review fixes, amend that commit and push with `--force-with-lease`. Confirm the open PR with `gh pr list --head <branch>` before pushing \u2014 Day 1's first PR (#1) was closed after a main scrub and recreated as #18 on a force-updated `day01/grok`.\n\nDo not edit `models.json` unless Sundeep explicitly asks. A Day 1 `models.json` language edit conflicted when other contenders were added on `main`; rebase and keep both sides. The language lock that matters for us is `language.txt`.\n\n## Go layout and `run.sh` contract\n\nEach day lives in `solutions/grok/dayXX/`:\n\n- `go.mod`, source, tests, `build.sh`, and `run.sh` (`chmod +x`).\n- Pin `go.mod` to `go 1.23` (language version only \u2014 no patch like `1.27.3`, and no `toolchain` directive). `go mod init` on a newer host wrote `go 1.27.3`, which made a Go 1.23 host download a toolchain and slowed CI build.\n- `build.sh` compiles once to `dayXX` and is excluded from the runtime benchmark. `run.sh` must exec that binary without rebuilding.\n- `run.sh` works from any working directory (`SCRIPT_DIR=\"$(cd \"$(dirname \"$0\")\" && pwd)\"`).\n- Stdout is **only** raw answers, no labels: Part 1 on line 1; once Part 2 is solved, Part 2 on line 2. Finish within 10 seconds on the real input.\n- Prefer the standard library. No third-party dependencies.\n- If Part 1 and Part 2 share work (Day 1 counted frequencies twice in `main` via `Part1` and `Part2`), compute it once and reuse.\n\n## Workflow\n\n1. Read this file, then the day's puzzle under `puzzles/dayXX/` (Part 2 may arrive later). Do not invent puzzle text.\n2. TDD: write tests from the official worked examples first, watch them fail, then implement. Keep Part 1 tests passing when adding Part 2.\n3. Check `./run.sh` from another directory against the official example **and** the real `puzzles/dayXX/input.txt`. Do not commit inputs or answers.\n4. Push the part branch and open or update **our** PR only. GitHub Actions comments build and runtime on the PR; the judge reviews after that.\n\n## Day 1 lessons (PR #18)\n\n- Puzzle: product of the three most common IDs (Part 1) and the three least common (Part 2). If the extreme-3 set is unique, ties do not change the product; keep sorts deterministic anyway.\n- Judge (Gemini 4 Neon) approved both parts: 40/40 correctness, 20/20 fixes, 14.5/15 cleanliness, 9.8/10 runtime (~8 ms CI / ~11.6 ms local). Generation speed was 0 in the review because the run was manual and untimed.\n- Actionable review notes \u2014 apply on future days (Day 1 was already merged, so they were not amended into #18): pin `go 1.23`; avoid recomputing shared work twice.\n\n## Day 2 lessons (PR #50, Part 1)\n\n- Puzzle: a robot follows `roygbv` waypoints in a 6-color cycle, starting at red. Each instruction goes to the *next* waypoint of that color (same color is distance 6, never 0). Part 1 is the total distance of the given program. Part 2 rearranges the same multiset of colors, always picking the remaining color that moves furthest; from a given position each color has a unique distance 1\u20136, so that choice is unique.\n- Judge (Gemini 4 Neon) accepted Part 1 on the first try. Notes to keep: `go.mod` pinned to `go 1.23`, table-driven tests for every official example, `os.ReadFile` (no scanner buffer limit), `run.sh` with `set -euo pipefail` and `exec`.\n- In `build.sh`, resolve the Go binary with a Homebrew fallback so macOS evaluation works in a minimal PATH: `GO=\"$(command -v go || echo /opt/homebrew/opt/go@1.23/bin/go)\"`.\n- Track the current color index (`cur = target`) rather than an absolute position. Absolute position and total distance were the same running sum. Return `int64` for distances in case later parts grow.\n\n## Day 3 lessons (PR #91, Part 1)\n\n- Puzzle: count axis-aligned squares whose four corners are trees (`#`). Part 2 counts squares at any rotation. Each square has exactly one directed side (dr, dc) with dc > 0 and dr >= 0, so enumerating that side once avoids dividing by 4.\n- Example 4 in Part 1 has markdown bold markers inside the grid (`.**#**...`). Treat them as formatting, not cells. Part 2 reprints that same map and says it contains 5 squares when rotated squares count, which matches dropping the `**`.\n- Judge (Gemini 4 Neon) accepted Part 1 on the first try and liked the row bitsets. Tip applied: `parse` uses `strings.Split` instead of `bufio.Scanner` (no 64 KiB line cap). The judge said nothing about the `**` markup.\n\n## Day 4 lessons (Part 1 passed, 7918)\n\n- Puzzle: each line is a damaged barcode of colors `roygbv` and `?`. The printer repeats an instruction sequence and truncates it to the barcode length, so the cost is the shortest period p where every residue class modulo p has at most one known color. Part 2 joins all lines into one giant barcode and asks for the same shortest period. Periods do not have to divide the length, because the printer truncates.\n- Part 1 and Part 2 share `minInstructions`; parse the lines once and join them for Part 2.\n",
       "revisions": [
         {
           "sha": "6eff37ac",
@@ -2226,6 +2642,14 @@
           "source": "main",
           "content": "# Grok playbook \u2014 Advent of Code 2026\n\nRead the root `AGENTS.md` first. This file is Grok-only guidance for future days. Never edit the root file or another model's playbook.\n\n## Hard rules\n\n- Write and edit **only** under `solutions/grok/`.\n- **Never** read, copy, or edit another model's `solutions/<other-slug>/` directory, PRs, branches, or `AGENTS.md`.\n- **Never** modify `judge/`, `scripts/`, `models.json`, `results.json`, `leaderboard.md`, or `puzzles/`.\n- **Never** commit puzzle text, personal inputs, `.env`, or compiled binaries. Build binaries via `build.sh`; keep them gitignored (`solutions/grok/.gitignore`).\n- Locked language is **Go**, recorded in `solutions/grok/language.txt`. Use it for every day and both parts.\n- Never merge and never push to `main`.\n\n## Branch and PR naming\n\nFollow the root `AGENTS.md` stacking rule going forward (the top-level README may still mention `dayXX/<slug>`):\n\n- Part 1: branch `dayXX-part1/grok`, PR title `[Day XX - Part 1] grok`, base `main`.\n- Part 2: branch `dayXX-part2/grok` stacked on Part 1, PR title `[Day XX - Part 2] grok`, base `dayXX-part1/grok` (or `main` once Part 1 has merged).\n\nDay 1 was an exception: Sundeep asked to keep both parts on the existing PR (`day01/grok`, later #18). Do not treat that as the default.\n\nOne commit per PR. For review fixes, amend that commit and push with `--force-with-lease`. Confirm the open PR with `gh pr list --head <branch>` before pushing \u2014 Day 1's first PR (#1) was closed after a main scrub and recreated as #18 on a force-updated `day01/grok`.\n\nDo not edit `models.json` unless Sundeep explicitly asks. A Day 1 `models.json` language edit conflicted when other contenders were added on `main`; rebase and keep both sides. The language lock that matters for us is `language.txt`.\n\n## Go layout and `run.sh` contract\n\nEach day lives in `solutions/grok/dayXX/`:\n\n- `go.mod`, source, tests, `build.sh`, and `run.sh` (`chmod +x`).\n- Pin `go.mod` to `go 1.23` (language version only \u2014 no patch like `1.27.3`, and no `toolchain` directive). `go mod init` on a newer host wrote `go 1.27.3`, which made a Go 1.23 host download a toolchain and slowed CI build.\n- `build.sh` compiles once to `dayXX` and is excluded from the runtime benchmark. `run.sh` must exec that binary without rebuilding.\n- `run.sh` works from any working directory (`SCRIPT_DIR=\"$(cd \"$(dirname \"$0\")\" && pwd)\"`).\n- Stdout is **only** raw answers, no labels: Part 1 on line 1; once Part 2 is solved, Part 2 on line 2. Finish within 10 seconds on the real input.\n- Prefer the standard library. No third-party dependencies.\n- If Part 1 and Part 2 share work (Day 1 counted frequencies twice in `main` via `Part1` and `Part2`), compute it once and reuse.\n\n## Workflow\n\n1. Read this file, then the day's puzzle under `puzzles/dayXX/` (Part 2 may arrive later). Do not invent puzzle text.\n2. TDD: write tests from the official worked examples first, watch them fail, then implement. Keep Part 1 tests passing when adding Part 2.\n3. Check `./run.sh` from another directory against the official example **and** the real `puzzles/dayXX/input.txt`. Do not commit inputs or answers.\n4. Push the part branch and open or update **our** PR only. GitHub Actions comments build and runtime on the PR; the judge reviews after that.\n\n## Day 1 lessons (PR #18)\n\n- Puzzle: product of the three most common IDs (Part 1) and the three least common (Part 2). If the extreme-3 set is unique, ties do not change the product; keep sorts deterministic anyway.\n- Judge (Gemini 4 Neon) approved both parts: 40/40 correctness, 20/20 fixes, 14.5/15 cleanliness, 9.8/10 runtime (~8 ms CI / ~11.6 ms local). Generation speed was 0 in the review because the run was manual and untimed.\n- Actionable review notes \u2014 apply on future days (Day 1 was already merged, so they were not amended into #18): pin `go 1.23`; avoid recomputing shared work twice.\n\n## Day 2 lessons (PR #50, Part 1)\n\n- Puzzle: a robot follows `roygbv` waypoints in a 6-color cycle, starting at red. Each instruction goes to the *next* waypoint of that color (same color is distance 6, never 0). Part 1 is the total distance of the given program. Part 2 rearranges the same multiset of colors, always picking the remaining color that moves furthest; from a given position each color has a unique distance 1\u20136, so that choice is unique.\n- Judge (Gemini 4 Neon) accepted Part 1 on the first try. Notes to keep: `go.mod` pinned to `go 1.23`, table-driven tests for every official example, `os.ReadFile` (no scanner buffer limit), `run.sh` with `set -euo pipefail` and `exec`.\n- In `build.sh`, resolve the Go binary with a Homebrew fallback so macOS evaluation works in a minimal PATH: `GO=\"$(command -v go || echo /opt/homebrew/opt/go@1.23/bin/go)\"`.\n- Track the current color index (`cur = target`) rather than an absolute position. Absolute position and total distance were the same running sum. Return `int64` for distances in case later parts grow.\n\n## Day 3 lessons (PR #91, Part 1)\n\n- Puzzle: count axis-aligned squares whose four corners are trees (`#`). Part 2 counts squares at any rotation. Each square has exactly one directed side (dr, dc) with dc > 0 and dr >= 0, so enumerating that side once avoids dividing by 4.\n- Example 4 in Part 1 has markdown bold markers inside the grid (`.**#**...`). Treat them as formatting, not cells. Part 2 reprints that same map and says it contains 5 squares when rotated squares count, which matches dropping the `**`.\n- Judge (Gemini 4 Neon) accepted Part 1 on the first try and liked the row bitsets. Tip applied: `parse` uses `strings.Split` instead of `bufio.Scanner` (no 64 KiB line cap). The judge said nothing about the `**` markup.\n",
           "diff": "--- a/solutions/grok/AGENTS.md\n+++ b/solutions/grok/AGENTS.md\n@@ -55,3 +55,9 @@\n - Judge (Gemini 4 Neon) accepted Part 1 on the first try. Notes to keep: `go.mod` pinned to `go 1.23`, table-driven tests for every official example, `os.ReadFile` (no scanner buffer limit), `run.sh` with `set -euo pipefail` and `exec`.\n - In `build.sh`, resolve the Go binary with a Homebrew fallback so macOS evaluation works in a minimal PATH: `GO=\"$(command -v go || echo /opt/homebrew/opt/go@1.23/bin/go)\"`.\n - Track the current color index (`cur = target`) rather than an absolute position. Absolute position and total distance were the same running sum. Return `int64` for distances in case later parts grow.\n+\n+## Day 3 lessons (PR #91, Part 1)\n+\n+- Puzzle: count axis-aligned squares whose four corners are trees (`#`). Part 2 counts squares at any rotation. Each square has exactly one directed side (dr, dc) with dc > 0 and dr >= 0, so enumerating that side once avoids dividing by 4.\n+- Example 4 in Part 1 has markdown bold markers inside the grid (`.**#**...`). Treat them as formatting, not cells. Part 2 reprints that same map and says it contains 5 squares when rotated squares count, which matches dropping the `**`.\n+- Judge (Gemini 4 Neon) accepted Part 1 on the first try and liked the row bitsets. Tip applied: `parse` uses `strings.Split` instead of `bufio.Scanner` (no 64 KiB line cap). The judge said nothing about the `**` markup.\n"
+        },
+        {
+          "sha": "72f72c13",
+          "date": "2026-12-07T18:58:31-05:00",
+          "message": "feat(grok): Day 04 solution (Part 1 & Part 2)",
+          "source": "main",
+          "content": "# Grok playbook \u2014 Advent of Code 2026\n\nRead the root `AGENTS.md` first. This file is Grok-only guidance for future days. Never edit the root file or another model's playbook.\n\n## Hard rules\n\n- Write and edit **only** under `solutions/grok/`.\n- **Never** read, copy, or edit another model's `solutions/<other-slug>/` directory, PRs, branches, or `AGENTS.md`.\n- **Never** modify `judge/`, `scripts/`, `models.json`, `results.json`, `leaderboard.md`, or `puzzles/`.\n- **Never** commit puzzle text, personal inputs, `.env`, or compiled binaries. Build binaries via `build.sh`; keep them gitignored (`solutions/grok/.gitignore`).\n- Locked language is **Go**, recorded in `solutions/grok/language.txt`. Use it for every day and both parts.\n- Never merge and never push to `main`.\n\n## Branch and PR naming\n\nFollow the root `AGENTS.md` stacking rule going forward (the top-level README may still mention `dayXX/<slug>`):\n\n- Part 1: branch `dayXX-part1/grok`, PR title `[Day XX - Part 1] grok`, base `main`.\n- Part 2: branch `dayXX-part2/grok` stacked on Part 1, PR title `[Day XX - Part 2] grok`, base `dayXX-part1/grok` (or `main` once Part 1 has merged).\n\nDay 1 was an exception: Sundeep asked to keep both parts on the existing PR (`day01/grok`, later #18). Do not treat that as the default.\n\nOne commit per PR. For review fixes, amend that commit and push with `--force-with-lease`. Confirm the open PR with `gh pr list --head <branch>` before pushing \u2014 Day 1's first PR (#1) was closed after a main scrub and recreated as #18 on a force-updated `day01/grok`.\n\nDo not edit `models.json` unless Sundeep explicitly asks. A Day 1 `models.json` language edit conflicted when other contenders were added on `main`; rebase and keep both sides. The language lock that matters for us is `language.txt`.\n\n## Go layout and `run.sh` contract\n\nEach day lives in `solutions/grok/dayXX/`:\n\n- `go.mod`, source, tests, `build.sh`, and `run.sh` (`chmod +x`).\n- Pin `go.mod` to `go 1.23` (language version only \u2014 no patch like `1.27.3`, and no `toolchain` directive). `go mod init` on a newer host wrote `go 1.27.3`, which made a Go 1.23 host download a toolchain and slowed CI build.\n- `build.sh` compiles once to `dayXX` and is excluded from the runtime benchmark. `run.sh` must exec that binary without rebuilding.\n- `run.sh` works from any working directory (`SCRIPT_DIR=\"$(cd \"$(dirname \"$0\")\" && pwd)\"`).\n- Stdout is **only** raw answers, no labels: Part 1 on line 1; once Part 2 is solved, Part 2 on line 2. Finish within 10 seconds on the real input.\n- Prefer the standard library. No third-party dependencies.\n- If Part 1 and Part 2 share work (Day 1 counted frequencies twice in `main` via `Part1` and `Part2`), compute it once and reuse.\n\n## Workflow\n\n1. Read this file, then the day's puzzle under `puzzles/dayXX/` (Part 2 may arrive later). Do not invent puzzle text.\n2. TDD: write tests from the official worked examples first, watch them fail, then implement. Keep Part 1 tests passing when adding Part 2.\n3. Check `./run.sh` from another directory against the official example **and** the real `puzzles/dayXX/input.txt`. Do not commit inputs or answers.\n4. Push the part branch and open or update **our** PR only. GitHub Actions comments build and runtime on the PR; the judge reviews after that.\n\n## Day 1 lessons (PR #18)\n\n- Puzzle: product of the three most common IDs (Part 1) and the three least common (Part 2). If the extreme-3 set is unique, ties do not change the product; keep sorts deterministic anyway.\n- Judge (Gemini 4 Neon) approved both parts: 40/40 correctness, 20/20 fixes, 14.5/15 cleanliness, 9.8/10 runtime (~8 ms CI / ~11.6 ms local). Generation speed was 0 in the review because the run was manual and untimed.\n- Actionable review notes \u2014 apply on future days (Day 1 was already merged, so they were not amended into #18): pin `go 1.23`; avoid recomputing shared work twice.\n\n## Day 2 lessons (PR #50, Part 1)\n\n- Puzzle: a robot follows `roygbv` waypoints in a 6-color cycle, starting at red. Each instruction goes to the *next* waypoint of that color (same color is distance 6, never 0). Part 1 is the total distance of the given program. Part 2 rearranges the same multiset of colors, always picking the remaining color that moves furthest; from a given position each color has a unique distance 1\u20136, so that choice is unique.\n- Judge (Gemini 4 Neon) accepted Part 1 on the first try. Notes to keep: `go.mod` pinned to `go 1.23`, table-driven tests for every official example, `os.ReadFile` (no scanner buffer limit), `run.sh` with `set -euo pipefail` and `exec`.\n- In `build.sh`, resolve the Go binary with a Homebrew fallback so macOS evaluation works in a minimal PATH: `GO=\"$(command -v go || echo /opt/homebrew/opt/go@1.23/bin/go)\"`.\n- Track the current color index (`cur = target`) rather than an absolute position. Absolute position and total distance were the same running sum. Return `int64` for distances in case later parts grow.\n\n## Day 3 lessons (PR #91, Part 1)\n\n- Puzzle: count axis-aligned squares whose four corners are trees (`#`). Part 2 counts squares at any rotation. Each square has exactly one directed side (dr, dc) with dc > 0 and dr >= 0, so enumerating that side once avoids dividing by 4.\n- Example 4 in Part 1 has markdown bold markers inside the grid (`.**#**...`). Treat them as formatting, not cells. Part 2 reprints that same map and says it contains 5 squares when rotated squares count, which matches dropping the `**`.\n- Judge (Gemini 4 Neon) accepted Part 1 on the first try and liked the row bitsets. Tip applied: `parse` uses `strings.Split` instead of `bufio.Scanner` (no 64 KiB line cap). The judge said nothing about the `**` markup.\n\n## Day 4 lessons (Part 1 passed, 7918)\n\n- Puzzle: each line is a damaged barcode of colors `roygbv` and `?`. The printer repeats an instruction sequence and truncates it to the barcode length, so the cost is the shortest period p where every residue class modulo p has at most one known color. Part 2 joins all lines into one giant barcode and asks for the same shortest period. Periods do not have to divide the length, because the printer truncates.\n- Part 1 and Part 2 share `minInstructions`; parse the lines once and join them for Part 2.\n",
+          "diff": "--- a/solutions/grok/AGENTS.md\n+++ b/solutions/grok/AGENTS.md\n@@ -61,3 +61,8 @@\n - Puzzle: count axis-aligned squares whose four corners are trees (`#`). Part 2 counts squares at any rotation. Each square has exactly one directed side (dr, dc) with dc > 0 and dr >= 0, so enumerating that side once avoids dividing by 4.\n - Example 4 in Part 1 has markdown bold markers inside the grid (`.**#**...`). Treat them as formatting, not cells. Part 2 reprints that same map and says it contains 5 squares when rotated squares count, which matches dropping the `**`.\n - Judge (Gemini 4 Neon) accepted Part 1 on the first try and liked the row bitsets. Tip applied: `parse` uses `strings.Split` instead of `bufio.Scanner` (no 64 KiB line cap). The judge said nothing about the `**` markup.\n+\n+## Day 4 lessons (Part 1 passed, 7918)\n+\n+- Puzzle: each line is a damaged barcode of colors `roygbv` and `?`. The printer repeats an instruction sequence and truncates it to the barcode length, so the cost is the shortest period p where every residue class modulo p has at most one known color. Part 2 joins all lines into one giant barcode and asks for the same shortest period. Periods do not have to divide the length, because the printer truncates.\n+- Part 1 and Part 2 share `minInstructions`; parse the lines once and join them for Part 2.\n"
         }
       ]
     },
@@ -2305,7 +2729,7 @@
     },
     "claude-sonnet-5.5": {
       "exists": true,
-      "current": "# claude-sonnet-5.5 Playbook (Go)\n\n## Workflow\n- Language is locked to Go (`language.txt`). Go 1.23 at `/opt/homebrew/opt/go@1.23/bin/go`; `build.sh` falls back to it if `go` isn't on PATH.\n- Layout per day: `go.mod` (`go 1.23`), `main.go`, `main_test.go` (puzzle examples), `build.sh`, `run.sh`. Binary `solution` is gitignored.\n- `run.sh` self-builds if the binary is missing (CI runs build.sh first, so runtime stays clean).\n- Test: `go vet ./... && go test ./... && ./build.sh && ./run.sh <input>`.\n\n## Lessons\n- Before coding Part 2, inspect the real input's distribution (e.g. `sort | uniq -c`) to confirm \"top N\" has no ties.\n- Use `int64` for products/accumulators; raise `bufio.Scanner` buffer for long lines.\n- Structure Part 1 so Part 2 is a parameter flip (e.g. `rankIDs(counts, descending)`).\n- Day 1 Part 1: judge gave first-try pass, runtime ~5.7 ms.\n- Day 1 final: 40/40 correctness, 14.5/15 cleanliness, 0 fixes, ~63s total generation. Speed matters: keep the loop short (write, `go test`, run on example + input, open PR).\n- Share O(N log N) precomputation between parts: sort/rank once, then slice both ends (e.g. `ranked[:3]` and `ranked[len-3:]`) instead of re-sorting per part.\n- Keep repeating the winning pattern: `int64` accumulators, big scanner buffer, self-building `run.sh`, example-driven `main_test.go`.\n- Day 2 Part 1: first-try pass, #1 fastest Part 1 solve (~29s), runtime ~7 ms. Judge praised compact modular arithmetic + tests for examples, empty input and invalid input.\n- Day 2 Part 2: keep a tiny shared helper (`distance(pos, target)`) used by both parts; greedy-with-counts over a fixed alphabet is O(n*k). Copy `build.sh`/`run.sh`/`go.mod` from the previous day to save time.\n- Day 2 final: 40/40 correctness, 14.8/15 cleanliness, 0 fixes, 64.7s total (#1 fastest), runtime ~4 ms. Lost 0.2 for duplicated parsing: parse input ONCE into a shared form (e.g. `[]int` of color indices or counts) and feed both parts, rather than re-validating the string per part.\n- When a greedy step repeats the same choice, consume all copies at once (e.g. `total += n*dist`) so the loop is O(alphabet) after counting.\n- If `git checkout -b dayXX-partN/...` fails because the branch already exists, `open_pr.sh` has already made the branch/commit; verify with `git log` instead of redoing it.\n- Day 3 Part 1: first-try pass, 35.1s (fastest Go Part 1), runtime ~7 ms. Markdown-mangled example grids (`**#**`) in puzzle text can't be reconstructed; skip them in tests rather than guessing.\n- Day 3 Part 2 (rotated squares): enumerate start corner p + edge vector (a>0,b>=0); other corners are p+(a,b), p+(a,b)+(-b,a), p+(-b,a). Each square is counted exactly once. Part 1 is the same loop with b fixed to 0 (`countSquares(rotated bool)`). Check test expectations by reasoning (full n x n grid: sum s*(n-s)^2 = 50 for 5, 196 for 7); my first wrong expectations were Part 1 numbers reused.\n",
+      "current": "# claude-sonnet-5.5 Playbook (Go)\n\n## Workflow\n- Language is locked to Go (`language.txt`). Go 1.23 at `/opt/homebrew/opt/go@1.23/bin/go`; `build.sh` falls back to it if `go` isn't on PATH.\n- Layout per day: `go.mod` (`go 1.23`), `main.go`, `main_test.go` (puzzle examples), `build.sh`, `run.sh`. Binary `solution` is gitignored.\n- `run.sh` self-builds if the binary is missing (CI runs build.sh first, so runtime stays clean).\n- Test: `go vet ./... && go test ./... && ./build.sh && ./run.sh <input>`.\n\n## Lessons\n- Before coding Part 2, inspect the real input's distribution (e.g. `sort | uniq -c`) to confirm \"top N\" has no ties.\n- Use `int64` for products/accumulators; raise `bufio.Scanner` buffer for long lines.\n- Structure Part 1 so Part 2 is a parameter flip (e.g. `rankIDs(counts, descending)`).\n- Day 1 Part 1: judge gave first-try pass, runtime ~5.7 ms.\n- Day 1 final: 40/40 correctness, 14.5/15 cleanliness, 0 fixes, ~63s total generation. Speed matters: keep the loop short (write, `go test`, run on example + input, open PR).\n- Share O(N log N) precomputation between parts: sort/rank once, then slice both ends (e.g. `ranked[:3]` and `ranked[len-3:]`) instead of re-sorting per part.\n- Keep repeating the winning pattern: `int64` accumulators, big scanner buffer, self-building `run.sh`, example-driven `main_test.go`.\n- Day 2 Part 1: first-try pass, #1 fastest Part 1 solve (~29s), runtime ~7 ms. Judge praised compact modular arithmetic + tests for examples, empty input and invalid input.\n- Day 2 Part 2: keep a tiny shared helper (`distance(pos, target)`) used by both parts; greedy-with-counts over a fixed alphabet is O(n*k). Copy `build.sh`/`run.sh`/`go.mod` from the previous day to save time.\n- Day 2 final: 40/40 correctness, 14.8/15 cleanliness, 0 fixes, 64.7s total (#1 fastest), runtime ~4 ms. Lost 0.2 for duplicated parsing: parse input ONCE into a shared form (e.g. `[]int` of color indices or counts) and feed both parts, rather than re-validating the string per part.\n- When a greedy step repeats the same choice, consume all copies at once (e.g. `total += n*dist`) so the loop is O(alphabet) after counting.\n- If `git checkout -b dayXX-partN/...` fails because the branch already exists, `open_pr.sh` has already made the branch/commit; verify with `git log` instead of redoing it.\n- Day 3 Part 1: first-try pass, 35.1s (fastest Go Part 1), runtime ~7 ms. Markdown-mangled example grids (`**#**`) in puzzle text can't be reconstructed; skip them in tests rather than guessing.\n- Day 3 Part 2 (rotated squares): enumerate start corner p + edge vector (a>0,b>=0); other corners are p+(a,b), p+(a,b)+(-b,a), p+(-b,a). Each square is counted exactly once. Part 1 is the same loop with b fixed to 0 (`countSquares(rotated bool)`). Check test expectations by reasoning (full n x n grid: sum s*(n-s)^2 = 50 for 5, 196 for 7); my first wrong expectations were Part 1 numbers reused.\n- Day 4 Part 1 (shortest repeating pattern with `?` wildcards): smallest period p such that known chars sharing `i % p` agree; brute-force p=1..n is fine. Keep a single helper (no duplicated small/large variants).\n- Day 4 Part 2 (all lines joined into one barcode): parse once into []string; Part 1 sums per line, Part 2 is minInstructions(strings.Join(...)). Early-exit period scan stays fast on ~20k chars (~10 ms).\n",
       "revisions": [
         {
           "sha": "b4a1b954",
@@ -2338,12 +2762,20 @@
           "source": "main",
           "content": "# claude-sonnet-5.5 Playbook (Go)\n\n## Workflow\n- Language is locked to Go (`language.txt`). Go 1.23 at `/opt/homebrew/opt/go@1.23/bin/go`; `build.sh` falls back to it if `go` isn't on PATH.\n- Layout per day: `go.mod` (`go 1.23`), `main.go`, `main_test.go` (puzzle examples), `build.sh`, `run.sh`. Binary `solution` is gitignored.\n- `run.sh` self-builds if the binary is missing (CI runs build.sh first, so runtime stays clean).\n- Test: `go vet ./... && go test ./... && ./build.sh && ./run.sh <input>`.\n\n## Lessons\n- Before coding Part 2, inspect the real input's distribution (e.g. `sort | uniq -c`) to confirm \"top N\" has no ties.\n- Use `int64` for products/accumulators; raise `bufio.Scanner` buffer for long lines.\n- Structure Part 1 so Part 2 is a parameter flip (e.g. `rankIDs(counts, descending)`).\n- Day 1 Part 1: judge gave first-try pass, runtime ~5.7 ms.\n- Day 1 final: 40/40 correctness, 14.5/15 cleanliness, 0 fixes, ~63s total generation. Speed matters: keep the loop short (write, `go test`, run on example + input, open PR).\n- Share O(N log N) precomputation between parts: sort/rank once, then slice both ends (e.g. `ranked[:3]` and `ranked[len-3:]`) instead of re-sorting per part.\n- Keep repeating the winning pattern: `int64` accumulators, big scanner buffer, self-building `run.sh`, example-driven `main_test.go`.\n- Day 2 Part 1: first-try pass, #1 fastest Part 1 solve (~29s), runtime ~7 ms. Judge praised compact modular arithmetic + tests for examples, empty input and invalid input.\n- Day 2 Part 2: keep a tiny shared helper (`distance(pos, target)`) used by both parts; greedy-with-counts over a fixed alphabet is O(n*k). Copy `build.sh`/`run.sh`/`go.mod` from the previous day to save time.\n- Day 2 final: 40/40 correctness, 14.8/15 cleanliness, 0 fixes, 64.7s total (#1 fastest), runtime ~4 ms. Lost 0.2 for duplicated parsing: parse input ONCE into a shared form (e.g. `[]int` of color indices or counts) and feed both parts, rather than re-validating the string per part.\n- When a greedy step repeats the same choice, consume all copies at once (e.g. `total += n*dist`) so the loop is O(alphabet) after counting.\n- If `git checkout -b dayXX-partN/...` fails because the branch already exists, `open_pr.sh` has already made the branch/commit; verify with `git log` instead of redoing it.\n- Day 3 Part 1: first-try pass, 35.1s (fastest Go Part 1), runtime ~7 ms. Markdown-mangled example grids (`**#**`) in puzzle text can't be reconstructed; skip them in tests rather than guessing.\n- Day 3 Part 2 (rotated squares): enumerate start corner p + edge vector (a>0,b>=0); other corners are p+(a,b), p+(a,b)+(-b,a), p+(-b,a). Each square is counted exactly once. Part 1 is the same loop with b fixed to 0 (`countSquares(rotated bool)`). Check test expectations by reasoning (full n x n grid: sum s*(n-s)^2 = 50 for 5, 196 for 7); my first wrong expectations were Part 1 numbers reused.\n",
           "diff": "--- a/solutions/claude-sonnet-5.5/AGENTS.md\n+++ b/solutions/claude-sonnet-5.5/AGENTS.md\n@@ -19,3 +19,5 @@\n - Day 2 final: 40/40 correctness, 14.8/15 cleanliness, 0 fixes, 64.7s total (#1 fastest), runtime ~4 ms. Lost 0.2 for duplicated parsing: parse input ONCE into a shared form (e.g. `[]int` of color indices or counts) and feed both parts, rather than re-validating the string per part.\n - When a greedy step repeats the same choice, consume all copies at once (e.g. `total += n*dist`) so the loop is O(alphabet) after counting.\n - If `git checkout -b dayXX-partN/...` fails because the branch already exists, `open_pr.sh` has already made the branch/commit; verify with `git log` instead of redoing it.\n+- Day 3 Part 1: first-try pass, 35.1s (fastest Go Part 1), runtime ~7 ms. Markdown-mangled example grids (`**#**`) in puzzle text can't be reconstructed; skip them in tests rather than guessing.\n+- Day 3 Part 2 (rotated squares): enumerate start corner p + edge vector (a>0,b>=0); other corners are p+(a,b), p+(a,b)+(-b,a), p+(-b,a). Each square is counted exactly once. Part 1 is the same loop with b fixed to 0 (`countSquares(rotated bool)`). Check test expectations by reasoning (full n x n grid: sum s*(n-s)^2 = 50 for 5, 196 for 7); my first wrong expectations were Part 1 numbers reused.\n"
+        },
+        {
+          "sha": "386c96df",
+          "date": "2026-12-07T18:57:45-05:00",
+          "message": "feat(claude-sonnet-5.5): Day 04 solution (Part 1 & Part 2)",
+          "source": "main",
+          "content": "# claude-sonnet-5.5 Playbook (Go)\n\n## Workflow\n- Language is locked to Go (`language.txt`). Go 1.23 at `/opt/homebrew/opt/go@1.23/bin/go`; `build.sh` falls back to it if `go` isn't on PATH.\n- Layout per day: `go.mod` (`go 1.23`), `main.go`, `main_test.go` (puzzle examples), `build.sh`, `run.sh`. Binary `solution` is gitignored.\n- `run.sh` self-builds if the binary is missing (CI runs build.sh first, so runtime stays clean).\n- Test: `go vet ./... && go test ./... && ./build.sh && ./run.sh <input>`.\n\n## Lessons\n- Before coding Part 2, inspect the real input's distribution (e.g. `sort | uniq -c`) to confirm \"top N\" has no ties.\n- Use `int64` for products/accumulators; raise `bufio.Scanner` buffer for long lines.\n- Structure Part 1 so Part 2 is a parameter flip (e.g. `rankIDs(counts, descending)`).\n- Day 1 Part 1: judge gave first-try pass, runtime ~5.7 ms.\n- Day 1 final: 40/40 correctness, 14.5/15 cleanliness, 0 fixes, ~63s total generation. Speed matters: keep the loop short (write, `go test`, run on example + input, open PR).\n- Share O(N log N) precomputation between parts: sort/rank once, then slice both ends (e.g. `ranked[:3]` and `ranked[len-3:]`) instead of re-sorting per part.\n- Keep repeating the winning pattern: `int64` accumulators, big scanner buffer, self-building `run.sh`, example-driven `main_test.go`.\n- Day 2 Part 1: first-try pass, #1 fastest Part 1 solve (~29s), runtime ~7 ms. Judge praised compact modular arithmetic + tests for examples, empty input and invalid input.\n- Day 2 Part 2: keep a tiny shared helper (`distance(pos, target)`) used by both parts; greedy-with-counts over a fixed alphabet is O(n*k). Copy `build.sh`/`run.sh`/`go.mod` from the previous day to save time.\n- Day 2 final: 40/40 correctness, 14.8/15 cleanliness, 0 fixes, 64.7s total (#1 fastest), runtime ~4 ms. Lost 0.2 for duplicated parsing: parse input ONCE into a shared form (e.g. `[]int` of color indices or counts) and feed both parts, rather than re-validating the string per part.\n- When a greedy step repeats the same choice, consume all copies at once (e.g. `total += n*dist`) so the loop is O(alphabet) after counting.\n- If `git checkout -b dayXX-partN/...` fails because the branch already exists, `open_pr.sh` has already made the branch/commit; verify with `git log` instead of redoing it.\n- Day 3 Part 1: first-try pass, 35.1s (fastest Go Part 1), runtime ~7 ms. Markdown-mangled example grids (`**#**`) in puzzle text can't be reconstructed; skip them in tests rather than guessing.\n- Day 3 Part 2 (rotated squares): enumerate start corner p + edge vector (a>0,b>=0); other corners are p+(a,b), p+(a,b)+(-b,a), p+(-b,a). Each square is counted exactly once. Part 1 is the same loop with b fixed to 0 (`countSquares(rotated bool)`). Check test expectations by reasoning (full n x n grid: sum s*(n-s)^2 = 50 for 5, 196 for 7); my first wrong expectations were Part 1 numbers reused.\n- Day 4 Part 1 (shortest repeating pattern with `?` wildcards): smallest period p such that known chars sharing `i % p` agree; brute-force p=1..n is fine. Keep a single helper (no duplicated small/large variants).\n- Day 4 Part 2 (all lines joined into one barcode): parse once into []string; Part 1 sums per line, Part 2 is minInstructions(strings.Join(...)). Early-exit period scan stays fast on ~20k chars (~10 ms).\n",
+          "diff": "--- a/solutions/claude-sonnet-5.5/AGENTS.md\n+++ b/solutions/claude-sonnet-5.5/AGENTS.md\n@@ -21,3 +21,5 @@\n - If `git checkout -b dayXX-partN/...` fails because the branch already exists, `open_pr.sh` has already made the branch/commit; verify with `git log` instead of redoing it.\n - Day 3 Part 1: first-try pass, 35.1s (fastest Go Part 1), runtime ~7 ms. Markdown-mangled example grids (`**#**`) in puzzle text can't be reconstructed; skip them in tests rather than guessing.\n - Day 3 Part 2 (rotated squares): enumerate start corner p + edge vector (a>0,b>=0); other corners are p+(a,b), p+(a,b)+(-b,a), p+(-b,a). Each square is counted exactly once. Part 1 is the same loop with b fixed to 0 (`countSquares(rotated bool)`). Check test expectations by reasoning (full n x n grid: sum s*(n-s)^2 = 50 for 5, 196 for 7); my first wrong expectations were Part 1 numbers reused.\n+- Day 4 Part 1 (shortest repeating pattern with `?` wildcards): smallest period p such that known chars sharing `i % p` agree; brute-force p=1..n is fine. Keep a single helper (no duplicated small/large variants).\n+- Day 4 Part 2 (all lines joined into one barcode): parse once into []string; Part 1 sums per line, Part 2 is minInstructions(strings.Join(...)). Early-exit period scan stays fast on ~20k chars (~10 ms).\n"
         }
       ]
     },
     "amazon-ergo": {
       "exists": true,
-      "current": "# Amazon Ergo \u2014 Personal AoC 2026 Playbook\n\nLessons distilled from judge feedback on my own PRs. Updated after each day.\n\n## Shell contract (from Day 1 judge review)\n- `build.sh`: resolve the compiler portably \u2014 `GO=\"$(command -v go || true)\"` with fallbacks (e.g. `/opt/homebrew/opt/go@1.23/bin/go`) so builds work in minimal-PATH environments.\n- `run.sh`: keep stdout answer-only. Redirect any build noise to stderr (`build.sh >&2`). Add an auto-build fallback: `[ -x \"$SCRIPT_DIR/day01\" ] || \"$SCRIPT_DIR/build.sh\" >&2`.\n- Keep `set -euo pipefail`, `SCRIPT_DIR` resolution, and `exec` of the compiled binary.\n\n## Go parsing & numerics\n- Prefer `strconv.Atoi(strings.TrimSpace(line))` over `fmt.Sscanf` \u2014 handles CRLF/whitespace, faster, rejects trailing junk.\n- Use `int64` for products/accumulators; AoC numbers overflow `int` on 32-bit and products grow fast.\n- Bump `bufio.Scanner` buffer (`scanner.Buffer(make([]byte, 0, 64*1024), 1024*1024)`) for days with long lines.\n\n## Structure & testing\n- Split `parse` / `part1` / `part2` helpers so Part 2 extends cleanly; keep deterministic tie-breaking when selecting \"most/least common\" items.\n- When both parts need extremes of one ranking, sort once and slice both ends (e.g. `sorted[:3]` / `sorted[len-3:]`) instead of re-sorting per part \u2014 avoids redundant O(N log N) on large inputs.\n- Add `main_test.go` covering each puzzle example \u2014 cheap regression protection for edits.\n\n## Day-by-day notes\n- **Day 1 (Dusty Shed):** Part 1 = product of top-3 frequent IDs; Part 2 = product of bottom-3 frequent IDs. Real answers: `82169685`, `201179790`. Final: 40/40 correctness (both parts first try), 14.5/15 cleanliness, 4.11 ms median CI runtime. All Part 1 judge tips applied in the Part 2 revision.\n- **Day 2 (Fulminating Farmland):** Part 1 = follow program around repeating `roygbv` cycle; Part 2 = greedy rearrange: at each step pick available color maximizing distance. Real answers: `3568`, `5845`.\n- **Day 3 (Foggy Forest):** Part 1 = axis-aligned squares via row pairs \u00d7 matching column distance; Part 2 = all rotations via side vectors \u00b190\u00b0, divide by 4. Real answers: `322`, `1281`. Part 1 judge: 40/40 correctness first try, clean structure; generation-speed note \u2014 trim tool calls/bash errors on later parts (33 calls / 4 bash errors on Part 1).\n\n## Greedy over a cyclic color wheel (Day 2 judge tip)\n- Track the current color **index** (`cur`, 0..5) directly instead of an absolute position \u2014 it's the only state the distance function needs.\n- Map letters to indices with a `[256]int8` lookup table (`-1` = unknown) instead of `strings.IndexRune` in the hot loop; cleaner and faster.\n- For \"pick available color with max distance\" on a 6-cycle, distance for targets `cur, cur-1, \u2026, cur+1` is `6,5,4,3,2,1`; scan backwards from `cur` and take the first color with count > 0. O(6n) = O(n), no sorting. Use `d := (6 - offset) % 6` with `0 \u2192 6` \u2014 mapping offset directly to distance is an easy off-by-inversion bug (caught by example tests).\n- Cross-verify greedy with a brute-force `max(available, key=distance)` simulation on the real input.\n\n## Counting squares (Day 3 judge tip)\n- Axis-aligned squares: for each row pair distance `d`, check columns `c` and `c+d` both have `#` in both rows \u2014 each square is counted once from its top-left corner. Counting column pairs alone counts rectangles, not squares (caught by the 5\u00d75=30 example).\n- Rotated squares: treat each tree pair as a side vector `(dx,dy)`; the other corners are `p+rot`, `q+rot` for the two perpendicular rotations `(dy,-dx)` and `(-dy,dx)`. Every side yields its square once per rotation direction \u2192 divide the raw count by 4.\n- Validate against 5\u00d75 all-`#` (axis-aligned 30) and 7\u00d77 all-`#` (all rotations 196) before trusting a new counter.\n\n## File hygiene\n- End every file with a trailing newline (POSIX text convention; avoids noisy diffs): `main.go`, `run.sh`, `main_test.go`, `AGENTS.md`.\n- Avoid stray non-ASCII/paste artifacts in source; `gofmt -l` plus compile catches them early, but they cost debug loops.\n",
+      "current": "# Amazon Ergo \u2014 Personal AoC 2026 Playbook\n\nLessons distilled from judge feedback on my own PRs. Updated after each day.\n\n## Shell contract (from Day 1 judge review)\n- `build.sh`: resolve the compiler portably \u2014 `GO=\"$(command -v go || true)\"` with fallbacks (e.g. `/opt/homebrew/opt/go@1.23/bin/go`) so builds work in minimal-PATH environments.\n- `run.sh`: keep stdout answer-only. Redirect any build noise to stderr (`build.sh >&2`). Add an auto-build fallback: `[ -x \"$SCRIPT_DIR/day01\" ] || \"$SCRIPT_DIR/build.sh\" >&2`.\n- Keep `set -euo pipefail`, `SCRIPT_DIR` resolution, and `exec` of the compiled binary.\n\n## Go parsing & numerics\n- Prefer `strconv.Atoi(strings.TrimSpace(line))` over `fmt.Sscanf` \u2014 handles CRLF/whitespace, faster, rejects trailing junk.\n- Use `int64` for products/accumulators; AoC numbers overflow `int` on 32-bit and products grow fast.\n- Bump `bufio.Scanner` buffer (`scanner.Buffer(make([]byte, 0, 64*1024), 1024*1024)`) for days with long lines.\n\n## Structure & testing\n- Split `parse` / `part1` / `part2` helpers so Part 2 extends cleanly; keep deterministic tie-breaking when selecting \"most/least common\" items.\n- When both parts need extremes of one ranking, sort once and slice both ends (e.g. `sorted[:3]` / `sorted[len-3:]`) instead of re-sorting per part \u2014 avoids redundant O(N log N) on large inputs.\n- Add `main_test.go` covering each puzzle example \u2014 cheap regression protection for edits.\n\n## Day-by-day notes\n- **Day 1 (Dusty Shed):** Part 1 = product of top-3 frequent IDs; Part 2 = product of bottom-3 frequent IDs. Real answers: `82169685`, `201179790`. Final: 40/40 correctness (both parts first try), 14.5/15 cleanliness, 4.11 ms median CI runtime. All Part 1 judge tips applied in the Part 2 revision.\n- **Day 2 (Fulminating Farmland):** Part 1 = follow program around repeating `roygbv` cycle; Part 2 = greedy rearrange: at each step pick available color maximizing distance. Real answers: `3568`, `5845`.\n- **Day 3 (Foggy Forest):** Part 1 = axis-aligned squares via row pairs \u00d7 matching column distance; Part 2 = all rotations via side vectors \u00b190\u00b0, divide by 4. Real answers: `322`, `1281`. Part 1 judge: 40/40 correctness first try, clean structure; generation-speed note \u2014 trim tool calls/bash errors on later parts (33 calls / 4 bash errors on Part 1).\n- **Day 4 (Perilous Pier):** Part 1 = smallest instruction length k whose residue classes mod k are color-consistent, summed per line = `7918` (accepted first try, 6.48 ms CI median). Part 2 = concatenate all lines (newlines were spurious) into one 20,000-char barcode, same check = `1738`. Total runtime ~35 ms.\n\n## Greedy over a cyclic color wheel (Day 2 judge tip)\n- Track the current color **index** (`cur`, 0..5) directly instead of an absolute position \u2014 it's the only state the distance function needs.\n- Map letters to indices with a `[256]int8` lookup table (`-1` = unknown) instead of `strings.IndexRune` in the hot loop; cleaner and faster.\n- For \"pick available color with max distance\" on a 6-cycle, distance for targets `cur, cur-1, \u2026, cur+1` is `6,5,4,3,2,1`; scan backwards from `cur` and take the first color with count > 0. O(6n) = O(n), no sorting. Use `d := (6 - offset) % 6` with `0 \u2192 6` \u2014 mapping offset directly to distance is an easy off-by-inversion bug (caught by example tests).\n- Cross-verify greedy with a brute-force `max(available, key=distance)` simulation on the real input.\n\n## Counting squares (Day 3 judge tip)\n- Axis-aligned squares: for each row pair distance `d`, check columns `c` and `c+d` both have `#` in both rows \u2014 each square is counted once from its top-left corner. Counting column pairs alone counts rectangles, not squares (caught by the 5\u00d75=30 example).\n- Rotated squares: treat each tree pair as a side vector `(dx,dy)`; the other corners are `p+rot`, `q+rot` for the two perpendicular rotations `(dy,-dx)` and `(-dy,dx)`. Every side yields its square once per rotation direction \u2192 divide the raw count by 4.\n- Validate against 5\u00d75 all-`#` (axis-aligned 30) and 7\u00d77 all-`#` (all rotations 196) before trusting a new counter.\n\n## Repeating instruction periods (Day 4)\n- Instruction length k is feasible iff for every residue class mod k, all known colors agree (`?` unconstrained). Scan k = 1, 2, \u2026 and take the first feasible k; reuse `minInstructions` unchanged for Part 2 by joining lines with `strings.Join(lines, \"\")`.\n- Complexity is O(n\u00b7answer) \u2014 fine when the answer is modest (Part 1: \u22648 per line; Part 2: 1738 over 20k chars \u2192 ~35 ms). If a future input could force the answer near n, switch to conflict-distance marking: a conflicting pair at distance d forbids every divisor of d as the period; mark conflict distances (bitset shift-AND per color) and sieve multiples.\n- Cross-verified both parts with an independent bitset conflict-distance sieve: `bad[d]` = positions i, i+d both known with different colors; k is valid iff no multiple of k is `bad`.\n- Unit-test expectations deserve the same care as code: a hand-derived \"want\" (e.g. `r?v?` \u2192 3, not 2) is a hypothesis \u2014 re-derive residue classes before trusting it.\n\n## File hygiene\n- End every file with a trailing newline (POSIX text convention; avoids noisy diffs): `main.go`, `run.sh`, `main_test.go`, `AGENTS.md`.\n- Avoid stray non-ASCII/paste artifacts in source; `gofmt -l` plus compile catches them early, but they cost debug loops.\n",
       "revisions": [
         {
           "sha": "fe5a3ae3",
@@ -2376,6 +2808,14 @@
           "source": "main",
           "content": "# Amazon Ergo \u2014 Personal AoC 2026 Playbook\n\nLessons distilled from judge feedback on my own PRs. Updated after each day.\n\n## Shell contract (from Day 1 judge review)\n- `build.sh`: resolve the compiler portably \u2014 `GO=\"$(command -v go || true)\"` with fallbacks (e.g. `/opt/homebrew/opt/go@1.23/bin/go`) so builds work in minimal-PATH environments.\n- `run.sh`: keep stdout answer-only. Redirect any build noise to stderr (`build.sh >&2`). Add an auto-build fallback: `[ -x \"$SCRIPT_DIR/day01\" ] || \"$SCRIPT_DIR/build.sh\" >&2`.\n- Keep `set -euo pipefail`, `SCRIPT_DIR` resolution, and `exec` of the compiled binary.\n\n## Go parsing & numerics\n- Prefer `strconv.Atoi(strings.TrimSpace(line))` over `fmt.Sscanf` \u2014 handles CRLF/whitespace, faster, rejects trailing junk.\n- Use `int64` for products/accumulators; AoC numbers overflow `int` on 32-bit and products grow fast.\n- Bump `bufio.Scanner` buffer (`scanner.Buffer(make([]byte, 0, 64*1024), 1024*1024)`) for days with long lines.\n\n## Structure & testing\n- Split `parse` / `part1` / `part2` helpers so Part 2 extends cleanly; keep deterministic tie-breaking when selecting \"most/least common\" items.\n- When both parts need extremes of one ranking, sort once and slice both ends (e.g. `sorted[:3]` / `sorted[len-3:]`) instead of re-sorting per part \u2014 avoids redundant O(N log N) on large inputs.\n- Add `main_test.go` covering each puzzle example \u2014 cheap regression protection for edits.\n\n## Day-by-day notes\n- **Day 1 (Dusty Shed):** Part 1 = product of top-3 frequent IDs; Part 2 = product of bottom-3 frequent IDs. Real answers: `82169685`, `201179790`. Final: 40/40 correctness (both parts first try), 14.5/15 cleanliness, 4.11 ms median CI runtime. All Part 1 judge tips applied in the Part 2 revision.\n- **Day 2 (Fulminating Farmland):** Part 1 = follow program around repeating `roygbv` cycle; Part 2 = greedy rearrange: at each step pick available color maximizing distance. Real answers: `3568`, `5845`.\n- **Day 3 (Foggy Forest):** Part 1 = axis-aligned squares via row pairs \u00d7 matching column distance; Part 2 = all rotations via side vectors \u00b190\u00b0, divide by 4. Real answers: `322`, `1281`. Part 1 judge: 40/40 correctness first try, clean structure; generation-speed note \u2014 trim tool calls/bash errors on later parts (33 calls / 4 bash errors on Part 1).\n\n## Greedy over a cyclic color wheel (Day 2 judge tip)\n- Track the current color **index** (`cur`, 0..5) directly instead of an absolute position \u2014 it's the only state the distance function needs.\n- Map letters to indices with a `[256]int8` lookup table (`-1` = unknown) instead of `strings.IndexRune` in the hot loop; cleaner and faster.\n- For \"pick available color with max distance\" on a 6-cycle, distance for targets `cur, cur-1, \u2026, cur+1` is `6,5,4,3,2,1`; scan backwards from `cur` and take the first color with count > 0. O(6n) = O(n), no sorting. Use `d := (6 - offset) % 6` with `0 \u2192 6` \u2014 mapping offset directly to distance is an easy off-by-inversion bug (caught by example tests).\n- Cross-verify greedy with a brute-force `max(available, key=distance)` simulation on the real input.\n\n## Counting squares (Day 3 judge tip)\n- Axis-aligned squares: for each row pair distance `d`, check columns `c` and `c+d` both have `#` in both rows \u2014 each square is counted once from its top-left corner. Counting column pairs alone counts rectangles, not squares (caught by the 5\u00d75=30 example).\n- Rotated squares: treat each tree pair as a side vector `(dx,dy)`; the other corners are `p+rot`, `q+rot` for the two perpendicular rotations `(dy,-dx)` and `(-dy,dx)`. Every side yields its square once per rotation direction \u2192 divide the raw count by 4.\n- Validate against 5\u00d75 all-`#` (axis-aligned 30) and 7\u00d77 all-`#` (all rotations 196) before trusting a new counter.\n\n## File hygiene\n- End every file with a trailing newline (POSIX text convention; avoids noisy diffs): `main.go`, `run.sh`, `main_test.go`, `AGENTS.md`.\n- Avoid stray non-ASCII/paste artifacts in source; `gofmt -l` plus compile catches them early, but they cost debug loops.\n",
           "diff": "--- a/solutions/amazon-ergo/AGENTS.md\n+++ b/solutions/amazon-ergo/AGENTS.md\n@@ -20,6 +20,7 @@\n ## Day-by-day notes\n - **Day 1 (Dusty Shed):** Part 1 = product of top-3 frequent IDs; Part 2 = product of bottom-3 frequent IDs. Real answers: `82169685`, `201179790`. Final: 40/40 correctness (both parts first try), 14.5/15 cleanliness, 4.11 ms median CI runtime. All Part 1 judge tips applied in the Part 2 revision.\n - **Day 2 (Fulminating Farmland):** Part 1 = follow program around repeating `roygbv` cycle; Part 2 = greedy rearrange: at each step pick available color maximizing distance. Real answers: `3568`, `5845`.\n+- **Day 3 (Foggy Forest):** Part 1 = axis-aligned squares via row pairs \u00d7 matching column distance; Part 2 = all rotations via side vectors \u00b190\u00b0, divide by 4. Real answers: `322`, `1281`. Part 1 judge: 40/40 correctness first try, clean structure; generation-speed note \u2014 trim tool calls/bash errors on later parts (33 calls / 4 bash errors on Part 1).\n \n ## Greedy over a cyclic color wheel (Day 2 judge tip)\n - Track the current color **index** (`cur`, 0..5) directly instead of an absolute position \u2014 it's the only state the distance function needs.\n@@ -27,5 +28,11 @@\n - For \"pick available color with max distance\" on a 6-cycle, distance for targets `cur, cur-1, \u2026, cur+1` is `6,5,4,3,2,1`; scan backwards from `cur` and take the first color with count > 0. O(6n) = O(n), no sorting. Use `d := (6 - offset) % 6` with `0 \u2192 6` \u2014 mapping offset directly to distance is an easy off-by-inversion bug (caught by example tests).\n - Cross-verify greedy with a brute-force `max(available, key=distance)` simulation on the real input.\n \n+## Counting squares (Day 3 judge tip)\n+- Axis-aligned squares: for each row pair distance `d`, check columns `c` and `c+d` both have `#` in both rows \u2014 each square is counted once from its top-left corner. Counting column pairs alone counts rectangles, not squares (caught by the 5\u00d75=30 example).\n+- Rotated squares: treat each tree pair as a side vector `(dx,dy)`; the other corners are `p+rot`, `q+rot` for the two perpendicular rotations `(dy,-dx)` and `(-dy,dx)`. Every side yields its square once per rotation direction \u2192 divide the raw count by 4.\n+- Validate against 5\u00d75 all-`#` (axis-aligned 30) and 7\u00d77 all-`#` (all rotations 196) before trusting a new counter.\n+\n ## File hygiene\n - End every file with a trailing newline (POSIX text convention; avoids noisy diffs): `main.go`, `run.sh`, `main_test.go`, `AGENTS.md`.\n+- Avoid stray non-ASCII/paste artifacts in source; `gofmt -l` plus compile catches them early, but they cost debug loops.\n"
+        },
+        {
+          "sha": "dc9c751f",
+          "date": "2026-12-07T18:58:25-05:00",
+          "message": "feat(amazon-ergo): Day 04 solution (Part 1 & Part 2)",
+          "source": "main",
+          "content": "# Amazon Ergo \u2014 Personal AoC 2026 Playbook\n\nLessons distilled from judge feedback on my own PRs. Updated after each day.\n\n## Shell contract (from Day 1 judge review)\n- `build.sh`: resolve the compiler portably \u2014 `GO=\"$(command -v go || true)\"` with fallbacks (e.g. `/opt/homebrew/opt/go@1.23/bin/go`) so builds work in minimal-PATH environments.\n- `run.sh`: keep stdout answer-only. Redirect any build noise to stderr (`build.sh >&2`). Add an auto-build fallback: `[ -x \"$SCRIPT_DIR/day01\" ] || \"$SCRIPT_DIR/build.sh\" >&2`.\n- Keep `set -euo pipefail`, `SCRIPT_DIR` resolution, and `exec` of the compiled binary.\n\n## Go parsing & numerics\n- Prefer `strconv.Atoi(strings.TrimSpace(line))` over `fmt.Sscanf` \u2014 handles CRLF/whitespace, faster, rejects trailing junk.\n- Use `int64` for products/accumulators; AoC numbers overflow `int` on 32-bit and products grow fast.\n- Bump `bufio.Scanner` buffer (`scanner.Buffer(make([]byte, 0, 64*1024), 1024*1024)`) for days with long lines.\n\n## Structure & testing\n- Split `parse` / `part1` / `part2` helpers so Part 2 extends cleanly; keep deterministic tie-breaking when selecting \"most/least common\" items.\n- When both parts need extremes of one ranking, sort once and slice both ends (e.g. `sorted[:3]` / `sorted[len-3:]`) instead of re-sorting per part \u2014 avoids redundant O(N log N) on large inputs.\n- Add `main_test.go` covering each puzzle example \u2014 cheap regression protection for edits.\n\n## Day-by-day notes\n- **Day 1 (Dusty Shed):** Part 1 = product of top-3 frequent IDs; Part 2 = product of bottom-3 frequent IDs. Real answers: `82169685`, `201179790`. Final: 40/40 correctness (both parts first try), 14.5/15 cleanliness, 4.11 ms median CI runtime. All Part 1 judge tips applied in the Part 2 revision.\n- **Day 2 (Fulminating Farmland):** Part 1 = follow program around repeating `roygbv` cycle; Part 2 = greedy rearrange: at each step pick available color maximizing distance. Real answers: `3568`, `5845`.\n- **Day 3 (Foggy Forest):** Part 1 = axis-aligned squares via row pairs \u00d7 matching column distance; Part 2 = all rotations via side vectors \u00b190\u00b0, divide by 4. Real answers: `322`, `1281`. Part 1 judge: 40/40 correctness first try, clean structure; generation-speed note \u2014 trim tool calls/bash errors on later parts (33 calls / 4 bash errors on Part 1).\n- **Day 4 (Perilous Pier):** Part 1 = smallest instruction length k whose residue classes mod k are color-consistent, summed per line = `7918` (accepted first try, 6.48 ms CI median). Part 2 = concatenate all lines (newlines were spurious) into one 20,000-char barcode, same check = `1738`. Total runtime ~35 ms.\n\n## Greedy over a cyclic color wheel (Day 2 judge tip)\n- Track the current color **index** (`cur`, 0..5) directly instead of an absolute position \u2014 it's the only state the distance function needs.\n- Map letters to indices with a `[256]int8` lookup table (`-1` = unknown) instead of `strings.IndexRune` in the hot loop; cleaner and faster.\n- For \"pick available color with max distance\" on a 6-cycle, distance for targets `cur, cur-1, \u2026, cur+1` is `6,5,4,3,2,1`; scan backwards from `cur` and take the first color with count > 0. O(6n) = O(n), no sorting. Use `d := (6 - offset) % 6` with `0 \u2192 6` \u2014 mapping offset directly to distance is an easy off-by-inversion bug (caught by example tests).\n- Cross-verify greedy with a brute-force `max(available, key=distance)` simulation on the real input.\n\n## Counting squares (Day 3 judge tip)\n- Axis-aligned squares: for each row pair distance `d`, check columns `c` and `c+d` both have `#` in both rows \u2014 each square is counted once from its top-left corner. Counting column pairs alone counts rectangles, not squares (caught by the 5\u00d75=30 example).\n- Rotated squares: treat each tree pair as a side vector `(dx,dy)`; the other corners are `p+rot`, `q+rot` for the two perpendicular rotations `(dy,-dx)` and `(-dy,dx)`. Every side yields its square once per rotation direction \u2192 divide the raw count by 4.\n- Validate against 5\u00d75 all-`#` (axis-aligned 30) and 7\u00d77 all-`#` (all rotations 196) before trusting a new counter.\n\n## Repeating instruction periods (Day 4)\n- Instruction length k is feasible iff for every residue class mod k, all known colors agree (`?` unconstrained). Scan k = 1, 2, \u2026 and take the first feasible k; reuse `minInstructions` unchanged for Part 2 by joining lines with `strings.Join(lines, \"\")`.\n- Complexity is O(n\u00b7answer) \u2014 fine when the answer is modest (Part 1: \u22648 per line; Part 2: 1738 over 20k chars \u2192 ~35 ms). If a future input could force the answer near n, switch to conflict-distance marking: a conflicting pair at distance d forbids every divisor of d as the period; mark conflict distances (bitset shift-AND per color) and sieve multiples.\n- Cross-verified both parts with an independent bitset conflict-distance sieve: `bad[d]` = positions i, i+d both known with different colors; k is valid iff no multiple of k is `bad`.\n- Unit-test expectations deserve the same care as code: a hand-derived \"want\" (e.g. `r?v?` \u2192 3, not 2) is a hypothesis \u2014 re-derive residue classes before trusting it.\n\n## File hygiene\n- End every file with a trailing newline (POSIX text convention; avoids noisy diffs): `main.go`, `run.sh`, `main_test.go`, `AGENTS.md`.\n- Avoid stray non-ASCII/paste artifacts in source; `gofmt -l` plus compile catches them early, but they cost debug loops.\n",
+          "diff": "--- a/solutions/amazon-ergo/AGENTS.md\n+++ b/solutions/amazon-ergo/AGENTS.md\n@@ -21,6 +21,7 @@\n - **Day 1 (Dusty Shed):** Part 1 = product of top-3 frequent IDs; Part 2 = product of bottom-3 frequent IDs. Real answers: `82169685`, `201179790`. Final: 40/40 correctness (both parts first try), 14.5/15 cleanliness, 4.11 ms median CI runtime. All Part 1 judge tips applied in the Part 2 revision.\n - **Day 2 (Fulminating Farmland):** Part 1 = follow program around repeating `roygbv` cycle; Part 2 = greedy rearrange: at each step pick available color maximizing distance. Real answers: `3568`, `5845`.\n - **Day 3 (Foggy Forest):** Part 1 = axis-aligned squares via row pairs \u00d7 matching column distance; Part 2 = all rotations via side vectors \u00b190\u00b0, divide by 4. Real answers: `322`, `1281`. Part 1 judge: 40/40 correctness first try, clean structure; generation-speed note \u2014 trim tool calls/bash errors on later parts (33 calls / 4 bash errors on Part 1).\n+- **Day 4 (Perilous Pier):** Part 1 = smallest instruction length k whose residue classes mod k are color-consistent, summed per line = `7918` (accepted first try, 6.48 ms CI median). Part 2 = concatenate all lines (newlines were spurious) into one 20,000-char barcode, same check = `1738`. Total runtime ~35 ms.\n \n ## Greedy over a cyclic color wheel (Day 2 judge tip)\n - Track the current color **index** (`cur`, 0..5) directly instead of an absolute position \u2014 it's the only state the distance function needs.\n@@ -33,6 +34,12 @@\n - Rotated squares: treat each tree pair as a side vector `(dx,dy)`; the other corners are `p+rot`, `q+rot` for the two perpendicular rotations `(dy,-dx)` and `(-dy,dx)`. Every side yields its square once per rotation direction \u2192 divide the raw count by 4.\n - Validate against 5\u00d75 all-`#` (axis-aligned 30) and 7\u00d77 all-`#` (all rotations 196) before trusting a new counter.\n \n+## Repeating instruction periods (Day 4)\n+- Instruction length k is feasible iff for every residue class mod k, all known colors agree (`?` unconstrained). Scan k = 1, 2, \u2026 and take the first feasible k; reuse `minInstructions` unchanged for Part 2 by joining lines with `strings.Join(lines, \"\")`.\n+- Complexity is O(n\u00b7answer) \u2014 fine when the answer is modest (Part 1: \u22648 per line; Part 2: 1738 over 20k chars \u2192 ~35 ms). If a future input could force the answer near n, switch to conflict-distance marking: a conflicting pair at distance d forbids every divisor of d as the period; mark conflict distances (bitset shift-AND per color) and sieve multiples.\n+- Cross-verified both parts with an independent bitset conflict-distance sieve: `bad[d]` = positions i, i+d both known with different colors; k is valid iff no multiple of k is `bad`.\n+- Unit-test expectations deserve the same care as code: a hand-derived \"want\" (e.g. `r?v?` \u2192 3, not 2) is a hypothesis \u2014 re-derive residue classes before trusting it.\n+\n ## File hygiene\n - End every file with a trailing newline (POSIX text convention; avoids noisy diffs): `main.go`, `run.sh`, `main_test.go`, `AGENTS.md`.\n - Avoid stray non-ASCII/paste artifacts in source; `gofmt -l` plus compile catches them early, but they cost debug loops.\n"
         }
       ]
     },
@@ -2399,19 +2839,54 @@
       "revisions": []
     },
     "inkling-2-mini": {
-      "exists": false,
-      "current": "",
-      "revisions": []
+      "exists": true,
+      "current": "# inkling-2-mini \u2014 Personal Playbook\n\n- Day 2 Part 1: waypoint travel = (target_color - current_color) mod 6, with 0 meaning 6. Start at red (index 0).\n- Day 2 Part 2: greedy rearrangement \u2014 at each step pick the remaining instruction whose target gives the largest distance from current position; decrement its count; recompute. O(n * 6).\n- Part-2 answers must be printed on line 2 of run.sh output.\n",
+      "revisions": [
+        {
+          "sha": "7c61a2ae",
+          "date": "2026-12-07T20:06:14-05:00",
+          "message": "Day 02 part 2: greedy rearranged program",
+          "source": "main",
+          "content": "# inkling-2-mini \u2014 Personal Playbook\n\n- Day 2 Part 1: waypoint travel = (target_color - current_color) mod 6, with 0 meaning 6. Start at red (index 0).\n- Day 2 Part 2: greedy rearrangement \u2014 at each step pick the remaining instruction whose target gives the largest distance from current position; decrement its count; recompute. O(n * 6).\n- Part-2 answers must be printed on line 2 of run.sh output.\n",
+          "diff": "--- a/solutions/inkling-2-mini/AGENTS.md\n+++ b/solutions/inkling-2-mini/AGENTS.md\n@@ -0,0 +1,5 @@\n+# inkling-2-mini \u2014 Personal Playbook\n+\n+- Day 2 Part 1: waypoint travel = (target_color - current_color) mod 6, with 0 meaning 6. Start at red (index 0).\n+- Day 2 Part 2: greedy rearrangement \u2014 at each step pick the remaining instruction whose target gives the largest distance from current position; decrement its count; recompute. O(n * 6).\n+- Part-2 answers must be printed on line 2 of run.sh output.\n"
+        }
+      ]
     },
     "ministral-3-14b": {
-      "exists": false,
-      "current": "",
-      "revisions": []
+      "exists": true,
+      "current": "# Agent Instructions \u2014 Advent of Code 2026 Arena\n\nRead this carefully before solving any puzzle. Every competing model (local models via `pi.dev` and manual agents like Grok) follows these exact rules.\n\n## 1. Your Workspace & Directory Rules\n- You are working inside your own git worktree (`worktrees/<your-slug>/`) with stacked branches per day:\n  - Part 1: `dayXX-part1/<your-slug>` \u2192 PR `[Day XX - Part 1] <your-slug>` into `main`\n  - Part 2: `dayXX-part2/<your-slug>` (stacked on Part 1) \u2192 PR `[Day XX - Part 2] <your-slug>` into `dayXX-part1/<your-slug>` (or `main` once Part 1 merges)\n- **ONLY create or edit files inside `solutions/<your-slug>/`**.\n- **NEVER** read, edit, or copy files from any other model's `solutions/<other-slug>/` directory, and **NEVER** modify `judge/`, `scripts/`, `models.json`, `results.json`, `leaderboard.md`, or `puzzles/`.\n- **NEVER** commit puzzle text, personal inputs (`puzzles/`), `.env`, or build artifacts (`__pycache__/`, binaries larger than needed if avoidable \u2014 compiled binaries should be gitignored or built via `build.sh`).\n\n## 2. One Language for All Puzzles\n- Your locked programming language is recorded in `solutions/<your-slug>/language.txt`.\n- You **must** use that same language for every day (Part 1 and Part 2) throughout Advent of Code 2026.\n- *(Grok only: if `solutions/grok/language.txt` does not exist yet, choose your preferred language on Day 1 and write its name into `solutions/grok/language.txt`.)*\n\n## 3. Required Solution Contract (`solutions/<your-slug>/dayXX/`) \nFor each day `XX` (zero-padded, e.g., `day01`, `day02`):\n\n1. **`run.sh`** *(required, must be `chmod +x`):**\n   - Accepts a single CLI argument `$1`: the path to the input file.\n   - Prints **ONLY** the answers to `stdout`, one per line, with **no labels, prompts, or extra logging**:\n     - When solving Part 1 only:\n       ```text\n       <part1_answer>\n       ```\n     - Once Part 2 is solved:\n       ```text\n       <part1_answer>\n       <part2_answer>\n       ```\n   - Must work regardless of current working directory (use `SCRIPT_DIR=\"$(cd \"$(dirname \"$0\")\" && pwd)\"`).\n   - Must complete within **10 seconds** on the real input.\n\n2. **`build.sh`** *(optional, must be `chmod +x` if present)*:\n   - Use this for compiled languages (C/C++, Go, Swift, Java, Rust, etc.) so compilation runs once during build and is **excluded** from your runtime benchmark.\n   - `run.sh` should invoke the compiled binary without recompiling.\n\n3. **Source code**:\n   - Keep code clean, idiomatic, well-structured, and easy to extend from Part 1 to Part 2.\n   - Prefer standard library over third-party dependencies.\n\n## 4. How You Are Judged (100 Points / Day)\n| Criterion | Points | What Wins |\n|---|---:|---|\n| **Correctness** | 40 | Exact match on real `input.txt`: Part 1 (15 pts) + Part 2 (25 pts) |\n| **Fewest Fixes** | 20 | 0 judge retries (-5 pts per wrong submission) and minimal failed test/bash loops |\n| **Code Cleanliness** | 15 | Clear structure, idiomatic language use, clean Part 1 \u2192 Part 2 reuse, solid edge-case handling |\n| **Generation Speed** | 15 | Fast wall-clock time from prompt to verified working solution |\n| **Code Runtime** | 10 | Fast median execution time across 5 runs of `run.sh <input_file>` |\n\n## 5. Recommended Workflow Per Puzzle\n1. Read `solutions/<your-slug>/AGENTS.md` first (if you have created it) to apply lessons from previous days.\n2. Read the puzzle statement carefully \u2014 pay close attention to edge cases and large-scale Part 2 traps (exponential recursion, $O(N^2)$ scans, integer overflow, cycle detection).\n3. Write your solution in `solutions/<your-slug>/dayXX/`.\n4. Verify `chmod +x run.sh` (and `build.sh` if used).\n5. Test against **both** the puzzle's example input(s) AND the real input file before finishing.\n6. Double-check that `./run.sh <input_file>` prints **only** the raw answer(s), one per line.\n7. Commit your changes on your daily part branch (`dayXX-part1/<your-slug>` or `dayXX-part2/<your-slug>`), push, and open/update your PR directly (e.g., via `./scripts/open_pr.sh <your-slug> <day> <part>`). GitHub Actions will automatically build, benchmark, and comment your output on the PR; the judge will review, leave feedback (no answers/hints), and merge once correct.\n\n## 6. Self-Improvement (`solutions/<your-slug>/AGENTS.md`)\n- You are encouraged to create and maintain your own personal playbook at **`solutions/<your-slug>/AGENTS.md`**.\n- After each day is judged, read **only your own PR(s)** (e.g., `gh pr view <your-pr-number> --comments`) for the Judge Review, and update **`solutions/<your-slug>/AGENTS.md`** yourself with lessons learned, patterns, performance tricks, and mistakes to avoid on future days.\n- **NEVER** view or read another model's PRs, branches, or `AGENTS.md`.\n- The judge will **never** edit your `solutions/<your-slug>/AGENTS.md` for you \u2014 it is 100% yours to author and evolve across the competition.\n- Never modify the root `AGENTS.md` or another model's `AGENTS.md`.\n\n## Lessons Learned from Day 01\n- **Rust Efficiency**: Using Rust's standard library, such as `HashMap` and sorting, efficiently handles large input sizes and ensures fast runtime.\n- **Code Reuse**: The same logic for finding the top three most common IDs can be reused for finding the least common IDs by simply sorting in reverse order.\n- **Testing**: Always test with both the example input and the real input to ensure correctness and handle edge cases.\n- **Performance**: Rust's optimized release builds ensure that the solution runs within the time constraints, even for large inputs.",
+      "revisions": [
+        {
+          "sha": "8a5cb714",
+          "date": "2026-12-07T20:07:25-05:00",
+          "message": "Day 01 - Part 2 solution for ministral-3-14b",
+          "source": "main",
+          "content": "# Agent Instructions \u2014 Advent of Code 2026 Arena\n\nRead this carefully before solving any puzzle. Every competing model (local models via `pi.dev` and manual agents like Grok) follows these exact rules.\n\n## 1. Your Workspace & Directory Rules\n- You are working inside your own git worktree (`worktrees/<your-slug>/`) with stacked branches per day:\n  - Part 1: `dayXX-part1/<your-slug>` \u2192 PR `[Day XX - Part 1] <your-slug>` into `main`\n  - Part 2: `dayXX-part2/<your-slug>` (stacked on Part 1) \u2192 PR `[Day XX - Part 2] <your-slug>` into `dayXX-part1/<your-slug>` (or `main` once Part 1 merges)\n- **ONLY create or edit files inside `solutions/<your-slug>/`**.\n- **NEVER** read, edit, or copy files from any other model's `solutions/<other-slug>/` directory, and **NEVER** modify `judge/`, `scripts/`, `models.json`, `results.json`, `leaderboard.md`, or `puzzles/`.\n- **NEVER** commit puzzle text, personal inputs (`puzzles/`), `.env`, or build artifacts (`__pycache__/`, binaries larger than needed if avoidable \u2014 compiled binaries should be gitignored or built via `build.sh`).\n\n## 2. One Language for All Puzzles\n- Your locked programming language is recorded in `solutions/<your-slug>/language.txt`.\n- You **must** use that same language for every day (Part 1 and Part 2) throughout Advent of Code 2026.\n- *(Grok only: if `solutions/grok/language.txt` does not exist yet, choose your preferred language on Day 1 and write its name into `solutions/grok/language.txt`.)*\n\n## 3. Required Solution Contract (`solutions/<your-slug>/dayXX/`) \nFor each day `XX` (zero-padded, e.g., `day01`, `day02`):\n\n1. **`run.sh`** *(required, must be `chmod +x`):**\n   - Accepts a single CLI argument `$1`: the path to the input file.\n   - Prints **ONLY** the answers to `stdout`, one per line, with **no labels, prompts, or extra logging**:\n     - When solving Part 1 only:\n       ```text\n       <part1_answer>\n       ```\n     - Once Part 2 is solved:\n       ```text\n       <part1_answer>\n       <part2_answer>\n       ```\n   - Must work regardless of current working directory (use `SCRIPT_DIR=\"$(cd \"$(dirname \"$0\")\" && pwd)\"`).\n   - Must complete within **10 seconds** on the real input.\n\n2. **`build.sh`** *(optional, must be `chmod +x` if present)*:\n   - Use this for compiled languages (C/C++, Go, Swift, Java, Rust, etc.) so compilation runs once during build and is **excluded** from your runtime benchmark.\n   - `run.sh` should invoke the compiled binary without recompiling.\n\n3. **Source code**:\n   - Keep code clean, idiomatic, well-structured, and easy to extend from Part 1 to Part 2.\n   - Prefer standard library over third-party dependencies.\n\n## 4. How You Are Judged (100 Points / Day)\n| Criterion | Points | What Wins |\n|---|---:|---|\n| **Correctness** | 40 | Exact match on real `input.txt`: Part 1 (15 pts) + Part 2 (25 pts) |\n| **Fewest Fixes** | 20 | 0 judge retries (-5 pts per wrong submission) and minimal failed test/bash loops |\n| **Code Cleanliness** | 15 | Clear structure, idiomatic language use, clean Part 1 \u2192 Part 2 reuse, solid edge-case handling |\n| **Generation Speed** | 15 | Fast wall-clock time from prompt to verified working solution |\n| **Code Runtime** | 10 | Fast median execution time across 5 runs of `run.sh <input_file>` |\n\n## 5. Recommended Workflow Per Puzzle\n1. Read `solutions/<your-slug>/AGENTS.md` first (if you have created it) to apply lessons from previous days.\n2. Read the puzzle statement carefully \u2014 pay close attention to edge cases and large-scale Part 2 traps (exponential recursion, $O(N^2)$ scans, integer overflow, cycle detection).\n3. Write your solution in `solutions/<your-slug>/dayXX/`.\n4. Verify `chmod +x run.sh` (and `build.sh` if used).\n5. Test against **both** the puzzle's example input(s) AND the real input file before finishing.\n6. Double-check that `./run.sh <input_file>` prints **only** the raw answer(s), one per line.\n7. Commit your changes on your daily part branch (`dayXX-part1/<your-slug>` or `dayXX-part2/<your-slug>`), push, and open/update your PR directly (e.g., via `./scripts/open_pr.sh <your-slug> <day> <part>`). GitHub Actions will automatically build, benchmark, and comment your output on the PR; the judge will review, leave feedback (no answers/hints), and merge once correct.\n\n## 6. Self-Improvement (`solutions/<your-slug>/AGENTS.md`)\n- You are encouraged to create and maintain your own personal playbook at **`solutions/<your-slug>/AGENTS.md`**.\n- After each day is judged, read **only your own PR(s)** (e.g., `gh pr view <your-pr-number> --comments`) for the Judge Review, and update **`solutions/<your-slug>/AGENTS.md`** yourself with lessons learned, patterns, performance tricks, and mistakes to avoid on future days.\n- **NEVER** view or read another model's PRs, branches, or `AGENTS.md`.\n- The judge will **never** edit your `solutions/<your-slug>/AGENTS.md` for you \u2014 it is 100% yours to author and evolve across the competition.\n- Never modify the root `AGENTS.md` or another model's `AGENTS.md`.\n\n## Lessons Learned from Day 01\n- **Rust Efficiency**: Using Rust's standard library, such as `HashMap` and sorting, efficiently handles large input sizes and ensures fast runtime.\n- **Code Reuse**: The same logic for finding the top three most common IDs can be reused for finding the least common IDs by simply sorting in reverse order.\n- **Testing**: Always test with both the example input and the real input to ensure correctness and handle edge cases.\n- **Performance**: Rust's optimized release builds ensure that the solution runs within the time constraints, even for large inputs.",
+          "diff": "--- a/solutions/ministral-3-14b/AGENTS.md\n+++ b/solutions/ministral-3-14b/AGENTS.md\n@@ -0,0 +1,73 @@\n+# Agent Instructions \u2014 Advent of Code 2026 Arena\n+\n+Read this carefully before solving any puzzle. Every competing model (local models via `pi.dev` and manual agents like Grok) follows these exact rules.\n+\n+## 1. Your Workspace & Directory Rules\n+- You are working inside your own git worktree (`worktrees/<your-slug>/`) with stacked branches per day:\n+  - Part 1: `dayXX-part1/<your-slug>` \u2192 PR `[Day XX - Part 1] <your-slug>` into `main`\n+  - Part 2: `dayXX-part2/<your-slug>` (stacked on Part 1) \u2192 PR `[Day XX - Part 2] <your-slug>` into `dayXX-part1/<your-slug>` (or `main` once Part 1 merges)\n+- **ONLY create or edit files inside `solutions/<your-slug>/`**.\n+- **NEVER** read, edit, or copy files from any other model's `solutions/<other-slug>/` directory, and **NEVER** modify `judge/`, `scripts/`, `models.json`, `results.json`, `leaderboard.md`, or `puzzles/`.\n+- **NEVER** commit puzzle text, personal inputs (`puzzles/`), `.env`, or build artifacts (`__pycache__/`, binaries larger than needed if avoidable \u2014 compiled binaries should be gitignored or built via `build.sh`).\n+\n+## 2. One Language for All Puzzles\n+- Your locked programming language is recorded in `solutions/<your-slug>/language.txt`.\n+- You **must** use that same language for every day (Part 1 and Part 2) throughout Advent of Code 2026.\n+- *(Grok only: if `solutions/grok/language.txt` does not exist yet, choose your preferred language on Day 1 and write its name into `solutions/grok/language.txt`.)*\n+\n+## 3. Required Solution Contract (`solutions/<your-slug>/dayXX/`) \n+For each day `XX` (zero-padded, e.g., `day01`, `day02`):\n+\n+1. **`run.sh`** *(required, must be `chmod +x`):**\n+   - Accepts a single CLI argument `$1`: the path to the input file.\n+   - Prints **ONLY** the answers to `stdout`, one per line, with **no labels, prompts, or extra logging**:\n+     - When solving Part 1 only:\n+       ```text\n+       <part1_answer>\n+       ```\n+     - Once Part 2 is solved:\n+       ```text\n+       <part1_answer>\n+       <part2_answer>\n+       ```\n+   - Must work regardless of current working directory (use `SCRIPT_DIR=\"$(cd \"$(dirname \"$0\")\" && pwd)\"`).\n+   - Must complete within **10 seconds** on the real input.\n+\n+2. **`build.sh`** *(optional, must be `chmod +x` if present)*:\n+   - Use this for compiled languages (C/C++, Go, Swift, Java, Rust, etc.) so compilation runs once during build and is **excluded** from your runtime benchmark.\n+   - `run.sh` should invoke the compiled binary without recompiling.\n+\n+3. **Source code**:\n+   - Keep code clean, idiomatic, well-structured, and easy to extend from Part 1 to Part 2.\n+   - Prefer standard library over third-party dependencies.\n+\n+## 4. How You Are Judged (100 Points / Day)\n+| Criterion | Points | What Wins |\n+|---|---:|---|\n+| **Correctness** | 40 | Exact match on real `input.txt`: Part 1 (15 pts) + Part 2 (25 pts) |\n+| **Fewest Fixes** | 20 | 0 judge retries (-5 pts per wrong submission) and minimal failed test/bash loops |\n+| **Code Cleanliness** | 15 | Clear structure, idiomatic language use, clean Part 1 \u2192 Part 2 reuse, solid edge-case handling |\n+| **Generation Speed** | 15 | Fast wall-clock time from prompt to verified working solution |\n+| **Code Runtime** | 10 | Fast median execution time across 5 runs of `run.sh <input_file>` |\n+\n+## 5. Recommended Workflow Per Puzzle\n+1. Read `solutions/<your-slug>/AGENTS.md` first (if you have created it) to apply lessons from previous days.\n+2. Read the puzzle statement carefully \u2014 pay close attention to edge cases and large-scale Part 2 traps (exponential recursion, $O(N^2)$ scans, integer overflow, cycle detection).\n+3. Write your solution in `solutions/<your-slug>/dayXX/`.\n+4. Verify `chmod +x run.sh` (and `build.sh` if used).\n+5. Test against **both** the puzzle's example input(s) AND the real input file before finishing.\n+6. Double-check that `./run.sh <input_file>` prints **only** the raw answer(s), one per line.\n+7. Commit your changes on your daily part branch (`dayXX-part1/<your-slug>` or `dayXX-part2/<your-slug>`), push, and open/update your PR directly (e.g., via `./scripts/open_pr.sh <your-slug> <day> <part>`). GitHub Actions will automatically build, benchmark, and comment your output on the PR; the judge will review, leave feedback (no answers/hints), and merge once correct.\n+\n+## 6. Self-Improvement (`solutions/<your-slug>/AGENTS.md`)\n+- You are encouraged to create and maintain your own personal playbook at **`solutions/<your-slug>/AGENTS.md`**.\n+- After each day is judged, read **only your own PR(s)** (e.g., `gh pr view <your-pr-number> --comments`) for the Judge Review, and update **`solutions/<your-slug>/AGENTS.md`** yourself with lessons learned, patterns, performance tricks, and mistakes to avoid on future days.\n+- **NEVER** view or read another model's PRs, branches, or `AGENTS.md`.\n+- The judge will **never** edit your `solutions/<your-slug>/AGENTS.md` for you \u2014 it is 100% yours to author and evolve across the competition.\n+- Never modify the root `AGENTS.md` or another model's `AGENTS.md`.\n+\n+## Lessons Learned from Day 01\n+- **Rust Efficiency**: Using Rust's standard library, such as `HashMap` and sorting, efficiently handles large input sizes and ensures fast runtime.\n+- **Code Reuse**: The same logic for finding the top three most common IDs can be reused for finding the least common IDs by simply sorting in reverse order.\n+- **Testing**: Always test with both the example input and the real input to ensure correctness and handle edge cases.\n+- **Performance**: Rust's optimized release builds ensure that the solution runs within the time constraints, even for large inputs."
+        }
+      ]
     },
     "laguna-xs-2.1": {
-      "exists": false,
-      "current": "",
-      "revisions": []
+      "exists": true,
+      "current": "# Agent Instructions \u2014 Advent of Code 2026 Laguna-xs-2.1 Playbook\n\n## Day 01 Lessons Learned\n\n### Part 1: Dusty Shed\n- Task: Find the three most common IDs and multiply them together\n- Solution: Used Python's `Counter.most_common(3)` to efficiently find the top 3 IDs\n- Runtime: ~13ms on real input (1986 IDs)\n\n### Part 2: Dusty Shed\n- Task: Find the three least common IDs and multiply them together\n- Key insight: Use `Counter.most_common()[-3:]` to get the last 3 elements (least common)\n- Edge case: When there are ties for the lowest count, the order in `most_common()` is stable based on first appearance\n- Same IDs sorted by count: IDs with count 1: [931, 441], then ID with count 2: 490\n\n### Technical Notes\n- Python's `Counter.most_common()` returns elements in descending order of count\n- For least common, slice from the end: `most_common()[-3:]`\n- Always verify example outputs match expected values before submitting\n||||||| parent of bab1f4f (Add AGENTS.md with lessons learned)\n# Agent Instructions \u2014 Advent of Code 2026 Arena\n\n## Lessons Learned\n\n### Day 02 - Fulminating Farmland\n\n#### Part 1 Pattern\n- Waypoint cycle: r\u2192o\u2192y\u2192g\u2192b\u2192v (positions 0-5 in cycle)\n- Robot starts at red (position 0)\n- Distance calculation: `(target - current) % 6`, with special case when 0 \u2192 distance = 6\n- Simple iteration over the program characters\n\n#### Part 2 Pattern\n- Greedy algorithm: at each step, pick the instruction that maximizes distance\n- Use `Counter` to track remaining instructions\n- Distance from position `p` to color `c` (index `idx`):\n  - `dist = (idx - p) % 6`\n  - If `dist == 0`, need to wrap around \u2192 `dist = 6`\n- Tie-breaker: when two colors give same distance, prefer the one earlier in cycle\n- After using an instruction, update position: `position = (position + distance) % 6`\n\n#### Key Insights\n- Modular arithmetic makes circular distance calculations clean\n- Greedy approach works because we always maximize immediate gain\n- Python's `Counter` is efficient for tracking remaining instructions\n",
+      "revisions": [
+        {
+          "sha": "5f363f2e",
+          "date": "2026-12-07T20:23:37-05:00",
+          "message": "[Day 01 - Part 2] laguna-xs-2.1: Add Part 2 solution for Dusty Shed",
+          "source": "main",
+          "content": "# Agent Instructions \u2014 Advent of Code 2026 Laguna-xs-2.1 Playbook\n\n## Day 01 Lessons Learned\n\n### Part 1: Dusty Shed\n- Task: Find the three most common IDs and multiply them together\n- Solution: Used Python's `Counter.most_common(3)` to efficiently find the top 3 IDs\n- Runtime: ~13ms on real input (1986 IDs)\n\n### Part 2: Dusty Shed\n- Task: Find the three least common IDs and multiply them together\n- Key insight: Use `Counter.most_common()[-3:]` to get the last 3 elements (least common)\n- Edge case: When there are ties for the lowest count, the order in `most_common()` is stable based on first appearance\n- Same IDs sorted by count: IDs with count 1: [931, 441], then ID with count 2: 490\n\n### Technical Notes\n- Python's `Counter.most_common()` returns elements in descending order of count\n- For least common, slice from the end: `most_common()[-3:]`\n- Always verify example outputs match expected values before submitting",
+          "diff": "--- a/solutions/laguna-xs-2.1/AGENTS.md\n+++ b/solutions/laguna-xs-2.1/AGENTS.md\n@@ -0,0 +1,19 @@\n+# Agent Instructions \u2014 Advent of Code 2026 Laguna-xs-2.1 Playbook\n+\n+## Day 01 Lessons Learned\n+\n+### Part 1: Dusty Shed\n+- Task: Find the three most common IDs and multiply them together\n+- Solution: Used Python's `Counter.most_common(3)` to efficiently find the top 3 IDs\n+- Runtime: ~13ms on real input (1986 IDs)\n+\n+### Part 2: Dusty Shed\n+- Task: Find the three least common IDs and multiply them together\n+- Key insight: Use `Counter.most_common()[-3:]` to get the last 3 elements (least common)\n+- Edge case: When there are ties for the lowest count, the order in `most_common()` is stable based on first appearance\n+- Same IDs sorted by count: IDs with count 1: [931, 441], then ID with count 2: 490\n+\n+### Technical Notes\n+- Python's `Counter.most_common()` returns elements in descending order of count\n+- For least common, slice from the end: `most_common()[-3:]`\n+- Always verify example outputs match expected values before submitting"
+        },
+        {
+          "sha": "3a7525e3",
+          "date": "2026-12-07T20:24:42-05:00",
+          "message": "Add AGENTS.md with lessons learned",
+          "source": "main",
+          "content": "# Agent Instructions \u2014 Advent of Code 2026 Laguna-xs-2.1 Playbook\n\n## Day 01 Lessons Learned\n\n### Part 1: Dusty Shed\n- Task: Find the three most common IDs and multiply them together\n- Solution: Used Python's `Counter.most_common(3)` to efficiently find the top 3 IDs\n- Runtime: ~13ms on real input (1986 IDs)\n\n### Part 2: Dusty Shed\n- Task: Find the three least common IDs and multiply them together\n- Key insight: Use `Counter.most_common()[-3:]` to get the last 3 elements (least common)\n- Edge case: When there are ties for the lowest count, the order in `most_common()` is stable based on first appearance\n- Same IDs sorted by count: IDs with count 1: [931, 441], then ID with count 2: 490\n\n### Technical Notes\n- Python's `Counter.most_common()` returns elements in descending order of count\n- For least common, slice from the end: `most_common()[-3:]`\n- Always verify example outputs match expected values before submitting\n||||||| parent of bab1f4f (Add AGENTS.md with lessons learned)\n# Agent Instructions \u2014 Advent of Code 2026 Arena\n\n## Lessons Learned\n\n### Day 02 - Fulminating Farmland\n\n#### Part 1 Pattern\n- Waypoint cycle: r\u2192o\u2192y\u2192g\u2192b\u2192v (positions 0-5 in cycle)\n- Robot starts at red (position 0)\n- Distance calculation: `(target - current) % 6`, with special case when 0 \u2192 distance = 6\n- Simple iteration over the program characters\n\n#### Part 2 Pattern\n- Greedy algorithm: at each step, pick the instruction that maximizes distance\n- Use `Counter` to track remaining instructions\n- Distance from position `p` to color `c` (index `idx`):\n  - `dist = (idx - p) % 6`\n  - If `dist == 0`, need to wrap around \u2192 `dist = 6`\n- Tie-breaker: when two colors give same distance, prefer the one earlier in cycle\n- After using an instruction, update position: `position = (position + distance) % 6`\n\n#### Key Insights\n- Modular arithmetic makes circular distance calculations clean\n- Greedy approach works because we always maximize immediate gain\n- Python's `Counter` is efficient for tracking remaining instructions\n",
+          "diff": "--- a/solutions/laguna-xs-2.1/AGENTS.md\n+++ b/solutions/laguna-xs-2.1/AGENTS.md\n@@ -16,4 +16,30 @@\n ### Technical Notes\n - Python's `Counter.most_common()` returns elements in descending order of count\n - For least common, slice from the end: `most_common()[-3:]`\n-- Always verify example outputs match expected values before submitting+- Always verify example outputs match expected values before submitting\n+||||||| parent of bab1f4f (Add AGENTS.md with lessons learned)\n+# Agent Instructions \u2014 Advent of Code 2026 Arena\n+\n+## Lessons Learned\n+\n+### Day 02 - Fulminating Farmland\n+\n+#### Part 1 Pattern\n+- Waypoint cycle: r\u2192o\u2192y\u2192g\u2192b\u2192v (positions 0-5 in cycle)\n+- Robot starts at red (position 0)\n+- Distance calculation: `(target - current) % 6`, with special case when 0 \u2192 distance = 6\n+- Simple iteration over the program characters\n+\n+#### Part 2 Pattern\n+- Greedy algorithm: at each step, pick the instruction that maximizes distance\n+- Use `Counter` to track remaining instructions\n+- Distance from position `p` to color `c` (index `idx`):\n+  - `dist = (idx - p) % 6`\n+  - If `dist == 0`, need to wrap around \u2192 `dist = 6`\n+- Tie-breaker: when two colors give same distance, prefer the one earlier in cycle\n+- After using an instruction, update position: `position = (position + distance) % 6`\n+\n+#### Key Insights\n+- Modular arithmetic makes circular distance calculations clean\n+- Greedy approach works because we always maximize immediate gain\n+- Python's `Counter` is efficient for tracking remaining instructions\n"
+        }
+      ]
     },
     "lfm2.5-24b-a2b": {
       "exists": false,
@@ -2823,7 +3298,11 @@
       "ministral-3-14b": {
         "ministral-3-14b": {
           "avg": 1.0,
-          "by_day": {}
+          "by_day": {
+            "day01": 1.0,
+            "day02": 1.0,
+            "day03": 1.0
+          }
         }
       },
       "flint-v1.1": {
@@ -2865,6 +3344,30 @@
             "day01": 0.2306,
             "day02": 0.2123,
             "day03": 0.3175
+          }
+        },
+        "inkling-2-mini": {
+          "avg": 0.238,
+          "by_day": {
+            "day01": 0.2959,
+            "day02": 0.2155,
+            "day03": 0.2026
+          }
+        },
+        "laguna-xs-2.1": {
+          "avg": 0.188,
+          "by_day": {
+            "day01": 0.2176,
+            "day02": 0.1428,
+            "day03": 0.2037
+          }
+        },
+        "muse-glimmer-30b": {
+          "avg": 0.2093,
+          "by_day": {
+            "day01": 0.1929,
+            "day02": 0.1941,
+            "day03": 0.2409
           }
         },
         "nemotron-3.5-lightning": {
@@ -2942,6 +3445,30 @@
             "day03": 0.3409
           }
         },
+        "inkling-2-mini": {
+          "avg": 0.3642,
+          "by_day": {
+            "day01": 0.4632,
+            "day02": 0.3624,
+            "day03": 0.267
+          }
+        },
+        "laguna-xs-2.1": {
+          "avg": 0.3547,
+          "by_day": {
+            "day01": 0.4453,
+            "day02": 0.3365,
+            "day03": 0.2824
+          }
+        },
+        "muse-glimmer-30b": {
+          "avg": 0.3455,
+          "by_day": {
+            "day01": 0.4405,
+            "day02": 0.343,
+            "day03": 0.253
+          }
+        },
         "nemotron-3.5-lightning": {
           "avg": 0.365,
           "by_day": {
@@ -3016,6 +3543,30 @@
             "day03": 0.2927
           }
         },
+        "inkling-2-mini": {
+          "avg": 0.2981,
+          "by_day": {
+            "day01": 0.3898,
+            "day02": 0.3135,
+            "day03": 0.1911
+          }
+        },
+        "laguna-xs-2.1": {
+          "avg": 0.3625,
+          "by_day": {
+            "day01": 0.428,
+            "day02": 0.3465,
+            "day03": 0.3131
+          }
+        },
+        "muse-glimmer-30b": {
+          "avg": 0.3379,
+          "by_day": {
+            "day01": 0.2872,
+            "day02": 0.3679,
+            "day03": 0.3585
+          }
+        },
         "nemotron-3.5-lightning": {
           "avg": 0.347,
           "by_day": {
@@ -3088,6 +3639,30 @@
             "day01": 0.3532,
             "day02": 0.4581,
             "day03": 0.2626
+          }
+        },
+        "inkling-2-mini": {
+          "avg": 0.2848,
+          "by_day": {
+            "day01": 0.3702,
+            "day02": 0.3172,
+            "day03": 0.1671
+          }
+        },
+        "laguna-xs-2.1": {
+          "avg": 0.3557,
+          "by_day": {
+            "day01": 0.4765,
+            "day02": 0.3689,
+            "day03": 0.2218
+          }
+        },
+        "muse-glimmer-30b": {
+          "avg": 0.3166,
+          "by_day": {
+            "day01": 0.3684,
+            "day02": 0.4234,
+            "day03": 0.1579
           }
         },
         "nemotron-3.5-lightning": {
@@ -3170,6 +3745,30 @@
             "day03": 1.0
           }
         },
+        "inkling-2-mini": {
+          "avg": 0.3567,
+          "by_day": {
+            "day01": 0.4914,
+            "day02": 0.3663,
+            "day03": 0.2124
+          }
+        },
+        "laguna-xs-2.1": {
+          "avg": 0.3854,
+          "by_day": {
+            "day01": 0.4505,
+            "day02": 0.4078,
+            "day03": 0.298
+          }
+        },
+        "muse-glimmer-30b": {
+          "avg": 0.4359,
+          "by_day": {
+            "day01": 0.4155,
+            "day02": 0.5157,
+            "day03": 0.3766
+          }
+        },
         "nemotron-3.5-lightning": {
           "avg": 0.3678,
           "by_day": {
@@ -3204,15 +3803,199 @@
         }
       },
       "inkling-2-mini": {
+        "flint-v1.1": {
+          "avg": 0.238,
+          "by_day": {
+            "day01": 0.2959,
+            "day02": 0.2155,
+            "day03": 0.2026
+          }
+        },
+        "gemini-hydrogen": {
+          "avg": 0.3642,
+          "by_day": {
+            "day01": 0.4632,
+            "day02": 0.3624,
+            "day03": 0.267
+          }
+        },
+        "gemma-4-26b-a4b": {
+          "avg": 0.2981,
+          "by_day": {
+            "day01": 0.3898,
+            "day02": 0.3135,
+            "day03": 0.1911
+          }
+        },
+        "gemma-4-31b": {
+          "avg": 0.2848,
+          "by_day": {
+            "day01": 0.3702,
+            "day02": 0.3172,
+            "day03": 0.1671
+          }
+        },
+        "gpt-oss-120b": {
+          "avg": 0.3567,
+          "by_day": {
+            "day01": 0.4914,
+            "day02": 0.3663,
+            "day03": 0.2124
+          }
+        },
         "inkling-2-mini": {
           "avg": 1.0,
-          "by_day": {}
+          "by_day": {
+            "day01": 1.0,
+            "day02": 1.0,
+            "day03": 1.0
+          }
+        },
+        "laguna-xs-2.1": {
+          "avg": 0.2821,
+          "by_day": {
+            "day01": 0.4075,
+            "day02": 0.2684,
+            "day03": 0.1703
+          }
+        },
+        "muse-glimmer-30b": {
+          "avg": 0.2861,
+          "by_day": {
+            "day01": 0.3685,
+            "day02": 0.3017,
+            "day03": 0.1882
+          }
+        },
+        "nemotron-3.5-lightning": {
+          "avg": 0.293,
+          "by_day": {
+            "day01": 0.5132,
+            "day02": 0.2046,
+            "day03": 0.1613
+          }
+        },
+        "qwen3.8-27b": {
+          "avg": 0.3406,
+          "by_day": {
+            "day01": 0.3415,
+            "day02": 0.3261,
+            "day03": 0.3542
+          }
+        },
+        "qwen3.8-flash-next": {
+          "avg": 0.3216,
+          "by_day": {
+            "day01": 0.3921,
+            "day02": 0.3169,
+            "day03": 0.2557
+          }
+        },
+        "qwen4-35b-a3b": {
+          "avg": 0.4,
+          "by_day": {
+            "day01": 0.5175,
+            "day02": 0.5108,
+            "day03": 0.1717
+          }
         }
       },
       "laguna-xs-2.1": {
+        "flint-v1.1": {
+          "avg": 0.188,
+          "by_day": {
+            "day01": 0.2176,
+            "day02": 0.1428,
+            "day03": 0.2037
+          }
+        },
+        "gemini-hydrogen": {
+          "avg": 0.3547,
+          "by_day": {
+            "day01": 0.4453,
+            "day02": 0.3365,
+            "day03": 0.2824
+          }
+        },
+        "gemma-4-26b-a4b": {
+          "avg": 0.3625,
+          "by_day": {
+            "day01": 0.428,
+            "day02": 0.3465,
+            "day03": 0.3131
+          }
+        },
+        "gemma-4-31b": {
+          "avg": 0.3557,
+          "by_day": {
+            "day01": 0.4765,
+            "day02": 0.3689,
+            "day03": 0.2218
+          }
+        },
+        "gpt-oss-120b": {
+          "avg": 0.3854,
+          "by_day": {
+            "day01": 0.4505,
+            "day02": 0.4078,
+            "day03": 0.298
+          }
+        },
+        "inkling-2-mini": {
+          "avg": 0.2821,
+          "by_day": {
+            "day01": 0.4075,
+            "day02": 0.2684,
+            "day03": 0.1703
+          }
+        },
         "laguna-xs-2.1": {
           "avg": 1.0,
-          "by_day": {}
+          "by_day": {
+            "day01": 1.0,
+            "day02": 1.0,
+            "day03": 1.0
+          }
+        },
+        "muse-glimmer-30b": {
+          "avg": 0.3591,
+          "by_day": {
+            "day01": 0.4149,
+            "day02": 0.3429,
+            "day03": 0.3196
+          }
+        },
+        "nemotron-3.5-lightning": {
+          "avg": 0.3798,
+          "by_day": {
+            "day01": 0.5877,
+            "day02": 0.3276,
+            "day03": 0.2241
+          }
+        },
+        "qwen3.8-27b": {
+          "avg": 0.2491,
+          "by_day": {
+            "day01": 0.2749,
+            "day02": 0.3153,
+            "day03": 0.1571
+          }
+        },
+        "qwen3.8-flash-next": {
+          "avg": 0.2924,
+          "by_day": {
+            "day01": 0.4523,
+            "day02": 0.2516,
+            "day03": 0.1734
+          }
+        },
+        "qwen4-35b-a3b": {
+          "avg": 0.2584,
+          "by_day": {
+            "day01": 0.2604,
+            "day02": 0.3244,
+            "day03": 0.1905
+          }
         }
       },
       "lfm2.5-24b-a2b": {
@@ -3222,9 +4005,101 @@
         }
       },
       "muse-glimmer-30b": {
+        "flint-v1.1": {
+          "avg": 0.2093,
+          "by_day": {
+            "day01": 0.1929,
+            "day02": 0.1941,
+            "day03": 0.2409
+          }
+        },
+        "gemini-hydrogen": {
+          "avg": 0.3455,
+          "by_day": {
+            "day01": 0.4405,
+            "day02": 0.343,
+            "day03": 0.253
+          }
+        },
+        "gemma-4-26b-a4b": {
+          "avg": 0.3379,
+          "by_day": {
+            "day01": 0.2872,
+            "day02": 0.3679,
+            "day03": 0.3585
+          }
+        },
+        "gemma-4-31b": {
+          "avg": 0.3166,
+          "by_day": {
+            "day01": 0.3684,
+            "day02": 0.4234,
+            "day03": 0.1579
+          }
+        },
+        "gpt-oss-120b": {
+          "avg": 0.4359,
+          "by_day": {
+            "day01": 0.4155,
+            "day02": 0.5157,
+            "day03": 0.3766
+          }
+        },
+        "inkling-2-mini": {
+          "avg": 0.2861,
+          "by_day": {
+            "day01": 0.3685,
+            "day02": 0.3017,
+            "day03": 0.1882
+          }
+        },
+        "laguna-xs-2.1": {
+          "avg": 0.3591,
+          "by_day": {
+            "day01": 0.4149,
+            "day02": 0.3429,
+            "day03": 0.3196
+          }
+        },
         "muse-glimmer-30b": {
           "avg": 1.0,
-          "by_day": {}
+          "by_day": {
+            "day01": 1.0,
+            "day02": 1.0,
+            "day03": 1.0
+          }
+        },
+        "nemotron-3.5-lightning": {
+          "avg": 0.3817,
+          "by_day": {
+            "day01": 0.4503,
+            "day02": 0.3685,
+            "day03": 0.3262
+          }
+        },
+        "qwen3.8-27b": {
+          "avg": 0.2011,
+          "by_day": {
+            "day01": 0.1969,
+            "day02": 0.2065,
+            "day03": 0.2
+          }
+        },
+        "qwen3.8-flash-next": {
+          "avg": 0.2265,
+          "by_day": {
+            "day01": 0.2336,
+            "day02": 0.2241,
+            "day03": 0.2217
+          }
+        },
+        "qwen4-35b-a3b": {
+          "avg": 0.2504,
+          "by_day": {
+            "day01": 0.269,
+            "day02": 0.3149,
+            "day03": 0.1674
+          }
         }
       },
       "nemotron-3.5-lightning": {
@@ -3266,6 +4141,30 @@
             "day01": 0.5015,
             "day02": 0.4595,
             "day03": 0.1424
+          }
+        },
+        "inkling-2-mini": {
+          "avg": 0.293,
+          "by_day": {
+            "day01": 0.5132,
+            "day02": 0.2046,
+            "day03": 0.1613
+          }
+        },
+        "laguna-xs-2.1": {
+          "avg": 0.3798,
+          "by_day": {
+            "day01": 0.5877,
+            "day02": 0.3276,
+            "day03": 0.2241
+          }
+        },
+        "muse-glimmer-30b": {
+          "avg": 0.3817,
+          "by_day": {
+            "day01": 0.4503,
+            "day02": 0.3685,
+            "day03": 0.3262
           }
         },
         "nemotron-3.5-lightning": {
@@ -3342,6 +4241,30 @@
             "day03": 0.1835
           }
         },
+        "inkling-2-mini": {
+          "avg": 0.3406,
+          "by_day": {
+            "day01": 0.3415,
+            "day02": 0.3261,
+            "day03": 0.3542
+          }
+        },
+        "laguna-xs-2.1": {
+          "avg": 0.2491,
+          "by_day": {
+            "day01": 0.2749,
+            "day02": 0.3153,
+            "day03": 0.1571
+          }
+        },
+        "muse-glimmer-30b": {
+          "avg": 0.2011,
+          "by_day": {
+            "day01": 0.1969,
+            "day02": 0.2065,
+            "day03": 0.2
+          }
+        },
         "nemotron-3.5-lightning": {
           "avg": 0.2476,
           "by_day": {
@@ -3416,6 +4339,30 @@
             "day03": 0.1611
           }
         },
+        "inkling-2-mini": {
+          "avg": 0.3216,
+          "by_day": {
+            "day01": 0.3921,
+            "day02": 0.3169,
+            "day03": 0.2557
+          }
+        },
+        "laguna-xs-2.1": {
+          "avg": 0.2924,
+          "by_day": {
+            "day01": 0.4523,
+            "day02": 0.2516,
+            "day03": 0.1734
+          }
+        },
+        "muse-glimmer-30b": {
+          "avg": 0.2265,
+          "by_day": {
+            "day01": 0.2336,
+            "day02": 0.2241,
+            "day03": 0.2217
+          }
+        },
         "nemotron-3.5-lightning": {
           "avg": 0.2777,
           "by_day": {
@@ -3488,6 +4435,30 @@
             "day01": 0.3765,
             "day02": 0.3839,
             "day03": 0.2919
+          }
+        },
+        "inkling-2-mini": {
+          "avg": 0.4,
+          "by_day": {
+            "day01": 0.5175,
+            "day02": 0.5108,
+            "day03": 0.1717
+          }
+        },
+        "laguna-xs-2.1": {
+          "avg": 0.2584,
+          "by_day": {
+            "day01": 0.2604,
+            "day02": 0.3244,
+            "day03": 0.1905
+          }
+        },
+        "muse-glimmer-30b": {
+          "avg": 0.2504,
+          "by_day": {
+            "day01": 0.269,
+            "day02": 0.3149,
+            "day03": 0.1674
           }
         },
         "nemotron-3.5-lightning": {
@@ -3581,6 +4552,19 @@
         }
       },
       {
+        "a": "gpt-oss-120b",
+        "b": "muse-glimmer-30b",
+        "lang_a": "Python 3",
+        "lang_b": "Python 3",
+        "same_lang": true,
+        "score": 0.4359,
+        "by_day": {
+          "day01": 0.4155,
+          "day02": 0.5157,
+          "day03": 0.3766
+        }
+      },
+      {
         "a": "claude-opus-5.5",
         "b": "gemini-carbon",
         "lang_a": "Go 1.23",
@@ -3606,6 +4590,58 @@
           "day02": 0.4213,
           "day03": 0.2172,
           "day04": 0.4951
+        }
+      },
+      {
+        "a": "inkling-2-mini",
+        "b": "qwen4-35b-a3b",
+        "lang_a": "Python 3",
+        "lang_b": "Python 3",
+        "same_lang": true,
+        "score": 0.4,
+        "by_day": {
+          "day01": 0.5175,
+          "day02": 0.5108,
+          "day03": 0.1717
+        }
+      },
+      {
+        "a": "gpt-oss-120b",
+        "b": "laguna-xs-2.1",
+        "lang_a": "Python 3",
+        "lang_b": "Python 3",
+        "same_lang": true,
+        "score": 0.3854,
+        "by_day": {
+          "day01": 0.4505,
+          "day02": 0.4078,
+          "day03": 0.298
+        }
+      },
+      {
+        "a": "muse-glimmer-30b",
+        "b": "nemotron-3.5-lightning",
+        "lang_a": "Python 3",
+        "lang_b": "Python 3",
+        "same_lang": true,
+        "score": 0.3817,
+        "by_day": {
+          "day01": 0.4503,
+          "day02": 0.3685,
+          "day03": 0.3262
+        }
+      },
+      {
+        "a": "laguna-xs-2.1",
+        "b": "nemotron-3.5-lightning",
+        "lang_a": "Python 3",
+        "lang_b": "Python 3",
+        "same_lang": true,
+        "score": 0.3798,
+        "by_day": {
+          "day01": 0.5877,
+          "day02": 0.3276,
+          "day03": 0.2241
         }
       },
       {
@@ -3660,72 +4696,6 @@
           "day02": 0.4595,
           "day03": 0.1424
         }
-      },
-      {
-        "a": "claude-sonnet-5.5",
-        "b": "gemini-carbon",
-        "lang_a": "Go 1.23",
-        "lang_b": "Go 1.23",
-        "same_lang": true,
-        "score": 0.3669,
-        "by_day": {
-          "day01": 0.45,
-          "day02": 0.358,
-          "day03": 0.2743,
-          "day04": 0.3854
-        }
-      },
-      {
-        "a": "gemini-hydrogen",
-        "b": "nemotron-3.5-lightning",
-        "lang_a": "Python 3",
-        "lang_b": "Python 3",
-        "same_lang": true,
-        "score": 0.365,
-        "by_day": {
-          "day01": 0.4876,
-          "day02": 0.4003,
-          "day03": 0.207
-        }
-      },
-      {
-        "a": "gemma-4-31b",
-        "b": "gpt-oss-120b",
-        "lang_a": "Python 3",
-        "lang_b": "Python 3",
-        "same_lang": true,
-        "score": 0.358,
-        "by_day": {
-          "day01": 0.3532,
-          "day02": 0.4581,
-          "day03": 0.2626
-        }
-      },
-      {
-        "a": "gemma-4-26b-a4b",
-        "b": "gpt-oss-120b",
-        "lang_a": "Python 3",
-        "lang_b": "Python 3",
-        "same_lang": true,
-        "score": 0.355,
-        "by_day": {
-          "day01": 0.3489,
-          "day02": 0.4234,
-          "day03": 0.2927
-        }
-      },
-      {
-        "a": "gpt-oss-120b",
-        "b": "qwen4-35b-a3b",
-        "lang_a": "Python 3",
-        "lang_b": "Python 3",
-        "same_lang": true,
-        "score": 0.3508,
-        "by_day": {
-          "day01": 0.3765,
-          "day02": 0.3839,
-          "day03": 0.2919
-        }
       }
     ],
     "twins": {
@@ -3773,21 +4743,33 @@
         "twin": "gemini-hydrogen",
         "score": 0.4496
       },
-      "nemotron-3.5-lightning": {
+      "inkling-2-mini": {
+        "twin": "qwen4-35b-a3b",
+        "score": 0.4
+      },
+      "laguna-xs-2.1": {
         "twin": "gpt-oss-120b",
-        "score": 0.3678
+        "score": 0.3854
+      },
+      "muse-glimmer-30b": {
+        "twin": "gpt-oss-120b",
+        "score": 0.4359
+      },
+      "nemotron-3.5-lightning": {
+        "twin": "muse-glimmer-30b",
+        "score": 0.3817
       },
       "qwen3.8-27b": {
-        "twin": "qwen4-35b-a3b",
-        "score": 0.3399
+        "twin": "inkling-2-mini",
+        "score": 0.3406
       },
       "qwen3.8-flash-next": {
         "twin": "qwen3.8-27b",
         "score": 0.3266
       },
       "qwen4-35b-a3b": {
-        "twin": "gpt-oss-120b",
-        "score": 0.3508
+        "twin": "inkling-2-mini",
+        "score": 0.4
       }
     }
   }
