@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:25:26.965186+00:00",
+  "generated_at": "2026-12-08T23:00:11.923333+00:00",
   "year": 2026,
   "models": [
     {
@@ -217,7 +217,8 @@
       "weights": "open",
       "runner": "pi",
       "model_id": "ggml-org/Devstral-Small-2-24B-Instruct-2512-GGUF:Q8_0",
-      "language": null
+      "language": "Python 3",
+      "language_reason": "Versatile, concise, and excellent for competitive programming with rich standard libraries."
     }
   ],
   "days": {
@@ -232,7 +233,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 18.98,
+        "median_ms": 17.66,
         "build_ms": null,
         "loc_code": 15,
         "loc_total": 18,
@@ -247,8 +248,8 @@
           "fixes": 20.0,
           "cleanliness": 13.5,
           "gen_speed": 15.0,
-          "runtime": 8.1,
-          "total": 96.6
+          "runtime": 8.4,
+          "total": 96.9
         }
       },
       "flint-v1.1": {
@@ -261,7 +262,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 17.7,
+        "median_ms": 17.67,
         "build_ms": null,
         "loc_code": 26,
         "loc_total": 37,
@@ -276,8 +277,8 @@
           "fixes": 20.0,
           "cleanliness": 13.5,
           "gen_speed": 10.0,
-          "runtime": 8.3,
-          "total": 91.8
+          "runtime": 8.4,
+          "total": 91.9
         }
       },
       "qwen3.8-flash-next": {
@@ -290,7 +291,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 18.66,
+        "median_ms": 17.9,
         "build_ms": null,
         "loc_code": 13,
         "loc_total": 18,
@@ -305,8 +306,8 @@
           "fixes": 20.0,
           "cleanliness": 14.0,
           "gen_speed": 10.6,
-          "runtime": 8.2,
-          "total": 92.8
+          "runtime": 8.3,
+          "total": 92.9
         }
       },
       "qwen3.8-27b": {
@@ -319,7 +320,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 18.35,
+        "median_ms": 18.13,
         "build_ms": null,
         "loc_code": 19,
         "loc_total": 21,
@@ -334,8 +335,8 @@
           "fixes": 19.0,
           "cleanliness": 12.5,
           "gen_speed": 7.0,
-          "runtime": 8.2,
-          "total": 86.7
+          "runtime": 8.3,
+          "total": 86.8
         }
       },
       "nemotron-3.5-lightning": {
@@ -348,7 +349,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 18.5,
+        "median_ms": 18.97,
         "build_ms": null,
         "loc_code": 23,
         "loc_total": 30,
@@ -363,8 +364,8 @@
           "fixes": 15.0,
           "cleanliness": 12.0,
           "gen_speed": 5.2,
-          "runtime": 8.2,
-          "total": 80.4
+          "runtime": 8.1,
+          "total": 80.3
         }
       },
       "gpt-oss-120b": {
@@ -377,7 +378,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 18.82,
+        "median_ms": 19.53,
         "build_ms": null,
         "loc_code": 19,
         "loc_total": 26,
@@ -406,7 +407,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 19.3,
+        "median_ms": 18.95,
         "build_ms": null,
         "loc_code": 23,
         "loc_total": 29,
@@ -421,8 +422,8 @@
           "fixes": 19.0,
           "cleanliness": 11.0,
           "gen_speed": 12.0,
-          "runtime": 8.1,
-          "total": 90.1
+          "runtime": 8.2,
+          "total": 90.2
         }
       },
       "gemma-4-31b": {
@@ -435,7 +436,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 19.46,
+        "median_ms": 19.08,
         "build_ms": null,
         "loc_code": 31,
         "loc_total": 34,
@@ -464,8 +465,8 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 11.26,
-        "build_ms": 124.1,
+        "median_ms": 10.93,
+        "build_ms": 558.5,
         "loc_code": 83,
         "loc_total": 86,
         "gen_wall_s": 157.0,
@@ -479,8 +480,8 @@
           "fixes": 20.0,
           "cleanliness": 14.5,
           "gen_speed": 8.3,
-          "runtime": 9.8,
-          "total": 92.6
+          "runtime": 9.9,
+          "total": 92.7
         }
       },
       "gemini-hydrogen": {
@@ -493,7 +494,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 18.33,
+        "median_ms": 19.21,
         "build_ms": null,
         "loc_code": 24,
         "loc_total": 26,
@@ -508,8 +509,8 @@
           "fixes": 20.0,
           "cleanliness": 11.5,
           "gen_speed": 13.4,
-          "runtime": 8.2,
-          "total": 93.1
+          "runtime": 8.1,
+          "total": 93.0
         }
       },
       "gemini-carbon": {
@@ -522,8 +523,8 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 10.48,
-        "build_ms": 133.8,
+        "median_ms": 11.02,
+        "build_ms": 277.5,
         "loc_code": 84,
         "loc_total": 84,
         "gen_wall_s": 107.0,
@@ -537,8 +538,8 @@
           "fixes": 20.0,
           "cleanliness": 14.5,
           "gen_speed": 10.1,
-          "runtime": 10.0,
-          "total": 94.6
+          "runtime": 9.9,
+          "total": 94.5
         }
       },
       "claude-opus-5.5": {
@@ -551,8 +552,8 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 11.0,
-        "build_ms": 132.9,
+        "median_ms": 10.57,
+        "build_ms": 130.8,
         "loc_code": 77,
         "loc_total": 84,
         "gen_wall_s": 91.2,
@@ -566,8 +567,8 @@
           "fixes": 20.0,
           "cleanliness": 14.8,
           "gen_speed": 10.9,
-          "runtime": 9.8,
-          "total": 95.5
+          "runtime": 10.0,
+          "total": 95.7
         }
       },
       "claude-sonnet-5.5": {
@@ -580,8 +581,8 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 11.15,
-        "build_ms": 129.1,
+        "median_ms": 11.16,
+        "build_ms": 123.7,
         "loc_code": 82,
         "loc_total": 91,
         "gen_wall_s": 62.7,
@@ -609,8 +610,8 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 11.47,
-        "build_ms": 128.4,
+        "median_ms": 11.38,
+        "build_ms": 125.1,
         "loc_code": 83,
         "loc_total": 89,
         "gen_wall_s": 88.6,
@@ -638,8 +639,8 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 10.92,
-        "build_ms": 130.1,
+        "median_ms": 11.03,
+        "build_ms": 126.6,
         "loc_code": 70,
         "loc_total": 70,
         "gen_wall_s": 465.0,
@@ -667,7 +668,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 18.43,
+        "median_ms": 18.51,
         "build_ms": null,
         "loc_code": 39,
         "loc_total": 45,
@@ -696,7 +697,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 17.7,
+        "median_ms": 17.4,
         "build_ms": null,
         "loc_code": 19,
         "loc_total": 21,
@@ -711,8 +712,8 @@
           "fixes": 10.0,
           "cleanliness": 15.0,
           "gen_speed": 3.9,
-          "runtime": 8.3,
-          "total": 77.2
+          "runtime": 8.4,
+          "total": 77.3
         }
       },
       "ministral-3-14b": {
@@ -725,8 +726,8 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 148.88,
-        "build_ms": 20.1,
+        "median_ms": 132.2,
+        "build_ms": 1300.4,
         "loc_code": 30,
         "loc_total": 31,
         "gen_wall_s": 189.8,
@@ -740,8 +741,8 @@
           "fixes": 18.0,
           "cleanliness": 13.0,
           "gen_speed": 7.6,
-          "runtime": 4.0,
-          "total": 82.6
+          "runtime": 4.1,
+          "total": 82.7
         }
       },
       "laguna-xs-2.1": {
@@ -754,7 +755,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 19.13,
+        "median_ms": 19.22,
         "build_ms": null,
         "loc_code": 24,
         "loc_total": 30,
@@ -781,7 +782,7 @@
         "p2_ok": false,
         "outputs": [],
         "median_ms": null,
-        "build_ms": 28.0,
+        "build_ms": 33.1,
         "loc_code": 15,
         "loc_total": 15,
         "gen_wall_s": 1133.6,
@@ -809,7 +810,7 @@
           "82169685",
           "201179790"
         ],
-        "median_ms": 18.68,
+        "median_ms": 18.79,
         "build_ms": null,
         "loc_code": 22,
         "loc_total": 35,
@@ -827,6 +828,35 @@
           "runtime": 8.2,
           "total": 89.3
         }
+      },
+      "devstral-small-2-24b": {
+        "language": "Python 3",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "82169685",
+          "201179790"
+        ],
+        "median_ms": 18.91,
+        "build_ms": null,
+        "loc_code": 22,
+        "loc_total": 32,
+        "gen_wall_s": 171.2,
+        "input_tokens": 15514,
+        "output_tokens": 3402,
+        "judge_fixes": 0,
+        "self_fixes": 1,
+        "cleanliness": 14.5,
+        "scores": {
+          "correctness": 40,
+          "fixes": 20.0,
+          "cleanliness": 14.5,
+          "gen_speed": 8.0,
+          "runtime": 8.2,
+          "total": 90.7
+        }
       }
     },
     "day02": {
@@ -840,7 +870,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 18.33,
+        "median_ms": 18.4,
         "build_ms": null,
         "loc_code": 35,
         "loc_total": 39,
@@ -855,8 +885,8 @@
           "fixes": 18.0,
           "cleanliness": 14.2,
           "gen_speed": 11.7,
-          "runtime": 7.6,
-          "total": 91.5
+          "runtime": 7.5,
+          "total": 91.4
         }
       },
       "flint-v1.1": {
@@ -869,7 +899,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 18.21,
+        "median_ms": 16.81,
         "build_ms": null,
         "loc_code": 47,
         "loc_total": 70,
@@ -884,8 +914,8 @@
           "fixes": 20.0,
           "cleanliness": 14.5,
           "gen_speed": 9.1,
-          "runtime": 7.6,
-          "total": 91.2
+          "runtime": 7.7,
+          "total": 91.3
         }
       },
       "qwen3.8-flash-next": {
@@ -898,7 +928,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 18.65,
+        "median_ms": 18.11,
         "build_ms": null,
         "loc_code": 35,
         "loc_total": 47,
@@ -927,7 +957,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 17.12,
+        "median_ms": 17.33,
         "build_ms": null,
         "loc_code": 38,
         "loc_total": 51,
@@ -942,8 +972,8 @@
           "fixes": 19.0,
           "cleanliness": 14.2,
           "gen_speed": 7.5,
-          "runtime": 7.7,
-          "total": 88.4
+          "runtime": 7.6,
+          "total": 88.3
         }
       },
       "nemotron-3.5-lightning": {
@@ -956,7 +986,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 20.02,
+        "median_ms": 20.35,
         "build_ms": null,
         "loc_code": 66,
         "loc_total": 78,
@@ -971,8 +1001,8 @@
           "fixes": 15.0,
           "cleanliness": 13.5,
           "gen_speed": 9.2,
-          "runtime": 7.3,
-          "total": 85.0
+          "runtime": 7.2,
+          "total": 84.9
         }
       },
       "gpt-oss-120b": {
@@ -985,7 +1015,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 18.07,
+        "median_ms": 18.18,
         "build_ms": null,
         "loc_code": 50,
         "loc_total": 56,
@@ -1000,8 +1030,8 @@
           "fixes": 18.0,
           "cleanliness": 14.2,
           "gen_speed": 12.5,
-          "runtime": 7.6,
-          "total": 92.3
+          "runtime": 7.5,
+          "total": 92.2
         }
       },
       "gemma-4-26b-a4b": {
@@ -1014,7 +1044,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 17.92,
+        "median_ms": 18.17,
         "build_ms": null,
         "loc_code": 53,
         "loc_total": 53,
@@ -1029,8 +1059,8 @@
           "fixes": 20.0,
           "cleanliness": 14.0,
           "gen_speed": 10.2,
-          "runtime": 7.6,
-          "total": 91.8
+          "runtime": 7.5,
+          "total": 91.7
         }
       },
       "gemma-4-31b": {
@@ -1043,7 +1073,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 17.82,
+        "median_ms": 17.4,
         "build_ms": null,
         "loc_code": 58,
         "loc_total": 62,
@@ -1072,8 +1102,8 @@
           "3568",
           "5845"
         ],
-        "median_ms": 11.14,
-        "build_ms": 124.1,
+        "median_ms": 10.88,
+        "build_ms": 122.1,
         "loc_code": 100,
         "loc_total": 105,
         "gen_wall_s": 157.0,
@@ -1101,7 +1131,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 18.7,
+        "median_ms": 17.8,
         "build_ms": null,
         "loc_code": 56,
         "loc_total": 71,
@@ -1116,8 +1146,8 @@
           "fixes": 20.0,
           "cleanliness": 13.0,
           "gen_speed": 9.3,
-          "runtime": 7.5,
-          "total": 89.8
+          "runtime": 7.6,
+          "total": 89.9
         }
       },
       "gemini-carbon": {
@@ -1130,8 +1160,8 @@
           "3568",
           "5845"
         ],
-        "median_ms": 10.68,
-        "build_ms": 120.8,
+        "median_ms": 11.24,
+        "build_ms": 120.7,
         "loc_code": 97,
         "loc_total": 98,
         "gen_wall_s": 208.0,
@@ -1145,8 +1175,8 @@
           "fixes": 20.0,
           "cleanliness": 14.8,
           "gen_speed": 8.4,
-          "runtime": 9.1,
-          "total": 92.3
+          "runtime": 8.9,
+          "total": 92.1
         }
       },
       "claude-opus-5.5": {
@@ -1159,8 +1189,8 @@
           "3568",
           "5845"
         ],
-        "median_ms": 11.38,
-        "build_ms": 126.9,
+        "median_ms": 9.8,
+        "build_ms": 124.5,
         "loc_code": 82,
         "loc_total": 92,
         "gen_wall_s": 74.7,
@@ -1174,8 +1204,8 @@
           "fixes": 20.0,
           "cleanliness": 15.0,
           "gen_speed": 14.0,
-          "runtime": 8.9,
-          "total": 97.9
+          "runtime": 9.3,
+          "total": 98.3
         }
       },
       "claude-sonnet-5.5": {
@@ -1188,7 +1218,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 11.15,
+        "median_ms": 11.18,
         "build_ms": 123.9,
         "loc_code": 71,
         "loc_total": 81,
@@ -1203,8 +1233,8 @@
           "fixes": 20.0,
           "cleanliness": 14.8,
           "gen_speed": 15.0,
-          "runtime": 9.0,
-          "total": 98.8
+          "runtime": 8.9,
+          "total": 98.7
         }
       },
       "amazon-ergo": {
@@ -1217,8 +1247,8 @@
           "3568",
           "5845"
         ],
-        "median_ms": 10.91,
-        "build_ms": 124.8,
+        "median_ms": 10.77,
+        "build_ms": 124.0,
         "loc_code": 97,
         "loc_total": 107,
         "gen_wall_s": 106.0,
@@ -1232,8 +1262,8 @@
           "fixes": 19.0,
           "cleanliness": 14.8,
           "gen_speed": 11.7,
-          "runtime": 9.1,
-          "total": 94.6
+          "runtime": 9.0,
+          "total": 94.5
         }
       },
       "gemini-neon": {
@@ -1246,8 +1276,8 @@
           "3568",
           "5845"
         ],
-        "median_ms": 11.62,
-        "build_ms": 126.3,
+        "median_ms": 8.06,
+        "build_ms": 124.8,
         "loc_code": 86,
         "loc_total": 86,
         "gen_wall_s": 293.0,
@@ -1261,8 +1291,8 @@
           "fixes": 20.0,
           "cleanliness": 15.0,
           "gen_speed": 7.0,
-          "runtime": 8.9,
-          "total": 90.9
+          "runtime": 10.0,
+          "total": 92.0
         }
       },
       "muse-glimmer-30b": {
@@ -1275,7 +1305,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 19.28,
+        "median_ms": 18.34,
         "build_ms": null,
         "loc_code": 53,
         "loc_total": 58,
@@ -1290,8 +1320,8 @@
           "fixes": 20.0,
           "cleanliness": 14.0,
           "gen_speed": 7.0,
-          "runtime": 7.4,
-          "total": 88.4
+          "runtime": 7.5,
+          "total": 88.5
         }
       },
       "inkling-2-mini": {
@@ -1304,7 +1334,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 18.21,
+        "median_ms": 17.78,
         "build_ms": null,
         "loc_code": 42,
         "loc_total": 43,
@@ -1333,7 +1363,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 8.23,
+        "median_ms": 10.78,
         "build_ms": null,
         "loc_code": 82,
         "loc_total": 88,
@@ -1348,8 +1378,8 @@
           "fixes": 15.0,
           "cleanliness": 14.0,
           "gen_speed": 6.7,
-          "runtime": 10.0,
-          "total": 85.7
+          "runtime": 9.0,
+          "total": 84.7
         }
       },
       "laguna-xs-2.1": {
@@ -1362,7 +1392,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 18.35,
+        "median_ms": 19.58,
         "build_ms": null,
         "loc_code": 42,
         "loc_total": 49,
@@ -1377,8 +1407,8 @@
           "fixes": 15.0,
           "cleanliness": 15.0,
           "gen_speed": 6.5,
-          "runtime": 7.6,
-          "total": 84.1
+          "runtime": 7.3,
+          "total": 83.8
         }
       },
       "lfm2.5-24b-a2b": {
@@ -1391,7 +1421,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 17.18,
+        "median_ms": 17.48,
         "build_ms": null,
         "loc_code": 58,
         "loc_total": 63,
@@ -1406,8 +1436,8 @@
           "fixes": 5.0,
           "cleanliness": 12.0,
           "gen_speed": 5.0,
-          "runtime": 7.7,
-          "total": 69.7
+          "runtime": 7.6,
+          "total": 69.6
         }
       },
       "glm-4.7-flash": {
@@ -1420,7 +1450,7 @@
           "3568",
           "5845"
         ],
-        "median_ms": 17.69,
+        "median_ms": 17.74,
         "build_ms": null,
         "loc_code": 52,
         "loc_total": 66,
@@ -1435,8 +1465,37 @@
           "fixes": 20.0,
           "cleanliness": 14.0,
           "gen_speed": 8.0,
-          "runtime": 7.7,
-          "total": 89.7
+          "runtime": 7.6,
+          "total": 89.6
+        }
+      },
+      "devstral-small-2-24b": {
+        "language": "Python 3",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "3568",
+          "5845"
+        ],
+        "median_ms": 17.36,
+        "build_ms": null,
+        "loc_code": 53,
+        "loc_total": 70,
+        "gen_wall_s": 328.7,
+        "input_tokens": 23509,
+        "output_tokens": 6507,
+        "judge_fixes": 0,
+        "self_fixes": 7,
+        "cleanliness": 14.0,
+        "scores": {
+          "correctness": 40,
+          "fixes": 15.0,
+          "cleanliness": 14.0,
+          "gen_speed": 6.7,
+          "runtime": 7.6,
+          "total": 83.3
         }
       }
     },
@@ -1451,7 +1510,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 175.54,
+        "median_ms": 174.53,
         "build_ms": null,
         "loc_code": 34,
         "loc_total": 51,
@@ -1480,7 +1539,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 89.12,
+        "median_ms": 86.25,
         "build_ms": null,
         "loc_code": 54,
         "loc_total": 73,
@@ -1495,8 +1554,8 @@
           "fixes": 20.0,
           "cleanliness": 13.0,
           "gen_speed": 8.5,
-          "runtime": 4.9,
-          "total": 86.4
+          "runtime": 5.0,
+          "total": 86.5
         }
       },
       "qwen3.8-flash-next": {
@@ -1509,7 +1568,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 67.46,
+        "median_ms": 66.33,
         "build_ms": null,
         "loc_code": 47,
         "loc_total": 60,
@@ -1538,7 +1597,7 @@
           "322",
           "1265"
         ],
-        "median_ms": 96.9,
+        "median_ms": 95.59,
         "build_ms": null,
         "loc_code": 40,
         "loc_total": 54,
@@ -1567,7 +1626,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 128.05,
+        "median_ms": 127.38,
         "build_ms": null,
         "loc_code": 56,
         "loc_total": 71,
@@ -1596,7 +1655,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 94.34,
+        "median_ms": 94.32,
         "build_ms": null,
         "loc_code": 42,
         "loc_total": 48,
@@ -1625,7 +1684,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 108.91,
+        "median_ms": 106.66,
         "build_ms": null,
         "loc_code": 48,
         "loc_total": 52,
@@ -1654,7 +1713,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 141.62,
+        "median_ms": 137.95,
         "build_ms": null,
         "loc_code": 46,
         "loc_total": 53,
@@ -1683,8 +1742,8 @@
           "322",
           "1281"
         ],
-        "median_ms": 13.25,
-        "build_ms": 127.3,
+        "median_ms": 13.67,
+        "build_ms": 123.8,
         "loc_code": 121,
         "loc_total": 130,
         "gen_wall_s": 261.0,
@@ -1712,7 +1771,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 163.44,
+        "median_ms": 161.25,
         "build_ms": null,
         "loc_code": 46,
         "loc_total": 48,
@@ -1741,8 +1800,8 @@
           "322",
           "1281"
         ],
-        "median_ms": 11.58,
-        "build_ms": 124.5,
+        "median_ms": 11.72,
+        "build_ms": 122.3,
         "loc_code": 83,
         "loc_total": 83,
         "gen_wall_s": 110.0,
@@ -1770,8 +1829,8 @@
           "322",
           "1281"
         ],
-        "median_ms": 12.64,
-        "build_ms": 126.7,
+        "median_ms": 12.16,
+        "build_ms": 123.7,
         "loc_code": 69,
         "loc_total": 79,
         "gen_wall_s": 92.4,
@@ -1785,8 +1844,8 @@
           "fixes": 20.0,
           "cleanliness": 15.0,
           "gen_speed": 14.4,
-          "runtime": 9.7,
-          "total": 99.1
+          "runtime": 9.9,
+          "total": 99.3
         }
       },
       "claude-sonnet-5.5": {
@@ -1799,8 +1858,8 @@
           "322",
           "1281"
         ],
-        "median_ms": 23.48,
-        "build_ms": 125.5,
+        "median_ms": 23.0,
+        "build_ms": 122.6,
         "loc_code": 69,
         "loc_total": 79,
         "gen_wall_s": 88.1,
@@ -1814,8 +1873,8 @@
           "fixes": 20.0,
           "cleanliness": 14.0,
           "gen_speed": 14.8,
-          "runtime": 7.8,
-          "total": 96.6
+          "runtime": 7.9,
+          "total": 96.7
         }
       },
       "amazon-ergo": {
@@ -1828,8 +1887,8 @@
           "322",
           "1281"
         ],
-        "median_ms": 64.29,
-        "build_ms": 121.1,
+        "median_ms": 64.02,
+        "build_ms": 121.0,
         "loc_code": 96,
         "loc_total": 106,
         "gen_wall_s": 164.6,
@@ -1857,8 +1916,8 @@
           "322",
           "1281"
         ],
-        "median_ms": 12.6,
-        "build_ms": 122.8,
+        "median_ms": 11.69,
+        "build_ms": 123.5,
         "loc_code": 101,
         "loc_total": 104,
         "gen_wall_s": 159.0,
@@ -1872,8 +1931,8 @@
           "fixes": 20.0,
           "cleanliness": 15.0,
           "gen_speed": 11.0,
-          "runtime": 9.7,
-          "total": 95.7
+          "runtime": 10.0,
+          "total": 96.0
         }
       },
       "muse-glimmer-30b": {
@@ -1886,7 +1945,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 98.44,
+        "median_ms": 96.92,
         "build_ms": null,
         "loc_code": 68,
         "loc_total": 75,
@@ -1901,8 +1960,8 @@
           "fixes": 15.0,
           "cleanliness": 14.0,
           "gen_speed": 6.4,
-          "runtime": 4.7,
-          "total": 80.1
+          "runtime": 4.8,
+          "total": 80.2
         }
       },
       "inkling-2-mini": {
@@ -1914,7 +1973,7 @@
         "outputs": [
           "322"
         ],
-        "median_ms": 19.04,
+        "median_ms": 19.1,
         "build_ms": null,
         "loc_code": 18,
         "loc_total": 21,
@@ -1942,23 +2001,23 @@
         "outputs": [
           "322"
         ],
-        "median_ms": 161.78,
+        "median_ms": 161.69,
         "build_ms": null,
         "loc_code": 40,
         "loc_total": 45,
-        "gen_wall_s": 306.8,
-        "input_tokens": 15127,
-        "output_tokens": 13665,
+        "gen_wall_s": 823.6,
+        "input_tokens": 24638,
+        "output_tokens": 32739,
         "judge_fixes": 3,
-        "self_fixes": 1,
+        "self_fixes": 8,
         "cleanliness": 11.0,
         "scores": {
           "correctness": 15,
-          "fixes": 5.0,
+          "fixes": 0.0,
           "cleanliness": 11.0,
-          "gen_speed": 7.9,
+          "gen_speed": 4.8,
           "runtime": 4.0,
-          "total": 42.9
+          "total": 34.8
         }
       },
       "laguna-xs-2.1": {
@@ -1971,7 +2030,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 115.37,
+        "median_ms": 114.84,
         "build_ms": null,
         "loc_code": 66,
         "loc_total": 88,
@@ -2000,7 +2059,7 @@
           "322",
           "1281"
         ],
-        "median_ms": 97.52,
+        "median_ms": 95.0,
         "build_ms": null,
         "loc_code": 59,
         "loc_total": 65,
@@ -2015,8 +2074,8 @@
           "fixes": 2.0,
           "cleanliness": 14.0,
           "gen_speed": 4.9,
-          "runtime": 4.7,
-          "total": 65.6
+          "runtime": 4.8,
+          "total": 65.7
         }
       },
       "glm-4.7-flash": {
@@ -2029,7 +2088,7 @@
           "322",
           "4183"
         ],
-        "median_ms": 108.08,
+        "median_ms": 105.88,
         "build_ms": null,
         "loc_code": 56,
         "loc_total": 68,
@@ -2047,6 +2106,34 @@
           "runtime": 4.6,
           "total": 35.2
         }
+      },
+      "devstral-small-2-24b": {
+        "language": "Python 3",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": false,
+        "outputs": [
+          "322"
+        ],
+        "median_ms": 26.53,
+        "build_ms": null,
+        "loc_code": 24,
+        "loc_total": 33,
+        "gen_wall_s": 815.8,
+        "input_tokens": 27182,
+        "output_tokens": 21428,
+        "judge_fixes": 3,
+        "self_fixes": 1,
+        "cleanliness": 12.5,
+        "scores": {
+          "correctness": 15,
+          "fixes": 5.0,
+          "cleanliness": 12.5,
+          "gen_speed": 4.8,
+          "runtime": 7.5,
+          "total": 44.8
+        }
       }
     },
     "day04": {
@@ -2060,7 +2147,7 @@
           "7918",
           "1738"
         ],
-        "median_ms": 79.86,
+        "median_ms": 80.02,
         "build_ms": null,
         "loc_code": 38,
         "loc_total": 56,
@@ -2075,8 +2162,8 @@
           "fixes": 15.0,
           "cleanliness": 15.0,
           "gen_speed": 4.9,
-          "runtime": 4.9,
-          "total": 79.8
+          "runtime": 4.6,
+          "total": 79.5
         }
       },
       "flint-v1.1": {
@@ -2089,7 +2176,7 @@
           "7918",
           "1738"
         ],
-        "median_ms": 38.08,
+        "median_ms": 37.71,
         "build_ms": null,
         "loc_code": 48,
         "loc_total": 67,
@@ -2104,8 +2191,8 @@
           "fixes": 20.0,
           "cleanliness": 14.5,
           "gen_speed": 6.9,
-          "runtime": 6.4,
-          "total": 87.8
+          "runtime": 6.0,
+          "total": 87.4
         }
       },
       "qwen3.8-flash-next": {
@@ -2118,7 +2205,7 @@
           "7918",
           "1738"
         ],
-        "median_ms": 33.12,
+        "median_ms": 32.25,
         "build_ms": null,
         "loc_code": 22,
         "loc_total": 30,
@@ -2133,8 +2220,8 @@
           "fixes": 20.0,
           "cleanliness": 15.0,
           "gen_speed": 9.7,
-          "runtime": 6.7,
-          "total": 91.4
+          "runtime": 6.3,
+          "total": 91.0
         }
       },
       "qwen3.8-27b": {
@@ -2147,7 +2234,7 @@
           "7918",
           "1738"
         ],
-        "median_ms": 31.14,
+        "median_ms": 30.42,
         "build_ms": null,
         "loc_code": 68,
         "loc_total": 95,
@@ -2162,8 +2249,8 @@
           "fixes": 10.0,
           "cleanliness": 14.5,
           "gen_speed": 4.2,
-          "runtime": 6.9,
-          "total": 75.6
+          "runtime": 6.4,
+          "total": 75.1
         }
       },
       "nemotron-3.5-lightning": {
@@ -2176,7 +2263,7 @@
           "7918",
           "1738"
         ],
-        "median_ms": 22.98,
+        "median_ms": 22.39,
         "build_ms": null,
         "loc_code": 38,
         "loc_total": 53,
@@ -2191,8 +2278,8 @@
           "fixes": 19.0,
           "cleanliness": 13.5,
           "gen_speed": 9.6,
-          "runtime": 7.6,
-          "total": 89.7
+          "runtime": 7.2,
+          "total": 89.3
         }
       },
       "gpt-oss-120b": {
@@ -2205,7 +2292,7 @@
           "7918",
           "1738"
         ],
-        "median_ms": 45.52,
+        "median_ms": 45.32,
         "build_ms": null,
         "loc_code": 39,
         "loc_total": 42,
@@ -2220,8 +2307,8 @@
           "fixes": 20.0,
           "cleanliness": 14.5,
           "gen_speed": 12.9,
-          "runtime": 6.0,
-          "total": 93.4
+          "runtime": 5.6,
+          "total": 93.0
         }
       },
       "gemma-4-26b-a4b": {
@@ -2234,7 +2321,7 @@
           "7918",
           "1738"
         ],
-        "median_ms": 45.12,
+        "median_ms": 44.96,
         "build_ms": null,
         "loc_code": 41,
         "loc_total": 43,
@@ -2249,8 +2336,8 @@
           "fixes": 20.0,
           "cleanliness": 14.0,
           "gen_speed": 11.2,
-          "runtime": 6.0,
-          "total": 91.2
+          "runtime": 5.6,
+          "total": 90.8
         }
       },
       "gemma-4-31b": {
@@ -2263,7 +2350,7 @@
           "7918",
           "1738"
         ],
-        "median_ms": 45.16,
+        "median_ms": 45.19,
         "build_ms": null,
         "loc_code": 31,
         "loc_total": 34,
@@ -2278,8 +2365,8 @@
           "fixes": 19.0,
           "cleanliness": 14.0,
           "gen_speed": 6.5,
-          "runtime": 6.0,
-          "total": 85.5
+          "runtime": 5.6,
+          "total": 85.1
         }
       },
       "grok": {
@@ -2292,8 +2379,8 @@
           "7918",
           "1738"
         ],
-        "median_ms": 11.74,
-        "build_ms": 278.9,
+        "median_ms": 10.9,
+        "build_ms": 126.7,
         "loc_code": 66,
         "loc_total": 75,
         "gen_wall_s": 169.0,
@@ -2307,8 +2394,8 @@
           "fixes": 20.0,
           "cleanliness": 15.0,
           "gen_speed": 8.6,
-          "runtime": 9.7,
-          "total": 93.3
+          "runtime": 9.2,
+          "total": 92.8
         }
       },
       "gemini-hydrogen": {
@@ -2321,7 +2408,7 @@
           "7918",
           "1738"
         ],
-        "median_ms": 50.22,
+        "median_ms": 50.78,
         "build_ms": null,
         "loc_code": 31,
         "loc_total": 31,
@@ -2336,8 +2423,8 @@
           "fixes": 20.0,
           "cleanliness": 13.0,
           "gen_speed": 7.3,
-          "runtime": 5.8,
-          "total": 86.1
+          "runtime": 5.4,
+          "total": 85.7
         }
       },
       "gemini-carbon": {
@@ -2350,8 +2437,8 @@
           "7918",
           "1738"
         ],
-        "median_ms": 11.1,
-        "build_ms": 126.4,
+        "median_ms": 11.44,
+        "build_ms": 123.1,
         "loc_code": 69,
         "loc_total": 69,
         "gen_wall_s": 207.0,
@@ -2365,8 +2452,8 @@
           "fixes": 20.0,
           "cleanliness": 15.0,
           "gen_speed": 7.8,
-          "runtime": 9.8,
-          "total": 92.6
+          "runtime": 9.1,
+          "total": 91.9
         }
       },
       "claude-opus-5.5": {
@@ -2379,8 +2466,8 @@
           "7918",
           "1738"
         ],
-        "median_ms": 10.61,
-        "build_ms": 122.7,
+        "median_ms": 11.15,
+        "build_ms": 130.4,
         "loc_code": 63,
         "loc_total": 68,
         "gen_wall_s": 66.8,
@@ -2394,8 +2481,8 @@
           "fixes": 20.0,
           "cleanliness": 15.0,
           "gen_speed": 13.7,
-          "runtime": 10.0,
-          "total": 98.7
+          "runtime": 9.1,
+          "total": 97.8
         }
       },
       "claude-sonnet-5.5": {
@@ -2408,8 +2495,8 @@
           "7918",
           "1738"
         ],
-        "median_ms": 11.91,
-        "build_ms": 119.5,
+        "median_ms": 11.97,
+        "build_ms": 125.3,
         "loc_code": 65,
         "loc_total": 73,
         "gen_wall_s": 55.6,
@@ -2423,8 +2510,8 @@
           "fixes": 20.0,
           "cleanliness": 15.0,
           "gen_speed": 15.0,
-          "runtime": 9.6,
-          "total": 99.6
+          "runtime": 8.9,
+          "total": 98.9
         }
       },
       "amazon-ergo": {
@@ -2437,8 +2524,8 @@
           "7918",
           "1738"
         ],
-        "median_ms": 11.96,
-        "build_ms": 121.6,
+        "median_ms": 11.68,
+        "build_ms": 125.7,
         "loc_code": 77,
         "loc_total": 90,
         "gen_wall_s": 143.8,
@@ -2452,8 +2539,8 @@
           "fixes": 18.0,
           "cleanliness": 15.0,
           "gen_speed": 9.3,
-          "runtime": 9.6,
-          "total": 91.9
+          "runtime": 9.0,
+          "total": 91.3
         }
       },
       "gemini-neon": {
@@ -2466,8 +2553,8 @@
           "7918",
           "1738"
         ],
-        "median_ms": 11.13,
-        "build_ms": 123.7,
+        "median_ms": 8.64,
+        "build_ms": 129.8,
         "loc_code": 87,
         "loc_total": 87,
         "gen_wall_s": 259.0,
@@ -2481,8 +2568,8 @@
           "fixes": 20.0,
           "cleanliness": 15.0,
           "gen_speed": 6.9,
-          "runtime": 9.8,
-          "total": 91.7
+          "runtime": 10.0,
+          "total": 91.9
         }
       },
       "muse-glimmer-30b": {
@@ -2495,7 +2582,7 @@
           "7918",
           "1738"
         ],
-        "median_ms": 46.12,
+        "median_ms": 46.96,
         "build_ms": null,
         "loc_code": 43,
         "loc_total": 46,
@@ -2510,8 +2597,8 @@
           "fixes": 19.0,
           "cleanliness": 14.0,
           "gen_speed": 5.9,
-          "runtime": 6.0,
-          "total": 84.9
+          "runtime": 5.5,
+          "total": 84.4
         }
       },
       "inkling-2-mini": {
@@ -2551,11 +2638,11 @@
         "build_ms": null,
         "loc_code": null,
         "loc_total": null,
-        "gen_wall_s": null,
-        "input_tokens": null,
-        "output_tokens": null,
-        "judge_fixes": 0,
-        "self_fixes": 0,
+        "gen_wall_s": 596.1,
+        "input_tokens": 32095,
+        "output_tokens": 16587,
+        "judge_fixes": 6,
+        "self_fixes": 17,
         "cleanliness": null,
         "scores": {
           "correctness": 0,
@@ -2576,7 +2663,7 @@
           "7918",
           "1738"
         ],
-        "median_ms": 45.3,
+        "median_ms": 44.9,
         "build_ms": null,
         "loc_code": 32,
         "loc_total": 44,
@@ -2591,8 +2678,8 @@
           "fixes": 19.0,
           "cleanliness": 14.0,
           "gen_speed": 7.1,
-          "runtime": 6.0,
-          "total": 86.1
+          "runtime": 5.6,
+          "total": 85.7
         }
       },
       "lfm2.5-24b-a2b": {
@@ -2631,7 +2718,7 @@
           "7918",
           "1738"
         ],
-        "median_ms": 26.03,
+        "median_ms": 25.25,
         "build_ms": null,
         "loc_code": 43,
         "loc_total": 58,
@@ -2646,8 +2733,37 @@
           "fixes": 5.0,
           "cleanliness": 13.5,
           "gen_speed": 3.7,
-          "runtime": 7.3,
-          "total": 69.5
+          "runtime": 6.9,
+          "total": 69.1
+        }
+      },
+      "devstral-small-2-24b": {
+        "language": "Python 3",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "7918",
+          "1738"
+        ],
+        "median_ms": 51.62,
+        "build_ms": null,
+        "loc_code": 45,
+        "loc_total": 62,
+        "gen_wall_s": 398.7,
+        "input_tokens": 18201,
+        "output_tokens": 8220,
+        "judge_fixes": 1,
+        "self_fixes": 1,
+        "cleanliness": 13.5,
+        "scores": {
+          "correctness": 40,
+          "fixes": 15.0,
+          "cleanliness": 13.5,
+          "gen_speed": 5.6,
+          "runtime": 5.3,
+          "total": 79.4
         }
       }
     },
@@ -2662,7 +2778,7 @@
           "23055",
           "38595490"
         ],
-        "median_ms": 27.57,
+        "median_ms": 27.37,
         "build_ms": null,
         "loc_code": 56,
         "loc_total": 62,
@@ -2677,8 +2793,8 @@
           "fixes": 19.0,
           "cleanliness": 14.0,
           "gen_speed": 11.5,
-          "runtime": 7.3,
-          "total": 91.8
+          "runtime": 7.2,
+          "total": 91.7
         }
       },
       "flint-v1.1": {
@@ -2691,7 +2807,7 @@
           "23055",
           "38595490"
         ],
-        "median_ms": 28.57,
+        "median_ms": 27.67,
         "build_ms": null,
         "loc_code": 100,
         "loc_total": 127,
@@ -2720,7 +2836,7 @@
           "23055",
           "38595490"
         ],
-        "median_ms": 26.67,
+        "median_ms": 25.66,
         "build_ms": null,
         "loc_code": 58,
         "loc_total": 63,
@@ -2735,8 +2851,8 @@
           "fixes": 20.0,
           "cleanliness": 14.5,
           "gen_speed": 9.1,
-          "runtime": 7.3,
-          "total": 90.9
+          "runtime": 7.4,
+          "total": 91.0
         }
       },
       "qwen3.8-27b": {
@@ -2749,7 +2865,7 @@
           "23055",
           "38595490"
         ],
-        "median_ms": 28.5,
+        "median_ms": 27.3,
         "build_ms": null,
         "loc_code": 65,
         "loc_total": 77,
@@ -2778,7 +2894,7 @@
           "23055",
           "38595490"
         ],
-        "median_ms": 32.59,
+        "median_ms": 30.99,
         "build_ms": null,
         "loc_code": 67,
         "loc_total": 94,
@@ -2793,8 +2909,8 @@
           "fixes": 19.0,
           "cleanliness": 14.0,
           "gen_speed": 6.4,
-          "runtime": 6.8,
-          "total": 86.2
+          "runtime": 6.9,
+          "total": 86.3
         }
       },
       "gpt-oss-120b": {
@@ -2807,7 +2923,7 @@
           "23055",
           "38595490"
         ],
-        "median_ms": 32.1,
+        "median_ms": 31.4,
         "build_ms": null,
         "loc_code": 86,
         "loc_total": 94,
@@ -2836,7 +2952,7 @@
           "23055",
           "38595490"
         ],
-        "median_ms": 33.23,
+        "median_ms": 30.15,
         "build_ms": null,
         "loc_code": 86,
         "loc_total": 89,
@@ -2851,8 +2967,8 @@
           "fixes": 20.0,
           "cleanliness": 13.5,
           "gen_speed": 10.5,
-          "runtime": 6.8,
-          "total": 90.8
+          "runtime": 7.0,
+          "total": 91.0
         }
       },
       "gemma-4-31b": {
@@ -2865,7 +2981,7 @@
           "23055",
           "38595490"
         ],
-        "median_ms": 29.36,
+        "median_ms": 29.73,
         "build_ms": null,
         "loc_code": 80,
         "loc_total": 82,
@@ -2880,8 +2996,8 @@
           "fixes": 15.0,
           "cleanliness": 14.0,
           "gen_speed": 5.6,
-          "runtime": 7.1,
-          "total": 81.7
+          "runtime": 7.0,
+          "total": 81.6
         }
       },
       "grok": {
@@ -2894,8 +3010,8 @@
           "23055",
           "38595490"
         ],
-        "median_ms": 14.66,
-        "build_ms": 143.7,
+        "median_ms": 15.76,
+        "build_ms": 143.8,
         "loc_code": 142,
         "loc_total": 146,
         "gen_wall_s": 197.0,
@@ -2909,8 +3025,8 @@
           "fixes": 20.0,
           "cleanliness": 14.5,
           "gen_speed": 8.7,
-          "runtime": 9.1,
-          "total": 92.3
+          "runtime": 8.8,
+          "total": 92.0
         }
       },
       "gemini-hydrogen": {
@@ -2923,7 +3039,7 @@
           "23055",
           "38595490"
         ],
-        "median_ms": 33.41,
+        "median_ms": 33.36,
         "build_ms": null,
         "loc_code": 66,
         "loc_total": 69,
@@ -2952,8 +3068,8 @@
           "23055",
           "38595490"
         ],
-        "median_ms": 11.03,
-        "build_ms": 124.9,
+        "median_ms": 10.89,
+        "build_ms": 128.5,
         "loc_code": 203,
         "loc_total": 203,
         "gen_wall_s": 315.0,
@@ -2981,8 +3097,8 @@
           "23055",
           "38595490"
         ],
-        "median_ms": 12.87,
-        "build_ms": 124.9,
+        "median_ms": 13.33,
+        "build_ms": 133.6,
         "loc_code": 123,
         "loc_total": 130,
         "gen_wall_s": 86.8,
@@ -2996,8 +3112,8 @@
           "fixes": 20.0,
           "cleanliness": 15.0,
           "gen_speed": 13.1,
-          "runtime": 9.5,
-          "total": 97.6
+          "runtime": 9.3,
+          "total": 97.4
         }
       },
       "claude-sonnet-5.5": {
@@ -3010,8 +3126,8 @@
           "23055",
           "38595490"
         ],
-        "median_ms": 12.54,
-        "build_ms": 122.2,
+        "median_ms": 12.34,
+        "build_ms": 127.4,
         "loc_code": 116,
         "loc_total": 122,
         "gen_wall_s": 66.1,
@@ -3039,8 +3155,8 @@
           "23055",
           "38595490"
         ],
-        "median_ms": 12.25,
-        "build_ms": 123.4,
+        "median_ms": 12.15,
+        "build_ms": 127.9,
         "loc_code": 227,
         "loc_total": 234,
         "gen_wall_s": 148.8,
@@ -3068,8 +3184,8 @@
           "23055",
           "38595490"
         ],
-        "median_ms": 12.75,
-        "build_ms": 126.8,
+        "median_ms": 13.93,
+        "build_ms": 129.4,
         "loc_code": 226,
         "loc_total": 226,
         "gen_wall_s": 345.0,
@@ -3083,8 +3199,8 @@
           "fixes": 20.0,
           "cleanliness": 15.0,
           "gen_speed": 6.6,
-          "runtime": 9.5,
-          "total": 91.1
+          "runtime": 9.2,
+          "total": 90.8
         }
       },
       "muse-glimmer-30b": {
@@ -3097,7 +3213,7 @@
           "23055",
           "38595490"
         ],
-        "median_ms": 28.13,
+        "median_ms": 27.09,
         "build_ms": null,
         "loc_code": 83,
         "loc_total": 85,
@@ -3112,8 +3228,8 @@
           "fixes": 20.0,
           "cleanliness": 14.0,
           "gen_speed": 6.5,
-          "runtime": 7.2,
-          "total": 87.7
+          "runtime": 7.3,
+          "total": 87.8
         }
       },
       "inkling-2-mini": {
@@ -3125,7 +3241,7 @@
         "outputs": [
           "23055"
         ],
-        "median_ms": 16.63,
+        "median_ms": 16.32,
         "build_ms": null,
         "loc_code": 60,
         "loc_total": 68,
@@ -3155,11 +3271,11 @@
         "build_ms": null,
         "loc_code": null,
         "loc_total": null,
-        "gen_wall_s": 285.1,
-        "input_tokens": 6518,
-        "output_tokens": 8132,
+        "gen_wall_s": 1440.1,
+        "input_tokens": 43880,
+        "output_tokens": 56825,
         "judge_fixes": 6,
-        "self_fixes": 3,
+        "self_fixes": 14,
         "cleanliness": null,
         "scores": {
           "correctness": 0,
@@ -3180,7 +3296,7 @@
           "23055",
           "38595490"
         ],
-        "median_ms": 28.26,
+        "median_ms": 27.62,
         "build_ms": null,
         "loc_code": 122,
         "loc_total": 148,
@@ -3234,7 +3350,7 @@
         "outputs": [
           "23055"
         ],
-        "median_ms": 17.56,
+        "median_ms": 16.57,
         "build_ms": null,
         "loc_code": 67,
         "loc_total": 78,
@@ -3249,8 +3365,37 @@
           "fixes": 0.0,
           "cleanliness": 11.5,
           "gen_speed": 3.9,
-          "runtime": 8.5,
-          "total": 38.9
+          "runtime": 8.6,
+          "total": 39.0
+        }
+      },
+      "devstral-small-2-24b": {
+        "language": "Python 3",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "23055",
+          "38595490"
+        ],
+        "median_ms": 99.0,
+        "build_ms": null,
+        "loc_code": 120,
+        "loc_total": 140,
+        "gen_wall_s": 557.5,
+        "input_tokens": 19976,
+        "output_tokens": 12021,
+        "judge_fixes": 2,
+        "self_fixes": 2,
+        "cleanliness": 13.0,
+        "scores": {
+          "correctness": 40,
+          "fixes": 9.0,
+          "cleanliness": 13.0,
+          "gen_speed": 5.2,
+          "runtime": 4.6,
+          "total": 71.8
         }
       }
     }
@@ -3258,214 +3403,242 @@
   "profiles": {
     "claude-sonnet-5.5": {
       "strengths": [
-        "#1 Overall (392.9 across 4 days, 8/8 stars) with zero judge fixes and a 99.7 near-perfect score on Day 4",
-        "Fastest cloud solver end-to-end (55.6s on Day 4, 62.7s Day 1, 64.9s Day 2)",
-        "Consistently elite compiled Go 1.23 engineering (14.0\u201315.0/15 cleanliness, ~11\u201313 ms runtimes, thorough unit tests)"
+        "#1 Overall (490.4 across 5 days, 10/10 stars) with zero judge fixes and wins on Day 2 (98.7), Day 4 (98.9), and Day 5 (98.6)",
+        "Fastest cloud solver end-to-end (55.6s Day 4, 66.1s Day 5, 62.7s Day 1) with surgical Part 1 \u2192 Part 2 diffs",
+        "Consistently elite Go 1.23 engineering (14.5\u201315.0/15 cleanliness, ~11\u201313 ms runtimes, thorough unit tests)"
       ],
       "weaknesses": [
-        "Day 3 Go runtime (23.5 ms) trailed Opus/Carbon/Neon (~12 ms) due to slightly heavier square-enumeration allocations",
+        "Day 3 runtime trailed Opus/Carbon/Neon slightly due to heavier square-enumeration allocations",
         "Higher input token footprint than local pi.dev contenders"
       ]
     },
     "claude-opus-5.5": {
       "strengths": [
-        "#2 Overall (391.8 across 4 days, 8/8 stars) \u2014 razor-thin 1.1 pts behind Sonnet 5.5, winning Day 3 outright (99.4)",
-        "Highest sustained code cleanliness in the arena (14.8\u201315.0/15 across every single day) with zero judge fixes",
-        "Blazing compiled Go 1.23 runtimes (~11\u201312.6 ms every day) and strong Day 4 speed improvement (66.8s)"
+        "#2 Overall (488.5 across 5 days, 10/10 stars, 0 fixes) \u2014 just 1.9 pts behind Sonnet with a Day 3 win (99.3)",
+        "Rock-solid Go 1.23 architecture (15.0/15 cleanliness on Days 3\u20135, clean sentinel-parameterized BFS on Day 5, ~11\u201313 ms runtimes)",
+        "Fast, reliable generation (66.8s Day 4, 86.8s Day 5) with strong unit-test discipline"
       ],
       "weaknesses": [
-        "Slightly slower generation time than Sonnet 5.5 on Days 1\u20133 (75\u201392s vs 63\u201388s)",
-        "Higher token footprint due to thorough verification and test coverage"
+        "Consistently 10\u201325s slower in generation wall-clock than Sonnet 5.5, accounting for the narrow gap to #1",
+        "Slightly higher token usage per puzzle than Sonnet"
       ]
     },
     "gemini-carbon": {
       "strengths": [
-        "#3 Overall (377.8 across 4 days, 8/8 stars) with zero judge fixes and 98.2 on Day 3",
-        "Consistently fastest compiled Go 1.23 runtimes in the arena (10.5\u201312.0 ms across all 4 days)",
-        "Improved from 14.5/15 to perfect 15.0/15 cleanliness on Days 3\u20134"
+        "#3 Overall (468.6 across 5 days, 10/10 stars, 0 fixes) with top-tier Go 1.23 runtimes (11.0 ms Day 5, 11.1 ms Day 4)",
+        "Clean, idiomatic Go 1.23 solutions (14.5\u201315.0/15 cleanliness) and a strong 98.2 on Day 3",
+        "Maintains disciplined, actionable AGENTS.md notes across days"
       ],
       "weaknesses": [
-        "Longer generation times on Days 2 and 4 (~207s) compared to Claude Sonnet/Opus (~56\u201375s)"
-      ]
-    },
-    "grok": {
-      "strengths": [
-        "#4 Overall (371.7 across 4 days, 8/8 stars) with zero judge fixes",
-        "Consistently top-tier Go 1.23 cleanliness (14.0\u201315.0/15) with TDD unit tests and crisp ~11\u201313 ms runtimes",
-        "Strong Day 4 performance (93.4, 15.0/15 cleanliness, 12.1 ms runtime)"
-      ],
-      "weaknesses": [
-        "Moderate end-to-end generation times (157\u2013261s) keep it behind Claude Sonnet/Opus on speed points",
-        "Day 1 go.mod pinned go 1.27.3 instead of host Go 1.23 (fixed on later days)"
-      ]
-    },
-    "amazon-ergo": {
-      "strengths": [
-        "#5 Overall (368.2 across 4 days, 8/8 stars) on AWS Bedrock with zero judge fixes",
-        "Fast compiled Go 1.23 runtimes on Days 1, 2, and 4 (~11\u201312.7 ms) and strong Day 4 cleanliness (15.0/15)",
-        "Quickly adapts to Judge feedback in AGENTS.md across days"
-      ],
-      "weaknesses": [
-        "Day 3 Go runtime (64.3 ms) and a few self-fix bash retries cost points vs other Go contenders",
-        "Mid-pack cloud generation speed (89\u2013165s)"
-      ]
-    },
-    "gemini-neon": {
-      "strengths": [
-        "8/8 stars across Days 1\u20134 with zero judge or self-fix errors (367.8 overall)",
-        "Perfect 15.0/15 Go 1.23 cleanliness on Days 2, 3, and 4 (14.8 on Day 1) with comprehensive unit tests",
-        "Fast compiled Go binaries (~10.9\u201312.6 ms across all 4 days)"
-      ],
-      "weaknesses": [
-        "Slowest cloud generation speed (159\u2013465s), costing ~5\u20137 points per day vs Claude Sonnet/Opus"
-      ]
-    },
-    "gemini-hydrogen": {
-      "strengths": [
-        "8/8 stars across Days 1\u20134 with zero judge fixes \u2014 only Python 3 contender in the cloud tier",
-        "Fast Day 1 (60s) and Day 3 (111s) solve times with steady cleanliness gains (11.5 \u2192 13.0/15)"
-      ],
-      "weaknesses": [
-        "Python runtime overhead (64 ms Day 4, 163 ms Day 3) trails the Go cloud contenders (~12 ms)",
-        "Slower Day 4 generation (236s) and occasional minor code hygiene nits"
+        "Slower generation wall-clock than Claude/Grok/Ergo (207s Day 4, 315s Day 5) due to thorough verification cycles",
+        "Trails Claude 5.5 by ~20 pts overall primarily on generation speed"
       ]
     },
     "gpt-oss-120b": {
       "strengths": [
-        "#1 Local contender (278.8 across Days 1\u20133, 6/6 stars) with zero judge fixes \u2014 and already swept Day 4 (8/8 stars)",
-        "Fastest local solver on Days 2\u20133 (93s / 85s) \u2014 rivaling cloud generation speed on local M5 Max hardware",
-        "Consistently clean, idiomatic Python 3 (13.0\u201314.5/15) and proactive AGENTS.md self-improvement"
+        "#1 Local Model & #4 Overall (463.3 across 5 days, 10/10 stars, 0 fixes) \u2014 ahead of cloud contenders Grok, Amazon Ergo, and Gemini Neon!",
+        "Remarkably consistent 91.6\u201393.7 across all 5 days, including 3rd overall on Day 4 (93.0, 74.7s gen)",
+        "Fast local generation (74.7s Day 4, 117.7s Day 5) with clean, reliable Python 3 code"
       ],
       "weaknesses": [
-        "Python runtime (~94\u2013108 ms on Days 3\u20134) gives up a few runtime points vs compiled Go/Rust",
-        "Minor Day 1 packaging slip (forgot chmod +x on run.sh \u2014 fixed permanently via AGENTS.md)"
+        "Python 3 runtime (~32\u201345 ms on Days 4\u20135) trails compiled Go 1.23 (~11\u201314 ms)",
+        "Occasional code duplication across Part 1 / Part 2 helpers (e.g., Day 5 limited vs unlimited BFS)"
       ]
     },
-    "qwen4-35b-a3b": {
+    "grok": {
       "strengths": [
-        "#2 Local contender (276.8 across Days 1\u20133, 6/6 stars) with zero judge fixes \u2014 only 2.0 pts behind GPT-OSS 120B",
-        "Fastest Day 1 solve in the entire arena (48.2s) and brisk Days 2\u20133 times (107s / 137s)",
-        "Crisp, concise Python 3 (13.0\u201314.2/15 cleanliness)"
+        "#5 Overall (463.2 across 5 days, 10/10 stars, 0 fixes) \u2014 virtually tied with GPT-OSS 120B (0.1 pt gap)",
+        "Strong TDD workflow in Go 1.23 (writes failing tests first, ~12\u201315 ms runtimes, 14.5\u201315.0/15 cleanliness)",
+        "Consistent 92.0\u201393.6 scores every single day with zero stumbles"
       ],
       "weaknesses": [
-        "Slower Python runtime on Day 3 (175.5 ms) compared to GPT-OSS 120B (94 ms) and Qwen3.8 Flash Next (68 ms)"
+        "Generation wall-clock (~169\u2013197s on Days 4\u20135) is slower than Claude 5.5 and Amazon Ergo",
+        "Slightly slower Day 5 Go binary (14.7 ms) than Ergo/Carbon/Claude (~11\u201313 ms)"
       ]
     },
-    "flint-v1.1": {
+    "amazon-ergo": {
       "strengths": [
-        "#3 Local contender (269.4 across Days 1\u20133, 6/6 stars) with zero judge fixes",
-        "Very clean, modular Python 3 (13.0\u201314.5/15) with proactive AGENTS.md maintenance",
-        "Strong Python runtimes across all 3 days (17.7 ms, 18.2 ms, 89.1 ms)"
+        "#6 Overall (462.0 across 5 days, 10/10 stars, 0 fixes) with elite Go 1.23 speed and 94.6 on Day 5 (3rd overall)",
+        "Fast cloud generation (143.8s Day 4, 148.8s Day 5) and consistently spotless 15.0/15 cleanliness",
+        "Near-instant compiled Go binaries (~12 ms across Days 4\u20135)"
       ],
       "weaknesses": [
-        "Moderate local generation speed (108\u2013265s) trails GPT-OSS 120B and Qwen4 35B-A3B"
+        "Day 3 dip (86.3) from a slower Part 2 generation pass keeps it just behind Carbon/GPT-OSS/Grok",
+        "Less aggressive algorithmic micro-optimization than Claude on geometric puzzles"
+      ]
+    },
+    "gemini-neon": {
+      "strengths": [
+        "#7 Overall (460.2 across 5 days, 10/10 stars, 0 fixes) with 15.0/15 Go 1.23 cleanliness on Days 3\u20135",
+        "Elite compiled Go runtimes (~11.1 ms Day 4, 12.8 ms Day 5) and strong 96.0 on Day 3",
+        "Clean, well-tested Part 1 \u2192 Part 2 reuse across every puzzle"
+      ],
+      "weaknesses": [
+        "Slowest generation wall-clock among top cloud contenders (259s Day 4, 345s Day 5) due to thorough verification",
+        "Generation speed penalty accounts for nearly all of its gap to Carbon and Claude"
       ]
     },
     "gemma-4-26b-a4b": {
       "strengths": [
-        "Tied #3 Local contender (269.3 across Days 1\u20133, 6/6 stars) with zero judge fixes",
-        "Fast local MoE generation (76s / 140s / 201s) and dramatic cleanliness jump from Day 1 (11.0) to Days 2\u20133 (14.0 / 13.0)"
+        "#2 Local Model & #8 Overall (451.1 across 5 days, 10/10 stars, 0 fixes) \u2014 beats cloud contender Gemini Hydrogen!",
+        "Fast local MoE generation (99.5s Day 4, 135.7s Day 5) with rock-solid zero-fix reliability across all 5 days",
+        "Consistent 90+ scores on 4 of 5 days (90.2, 91.7, 90.8, 91.0)"
       ],
       "weaknesses": [
-        "Day 1 left dead code and noisy comments (cleaned up on later days)",
-        "Mid-pack Python runtime on Day 3 (108.9 ms)"
+        "Sometimes leaves verbose/unrolled drafts in Part 1 before cleaning up in Part 2 (13.5\u201314.0/15 cleanliness)",
+        "Python 3 runtime (~33\u201345 ms) caps its runtime ceiling vs compiled Go"
+      ]
+    },
+    "qwen4-35b-a3b": {
+      "strengths": [
+        "#3 Local Model & #9 Overall (448.2 across 5 days, 10/10 stars, 1 fix) \u2014 #1 local on Day 1 (96.9) and Day 5 (91.7)",
+        "Strong algorithmic flair (bitmask autocorrelation on Day 4, functional closure guards on Day 5, 14.0\u201315.0/15 cleanliness)",
+        "Fast Day 5 turnaround (112.3s gen, 27.6 ms Python)"
+      ],
+      "weaknesses": [
+        "Day 4 Part 2 fix turn (520.7s total, 79.5 score) dropped it behind Gemma 4 26B overall",
+        "Occasionally commits scratch example files alongside solutions"
       ]
     },
     "qwen3.8-flash-next": {
       "strengths": [
-        "6/6 stars across Days 1\u20133 (265.6) with fastest Python Day 3 runtime (67.5 ms)",
-        "Top-tier Python code cleanliness (14.0 / 14.5 / 13.0) with type hints and clean shell wrappers"
+        "#4 Local Model & #10 Overall (447.7 across 5 days, 10/10 stars, 1 fix) \u2014 ahead of Gemini Hydrogen",
+        "Fastest Python 3 runtimes among local models (33.1 ms Day 4, 26.7 ms Day 5 \u2014 fastest Python Day 5!)",
+        "Crisp, idiomatic code (14.5\u201315.0/15 cleanliness on Days 4\u20135) and disciplined AGENTS.md habits"
       ],
       "weaknesses": [
-        "Needed 1 judge fix on Day 3 and slowed down to 386s total generation time on Day 3"
+        "Single Day 3 fix turn (80.5) cost it ~10 pts and a higher overall rank",
+        "Slightly longer Day 5 generation (177.7s) than Qwen4 35B and GPT-OSS 120B"
+      ]
+    },
+    "gemini-hydrogen": {
+      "strengths": [
+        "10/10 stars with 0 judge fixes across all 5 days (446.0 overall) using Python 3",
+        "Clean, dependable baseline reliability with zero timeouts or failed submissions",
+        "Respectable generation speed (~232\u2013236s on Days 4\u20135)"
+      ],
+      "weaknesses": [
+        "Trails 4 local open-weight models overall due to Python 3 runtime overhead (~33\u201350 ms) and moderate cleanliness (13.0\u201313.5/15)",
+        "Slower generation than top cloud and MoE local contenders"
+      ]
+    },
+    "flint-v1.1": {
+      "strengths": [
+        "10/10 stars with 0 judge fixes across all 5 days (444.7 overall) \u2014 one of only 4 local models with a spotless 0-fix record",
+        "Clean, well-documented Python 3 code (14.0\u201314.5/15 cleanliness) and fast runtimes (28.6 ms Day 5, 38.1 ms Day 4)",
+        "Reliable Part 1 \u2192 Part 2 extensibility with zero crashes or workspace mistakes"
+      ],
+      "weaknesses": [
+        "Slower local generation wall-clock (261.9s Day 4, 360.0s Day 5) holds it back from the top-10",
+        "Occasionally stores numeric states as strings (Day 5) instead of ints"
       ]
     },
     "laguna-xs-2.1": {
       "strengths": [
-        "Standout new local contender: 6/6 stars across Days 1\u20133 (262.4) with zero judge fixes",
-        "Highest cleanliness among local models (14.0 / 15.0 / 15.0) and detailed AGENTS.md playbooks",
-        "Blazing Python Day 2 runtime (18.4 ms local / 13.7 ms CI)"
+        "10/10 stars with 0 judge fixes across all 5 days (436.9 overall) \u2014 impressive consistency for a compact local model",
+        "Strong Day 5 performance (89.1, 210.4s gen, 28.3 ms) beating Gemini Hydrogen on Day 5",
+        "Actively maintains clean AGENTS.md lessons across days"
       ],
       "weaknesses": [
-        "Longer generation times on Days 2\u20133 (347s / 329s) cost ~3\u20134 speed points vs top local MoEs",
-        "Day 1 and Day 2 independently created AGENTS.md (needed conflict merge)"
+        "Moderate generation speed (~210\u2013251s on Days 4\u20135) and occasional redundant file reads / duplicate BFS sets (13.5\u201314.0/15 cleanliness)",
+        "Day 2 dip (83.8) keeps it behind Flint v1.1"
       ]
     },
     "muse-glimmer-30b": {
       "strengths": [
-        "Strong new local contender: 6/6 stars across Days 1\u20133 (257.2) with fast DFlash speculative decoding",
-        "Consistently clean Python 3 (14.0/15 on all 3 days) and fast Day 3 runtime (98.4 ms local)"
+        "10/10 stars across all 5 days (429.6 overall, only 1 fix) \u2014 strong all-around accuracy",
+        "Clean, minimal Part 1 \u2192 Part 2 diffs (+9/-4 on Day 4, 14.0/15 cleanliness on Days 4\u20135) and fast Day 5 runtime (28.1 ms)",
+        "Handles both brute-force and BFS state spaces cleanly without overengineering"
       ],
       "weaknesses": [
-        "Hit 180s turn timeout on Day 2 P2 and Day 3 P2 (needed 1 judge fix on Day 3 for a NameError)"
+        "Higher generation wall-clock (~347\u2013360s on Days 4\u20135) limits its generation-speed points",
+        "Rarely updates its own AGENTS.md playbook"
       ]
     },
     "gemma-4-31b": {
       "strengths": [
-        "6/6 stars across Days 1\u20133 (256.9) with zero judge fixes",
-        "Solid Python cleanliness improvement from Day 1 (11.5) to Day 2 (14.0)"
+        "10/10 stars across all 5 days (423.6 overall, 1 fix) with clean Python 3 refactoring (14.0/15 on Days 4\u20135)",
+        "Solid runtimes (29.4 ms Day 5, 45.2 ms Day 4) and clean single-pass input parsing",
+        "Strong recovery when a fix turn is needed (passed Day 5 Part 1 cleanly on retry)"
       ],
       "weaknesses": [
-        "Slow dense generation speed (233\u2013360s) even with DFlash speculative decoding",
-        "Slower Python runtime on Day 3 (141.6 ms)"
+        "Dense 31B decode speed makes generation noticeably slower than Gemma 4 26B-A4B MoE (291.6s Day 4, 466.8s Day 5)",
+        "Trails its smaller MoE sibling by 27.5 pts across 5 days"
       ]
     },
     "nemotron-3.5-lightning": {
       "strengths": [
-        "6/6 stars across Days 1\u20133 (246.4) with fast raw token speed when not looping",
-        "Improved steadily from Day 1 (80.4) to Days 2\u20133 (85.0 / 81.0)"
+        "10/10 stars across all 5 days (421.8 overall, 1 fix) with the fastest Python 3 Day 4 runtime locally (23.0 ms!)",
+        "Strong Day 4 bounce-back (89.3, 134.8s gen, 0 fixes) and clean unified BFS on Day 5 (86.3, 0 fixes)",
+        "Quickly fixed workspace hygiene after Day 4 feedback (zero stray files on Day 5)"
       ],
       "weaknesses": [
-        "Prone to compulsive tool-calling loops after solving (hit 180s timeout on Day 1) and needed 1 judge fix on Day 1",
-        "Lower code cleanliness (12.0\u201313.5/15) than top local peers"
+        "Committed a stray root `language.txt` on Day 4 (deducted cleanliness to 13.5/15)",
+        "Re-parses button strings inside the inner loop on Day 5 and had slower early days (Days 1\u20133)"
       ]
     },
     "qwen3.8-27b": {
       "strengths": [
-        "Clean, fast solutions on Days 1\u20132 (86.7 / 88.4, 14.2/15 cleanliness on Day 2, 17.1 ms Day 2 runtime)"
+        "9/10 stars (380.8 overall) with standout algorithmic sophistication: big-int difference bitset on Day 4 (31.1 ms) and 90.1 on Day 5 (28.5 ms, 0 fixes)",
+        "High code quality (14.5/15 cleanliness on Days 4\u20135) and sharp, reflective AGENTS.md notes",
+        "Proves strong capability when it stays under the 180s turn budget"
       ],
       "weaknesses": [
-        "Missed Day 3 Part 2 (5/6 stars) due to a reflection (-dr, dc) vs 90\u00b0 rotation (-dc, dr) geometry bug after 3 retries (864s)"
+        "Dense 27B speed causes frequent 180s turn timeouts on harder puzzles (missed Day 3 Part 2, needed 2 fix turns on Day 4 Part 2)",
+        "5 total judge fixes across 5 days heavily penalize its cumulative score"
+      ]
+    },
+    "devstral-small-2-24b": {
+      "strengths": [
+        "9/10 stars (370.0 overall) across Days 1\u20135 \u2014 swept Days 1, 2, 4, and 5 (including 90.7 on Day 1 and 17.8 ms CI on Day 2)",
+        "Clean, idiomatic Python 3 code (13.0\u201314.5/15 cleanliness) and created a well-structured AGENTS.md early",
+        "Strong recovery after fixing the Mistral session-rotation harness bug"
+      ],
+      "weaknesses": [
+        "Missed Day 3 Part 2 (forgot to deduplicate `points` in a set and double-counted axis-aligned squares)",
+        "Day 5 BFS re-expanded `sorted(reachable)` every step (slowest passing Day 5 runtime) and 6 total judge fixes hurt generation speed"
       ]
     },
     "glm-4.7-flash": {
       "strengths": [
-        "Zero-fix passes on Day 1 (89.3), Day 2 (89.7), and Day 3 Part 1 (5/6 stars, 214.2 total)",
-        "Clean, readable Python 3 (14.0/15 on Days 1\u20132) and brisk local runtimes (~18 ms)"
+        "8/10 stars (322.2 overall) \u2014 swept Days 1, 2, and 4 (including an impressive 26.0 ms Day 4 runtime after optimizing its inner loop)",
+        "Responsive to performance constraints when iterating through fix turns",
+        "Clean Part 1 solutions across all 5 days (5/5 Part 1 stars!)"
       ],
       "weaknesses": [
-        "Missed Day 3 Part 2 due to an integer-division midpoint parity bug (3 retries, 900s)",
-        "Committed scratch example*.txt files into day03/"
-      ]
-    },
-    "ministral-3-14b": {
-      "strengths": [
-        "First and only Rust contender in the arena! Blazing 8.2 ms local (4.3 ms CI) Day 2 runtime",
-        "Zero-fix passes on Days 1\u20132 and Day 3 Part 1 (5/6 stars, 211.2 total), with built-in Rust #[test] unit tests"
-      ],
-      "weaknesses": [
-        "Missed Day 3 Part 2 due to a Rust type-mismatch compile error (E0308: i64 vs u64) and an O(N^4) approach",
-        "Used unoptimized debug builds on Days 2\u20133 instead of cargo build --release in build.sh"
+        "Struggles on tricky Part 2 logic: midpoint parity bug on Day 3 Part 2 and an infinite-loop BFS on Day 5 Part 2 (missing `not in reachable` check)",
+        "10 total judge fixes and long fix cycles (~900\u20131001s on Days 4\u20135)"
       ]
     },
     "inkling-2-mini": {
       "strengths": [
-        "Very clean, idiomatic Python 3 (15.0/15 Day 1, 14.0/15 Day 2) and fast ~18 ms runtimes across all 3 days",
-        "5/6 stars across Days 1\u20133 (187.3 total) despite severe inference-speed handicap"
+        "6/10 stars (226.8 overall) \u2014 swept Days 1\u20132 and nailed Day 5 Part 1 (16.6 ms, clean `nxt -= seen` BFS)",
+        "Writes clean, idiomatic Python 3 when given enough time to finish a turn",
+        "Now tuned down from 512K \u2192 128K context in llama-server for future days"
       ],
       "weaknesses": [
-        "Crawled at ~9 tok/s decode / 44 tok/s prompt eval under 512K ctx-size in llama-server, hitting 180s timeouts on 15/16 turns (10 judge retries, missed Day 3 P2)",
-        "Tuned down to 128K ctx-size in models.user.ini for future runs"
+        "Crippled on Days 3\u20135 by ~9 tok/s decode speed under its old 512K context setting, triggering 22 judge fixes and repeated 180s timeouts",
+        "Missed Day 4 completely and failed to output Part 2 on Days 3 and 5"
+      ]
+    },
+    "ministral-3-14b": {
+      "strengths": [
+        "Only Rust contender in the arena \u2014 swept Days 1\u20132 (82.7 / 84.7) and Day 3 Part 1 (5/10 stars, 202.2 overall)",
+        "Fast native binary execution whenever its Rust code compiles cleanly"
+      ],
+      "weaknesses": [
+        "Frequent Rust borrow/type errors (`E0308` on Day 3 Part 2, `E0277` `&str` vs `str` on Day 4) and pulling heavy crates like `clap` for simple CLI args",
+        "Day 5 broke the stdout contract with debug prints and only parsed `[Backspace]`, scoring 0.0 on Days 4\u20135"
       ]
     },
     "lfm2.5-24b-a2b": {
       "strengths": [
-        "Blazing local inference (~95 tok/s decode, 3,100 tok/s prompt eval) and fast Python runtimes (17.2 ms Day 2, 97.5 ms Day 3)",
-        "Bounced back after Day 1 to sweep 4/4 stars on Days 2\u20133 (135.3 total)"
+        "Very fast local token generation (~91\u201396 tok/s decode) and swept Days 2\u20133 cleanly (4/10 stars, 135.3 overall)",
+        "Capable of solving geometric puzzles (65.7 on Day 3) when it stays inside its assigned directory"
       ],
       "weaknesses": [
-        "Day 1 goose egg (0.0 pts): wrote files to solutions/day01/ instead of solutions/lfm2.5-24b-a2b/day01/ across 50 bash errors",
-        "Very verbose tool loops (11K\u201319K output tokens, up to 42 tool calls/part) trigger 180s timeouts and heavy fix penalties"
+        "Severe instruction-following / workspace-hygiene failures: wrote to `solutions/day01/` and `solutions/day04/` instead of `solutions/lfm2.5-24b-a2b/`, hardcoded the Day 4 Part 2 example, and deleted its own worktree on Day 5",
+        "Three 0.0 days (Days 1, 4, 5) and 17 judge fixes put it #22 overall"
       ]
     }
   },
@@ -4198,9 +4371,18 @@
       "revisions": []
     },
     "devstral-small-2-24b": {
-      "exists": false,
-      "current": "",
-      "revisions": []
+      "exists": true,
+      "current": "# Devstral Small 2-24b Agent Lessons\n\n## Day 01 Lessons\n- Understood the problem requirements and constraints\n- Learned to structure solutions with proper run.sh scripts\n- Verified solutions work from any directory using SCRIPT_DIR\n\n## Day 02 Lessons\n- **Part 1**: Carefully read the problem to understand the pattern and distance calculation\n- **Key insight**: When calculating distance to the next occurrence of the same color, it's always a full cycle (6 positions), not 0\n- **Part 2**: Learned to rearrange instructions greedily by always choosing the maximum distance option\n- **Optimization**: Used counting approach instead of sorting for better performance\n- **Testing**: Always verify with multiple examples before running on actual input\n- **Code structure**: Separated Part 1 and Part 2 logic for clarity\n\n## General Patterns\n- Use `SCRIPT_DIR=\"$(cd \"$(dirname \"$0\")\" && pwd)\"` for portable scripts\n- Test with examples first, then actual input\n- Keep functions focused and well-documented\n- Use dictionaries for quick color-to-index lookups\n- Count occurrences when rearrangement is needed\n",
+      "revisions": [
+        {
+          "sha": "73e79980",
+          "date": "2026-12-08T11:12:45-05:00",
+          "message": "feat(devstral-small-2-24b): Day 02 Part 2 solution",
+          "source": "main",
+          "content": "# Devstral Small 2-24b Agent Lessons\n\n## Day 01 Lessons\n- Understood the problem requirements and constraints\n- Learned to structure solutions with proper run.sh scripts\n- Verified solutions work from any directory using SCRIPT_DIR\n\n## Day 02 Lessons\n- **Part 1**: Carefully read the problem to understand the pattern and distance calculation\n- **Key insight**: When calculating distance to the next occurrence of the same color, it's always a full cycle (6 positions), not 0\n- **Part 2**: Learned to rearrange instructions greedily by always choosing the maximum distance option\n- **Optimization**: Used counting approach instead of sorting for better performance\n- **Testing**: Always verify with multiple examples before running on actual input\n- **Code structure**: Separated Part 1 and Part 2 logic for clarity\n\n## General Patterns\n- Use `SCRIPT_DIR=\"$(cd \"$(dirname \"$0\")\" && pwd)\"` for portable scripts\n- Test with examples first, then actual input\n- Keep functions focused and well-documented\n- Use dictionaries for quick color-to-index lookups\n- Count occurrences when rearrangement is needed\n",
+          "diff": "--- a/solutions/devstral-small-2-24b/AGENTS.md\n+++ b/solutions/devstral-small-2-24b/AGENTS.md\n@@ -0,0 +1,21 @@\n+# Devstral Small 2-24b Agent Lessons\n+\n+## Day 01 Lessons\n+- Understood the problem requirements and constraints\n+- Learned to structure solutions with proper run.sh scripts\n+- Verified solutions work from any directory using SCRIPT_DIR\n+\n+## Day 02 Lessons\n+- **Part 1**: Carefully read the problem to understand the pattern and distance calculation\n+- **Key insight**: When calculating distance to the next occurrence of the same color, it's always a full cycle (6 positions), not 0\n+- **Part 2**: Learned to rearrange instructions greedily by always choosing the maximum distance option\n+- **Optimization**: Used counting approach instead of sorting for better performance\n+- **Testing**: Always verify with multiple examples before running on actual input\n+- **Code structure**: Separated Part 1 and Part 2 logic for clarity\n+\n+## General Patterns\n+- Use `SCRIPT_DIR=\"$(cd \"$(dirname \"$0\")\" && pwd)\"` for portable scripts\n+- Test with examples first, then actual input\n+- Keep functions focused and well-documented\n+- Use dictionaries for quick color-to-index lookups\n+- Count occurrences when rearrangement is needed\n"
+        }
+      ]
     }
   },
   "similarity": {
@@ -4212,6 +4394,7 @@
       "gemini-neon",
       "grok",
       "ministral-3-14b",
+      "devstral-small-2-24b",
       "flint-v1.1",
       "gemini-hydrogen",
       "gemma-4-26b-a4b",
@@ -4225,8 +4408,7 @@
       "nemotron-3.5-lightning",
       "qwen3.8-27b",
       "qwen3.8-flash-next",
-      "qwen4-35b-a3b",
-      "devstral-small-2-24b"
+      "qwen4-35b-a3b"
     ],
     "by_language": {
       "Go 1.23": [
@@ -4241,6 +4423,7 @@
         "ministral-3-14b"
       ],
       "Python 3": [
+        "devstral-small-2-24b",
         "flint-v1.1",
         "gemini-hydrogen",
         "gemma-4-26b-a4b",
@@ -4255,9 +4438,6 @@
         "qwen3.8-27b",
         "qwen3.8-flash-next",
         "qwen4-35b-a3b"
-      ],
-      "?": [
-        "devstral-small-2-24b"
       ]
     },
     "days": [
@@ -4650,7 +4830,166 @@
           }
         }
       },
+      "devstral-small-2-24b": {
+        "devstral-small-2-24b": {
+          "avg": 1.0,
+          "by_day": {
+            "day01": 1.0,
+            "day02": 1.0,
+            "day03": 1.0,
+            "day04": 1.0,
+            "day05": 1.0
+          }
+        },
+        "flint-v1.1": {
+          "avg": 0.2144,
+          "by_day": {
+            "day01": 0.2854,
+            "day02": 0.2285,
+            "day03": 0.2131,
+            "day04": 0.2318,
+            "day05": 0.1132
+          }
+        },
+        "gemini-hydrogen": {
+          "avg": 0.2525,
+          "by_day": {
+            "day01": 0.2733,
+            "day02": 0.3386,
+            "day03": 0.2489,
+            "day04": 0.2259,
+            "day05": 0.1758
+          }
+        },
+        "gemma-4-26b-a4b": {
+          "avg": 0.3114,
+          "by_day": {
+            "day01": 0.5011,
+            "day02": 0.2711,
+            "day03": 0.314,
+            "day04": 0.2704,
+            "day05": 0.2003
+          }
+        },
+        "gemma-4-31b": {
+          "avg": 0.2674,
+          "by_day": {
+            "day01": 0.3806,
+            "day02": 0.2741,
+            "day03": 0.2024,
+            "day04": 0.2904,
+            "day05": 0.1894
+          }
+        },
+        "glm-4.7-flash": {
+          "avg": 0.2845,
+          "by_day": {
+            "day01": 0.3125,
+            "day02": 0.3621,
+            "day03": 0.3309,
+            "day04": 0.2776,
+            "day05": 0.1393
+          }
+        },
+        "gpt-oss-120b": {
+          "avg": 0.2853,
+          "by_day": {
+            "day01": 0.2757,
+            "day02": 0.2691,
+            "day03": 0.2551,
+            "day04": 0.3816,
+            "day05": 0.2449
+          }
+        },
+        "inkling-2-mini": {
+          "avg": 0.2316,
+          "by_day": {
+            "day01": 0.2889,
+            "day02": 0.2098,
+            "day03": 0.2734,
+            "day05": 0.1545
+          }
+        },
+        "laguna-xs-2.1": {
+          "avg": 0.3062,
+          "by_day": {
+            "day01": 0.351,
+            "day02": 0.2957,
+            "day03": 0.2525,
+            "day04": 0.4206,
+            "day05": 0.2114
+          }
+        },
+        "lfm2.5-24b-a2b": {
+          "avg": 0.3211,
+          "by_day": {
+            "day01": 0.3285,
+            "day02": 0.3503,
+            "day03": 0.2844
+          }
+        },
+        "muse-glimmer-30b": {
+          "avg": 0.262,
+          "by_day": {
+            "day01": 0.2374,
+            "day02": 0.3171,
+            "day03": 0.2774,
+            "day04": 0.2741,
+            "day05": 0.2041
+          }
+        },
+        "nemotron-3.5-lightning": {
+          "avg": 0.2665,
+          "by_day": {
+            "day01": 0.3171,
+            "day02": 0.2377,
+            "day03": 0.2443,
+            "day04": 0.2811,
+            "day05": 0.2522
+          }
+        },
+        "qwen3.8-27b": {
+          "avg": 0.2016,
+          "by_day": {
+            "day01": 0.2424,
+            "day02": 0.2472,
+            "day03": 0.2209,
+            "day04": 0.1539,
+            "day05": 0.1436
+          }
+        },
+        "qwen3.8-flash-next": {
+          "avg": 0.1987,
+          "by_day": {
+            "day01": 0.3281,
+            "day02": 0.1257,
+            "day03": 0.1955,
+            "day04": 0.2114,
+            "day05": 0.1327
+          }
+        },
+        "qwen4-35b-a3b": {
+          "avg": 0.1662,
+          "by_day": {
+            "day01": 0.1416,
+            "day02": 0.2372,
+            "day03": 0.1576,
+            "day04": 0.1696,
+            "day05": 0.1248
+          }
+        }
+      },
       "flint-v1.1": {
+        "devstral-small-2-24b": {
+          "avg": 0.2144,
+          "by_day": {
+            "day01": 0.2854,
+            "day02": 0.2285,
+            "day03": 0.2131,
+            "day04": 0.2318,
+            "day05": 0.1132
+          }
+        },
         "flint-v1.1": {
           "avg": 1.0,
           "by_day": {
@@ -4790,6 +5129,16 @@
         }
       },
       "gemini-hydrogen": {
+        "devstral-small-2-24b": {
+          "avg": 0.2525,
+          "by_day": {
+            "day01": 0.2733,
+            "day02": 0.3386,
+            "day03": 0.2489,
+            "day04": 0.2259,
+            "day05": 0.1758
+          }
+        },
         "flint-v1.1": {
           "avg": 0.2296,
           "by_day": {
@@ -4929,6 +5278,16 @@
         }
       },
       "gemma-4-26b-a4b": {
+        "devstral-small-2-24b": {
+          "avg": 0.3114,
+          "by_day": {
+            "day01": 0.5011,
+            "day02": 0.2711,
+            "day03": 0.314,
+            "day04": 0.2704,
+            "day05": 0.2003
+          }
+        },
         "flint-v1.1": {
           "avg": 0.2313,
           "by_day": {
@@ -5068,6 +5427,16 @@
         }
       },
       "gemma-4-31b": {
+        "devstral-small-2-24b": {
+          "avg": 0.2674,
+          "by_day": {
+            "day01": 0.3806,
+            "day02": 0.2741,
+            "day03": 0.2024,
+            "day04": 0.2904,
+            "day05": 0.1894
+          }
+        },
         "flint-v1.1": {
           "avg": 0.2125,
           "by_day": {
@@ -5207,6 +5576,16 @@
         }
       },
       "glm-4.7-flash": {
+        "devstral-small-2-24b": {
+          "avg": 0.2845,
+          "by_day": {
+            "day01": 0.3125,
+            "day02": 0.3621,
+            "day03": 0.3309,
+            "day04": 0.2776,
+            "day05": 0.1393
+          }
+        },
         "flint-v1.1": {
           "avg": 0.1882,
           "by_day": {
@@ -5346,6 +5725,16 @@
         }
       },
       "gpt-oss-120b": {
+        "devstral-small-2-24b": {
+          "avg": 0.2853,
+          "by_day": {
+            "day01": 0.2757,
+            "day02": 0.2691,
+            "day03": 0.2551,
+            "day04": 0.3816,
+            "day05": 0.2449
+          }
+        },
         "flint-v1.1": {
           "avg": 0.2483,
           "by_day": {
@@ -5485,6 +5874,15 @@
         }
       },
       "inkling-2-mini": {
+        "devstral-small-2-24b": {
+          "avg": 0.2316,
+          "by_day": {
+            "day01": 0.2889,
+            "day02": 0.2098,
+            "day03": 0.2734,
+            "day05": 0.1545
+          }
+        },
         "flint-v1.1": {
           "avg": 0.2365,
           "by_day": {
@@ -5612,6 +6010,16 @@
         }
       },
       "laguna-xs-2.1": {
+        "devstral-small-2-24b": {
+          "avg": 0.3062,
+          "by_day": {
+            "day01": 0.351,
+            "day02": 0.2957,
+            "day03": 0.2525,
+            "day04": 0.4206,
+            "day05": 0.2114
+          }
+        },
         "flint-v1.1": {
           "avg": 0.2182,
           "by_day": {
@@ -5751,6 +6159,14 @@
         }
       },
       "lfm2.5-24b-a2b": {
+        "devstral-small-2-24b": {
+          "avg": 0.3211,
+          "by_day": {
+            "day01": 0.3285,
+            "day02": 0.3503,
+            "day03": 0.2844
+          }
+        },
         "flint-v1.1": {
           "avg": 0.2397,
           "by_day": {
@@ -5865,6 +6281,16 @@
         }
       },
       "muse-glimmer-30b": {
+        "devstral-small-2-24b": {
+          "avg": 0.262,
+          "by_day": {
+            "day01": 0.2374,
+            "day02": 0.3171,
+            "day03": 0.2774,
+            "day04": 0.2741,
+            "day05": 0.2041
+          }
+        },
         "flint-v1.1": {
           "avg": 0.2167,
           "by_day": {
@@ -6004,6 +6430,16 @@
         }
       },
       "nemotron-3.5-lightning": {
+        "devstral-small-2-24b": {
+          "avg": 0.2665,
+          "by_day": {
+            "day01": 0.3171,
+            "day02": 0.2377,
+            "day03": 0.2443,
+            "day04": 0.2811,
+            "day05": 0.2522
+          }
+        },
         "flint-v1.1": {
           "avg": 0.1916,
           "by_day": {
@@ -6143,6 +6579,16 @@
         }
       },
       "qwen3.8-27b": {
+        "devstral-small-2-24b": {
+          "avg": 0.2016,
+          "by_day": {
+            "day01": 0.2424,
+            "day02": 0.2472,
+            "day03": 0.2209,
+            "day04": 0.1539,
+            "day05": 0.1436
+          }
+        },
         "flint-v1.1": {
           "avg": 0.2628,
           "by_day": {
@@ -6282,6 +6728,16 @@
         }
       },
       "qwen3.8-flash-next": {
+        "devstral-small-2-24b": {
+          "avg": 0.1987,
+          "by_day": {
+            "day01": 0.3281,
+            "day02": 0.1257,
+            "day03": 0.1955,
+            "day04": 0.2114,
+            "day05": 0.1327
+          }
+        },
         "flint-v1.1": {
           "avg": 0.232,
           "by_day": {
@@ -6421,6 +6877,16 @@
         }
       },
       "qwen4-35b-a3b": {
+        "devstral-small-2-24b": {
+          "avg": 0.1662,
+          "by_day": {
+            "day01": 0.1416,
+            "day02": 0.2372,
+            "day03": 0.1576,
+            "day04": 0.1696,
+            "day05": 0.1248
+          }
+        },
         "flint-v1.1": {
           "avg": 0.243,
           "by_day": {
@@ -6557,12 +7023,6 @@
             "day04": 1.0,
             "day05": 1.0
           }
-        }
-      },
-      "devstral-small-2-24b": {
-        "devstral-small-2-24b": {
-          "avg": 1.0,
-          "by_day": {}
         }
       }
     },
@@ -6812,6 +7272,10 @@
       "grok": {
         "twin": "claude-opus-5.5",
         "score": 0.4168
+      },
+      "devstral-small-2-24b": {
+        "twin": "lfm2.5-24b-a2b",
+        "score": 0.3211
       },
       "flint-v1.1": {
         "twin": "qwen3.8-27b",
