@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:39:21.247203+00:00",
+  "generated_at": "2026-12-08T04:46:01.627065+00:00",
   "year": 2026,
   "models": [
     {
@@ -667,14 +667,14 @@
         "output_tokens": 5505,
         "judge_fixes": 0,
         "self_fixes": 2,
-        "cleanliness": null,
+        "cleanliness": 14.0,
         "scores": {
           "correctness": 40,
           "fixes": 19.0,
-          "cleanliness": 0.0,
+          "cleanliness": 14.0,
           "gen_speed": 7.5,
           "runtime": 8.2,
-          "total": 74.7
+          "total": 88.7
         }
       },
       "inkling-2-mini": {
@@ -696,14 +696,14 @@
         "output_tokens": 3597,
         "judge_fixes": 2,
         "self_fixes": 0,
-        "cleanliness": null,
+        "cleanliness": 15.0,
         "scores": {
           "correctness": 40,
           "fixes": 10.0,
-          "cleanliness": 0.0,
+          "cleanliness": 15.0,
           "gen_speed": 3.9,
           "runtime": 8.3,
-          "total": 62.2
+          "total": 77.2
         }
       },
       "ministral-3-14b": {
@@ -725,14 +725,14 @@
         "output_tokens": 4901,
         "judge_fixes": 0,
         "self_fixes": 3,
-        "cleanliness": null,
+        "cleanliness": 13.0,
         "scores": {
           "correctness": 40,
           "fixes": 18.0,
-          "cleanliness": 0.0,
+          "cleanliness": 13.0,
           "gen_speed": 7.6,
           "runtime": 4.0,
-          "total": 69.6
+          "total": 82.6
         }
       },
       "laguna-xs-2.1": {
@@ -754,14 +754,14 @@
         "output_tokens": 7840,
         "judge_fixes": 0,
         "self_fixes": 0,
-        "cleanliness": null,
+        "cleanliness": 14.0,
         "scores": {
           "correctness": 40,
           "fixes": 20.0,
-          "cleanliness": 0.0,
+          "cleanliness": 14.0,
           "gen_speed": 9.1,
           "runtime": 8.1,
-          "total": 77.2
+          "total": 91.2
         }
       },
       "lfm2.5-24b-a2b": {
@@ -809,14 +809,14 @@
         "output_tokens": 4106,
         "judge_fixes": 0,
         "self_fixes": 1,
-        "cleanliness": null,
+        "cleanliness": 14.0,
         "scores": {
           "correctness": 40,
           "fixes": 20.0,
-          "cleanliness": 0.0,
+          "cleanliness": 14.0,
           "gen_speed": 7.1,
           "runtime": 8.2,
-          "total": 75.3
+          "total": 89.3
         }
       }
     },
@@ -1275,14 +1275,14 @@
         "output_tokens": 9057,
         "judge_fixes": 0,
         "self_fixes": 0,
-        "cleanliness": null,
+        "cleanliness": 14.0,
         "scores": {
           "correctness": 40,
           "fixes": 20.0,
-          "cleanliness": 0.0,
+          "cleanliness": 14.0,
           "gen_speed": 7.0,
           "runtime": 7.4,
-          "total": 74.4
+          "total": 88.4
         }
       },
       "inkling-2-mini": {
@@ -1304,14 +1304,14 @@
         "output_tokens": 2502,
         "judge_fixes": 3,
         "self_fixes": 0,
-        "cleanliness": null,
+        "cleanliness": 14.0,
         "scores": {
           "correctness": 40,
           "fixes": 5.0,
-          "cleanliness": 0.0,
+          "cleanliness": 14.0,
           "gen_speed": 4.2,
           "runtime": 7.6,
-          "total": 56.8
+          "total": 70.8
         }
       },
       "ministral-3-14b": {
@@ -1333,14 +1333,14 @@
         "output_tokens": 12824,
         "judge_fixes": 0,
         "self_fixes": 20,
-        "cleanliness": null,
+        "cleanliness": 14.0,
         "scores": {
           "correctness": 40,
           "fixes": 15.0,
-          "cleanliness": 0.0,
+          "cleanliness": 14.0,
           "gen_speed": 6.7,
           "runtime": 10.0,
-          "total": 71.7
+          "total": 85.7
         }
       },
       "laguna-xs-2.1": {
@@ -1362,14 +1362,14 @@
         "output_tokens": 22074,
         "judge_fixes": 0,
         "self_fixes": 6,
-        "cleanliness": null,
+        "cleanliness": 15.0,
         "scores": {
           "correctness": 40,
           "fixes": 15.0,
-          "cleanliness": 0.0,
+          "cleanliness": 15.0,
           "gen_speed": 6.5,
           "runtime": 7.6,
-          "total": 69.1
+          "total": 84.1
         }
       },
       "lfm2.5-24b-a2b": {
@@ -1391,14 +1391,14 @@
         "output_tokens": 48686,
         "judge_fixes": 2,
         "self_fixes": 7,
-        "cleanliness": null,
+        "cleanliness": 12.0,
         "scores": {
           "correctness": 40,
           "fixes": 5.0,
-          "cleanliness": 0.0,
+          "cleanliness": 12.0,
           "gen_speed": 5.0,
           "runtime": 7.7,
-          "total": 57.7
+          "total": 69.7
         }
       },
       "glm-4.7-flash": {
@@ -1420,14 +1420,14 @@
         "output_tokens": 5901,
         "judge_fixes": 0,
         "self_fixes": 0,
-        "cleanliness": null,
+        "cleanliness": 14.0,
         "scores": {
           "correctness": 40,
           "fixes": 20.0,
-          "cleanliness": 0.0,
+          "cleanliness": 14.0,
           "gen_speed": 8.0,
           "runtime": 7.7,
-          "total": 75.7
+          "total": 89.7
         }
       }
     },
@@ -1886,14 +1886,14 @@
         "output_tokens": 12851,
         "judge_fixes": 1,
         "self_fixes": 0,
-        "cleanliness": null,
+        "cleanliness": 14.0,
         "scores": {
           "correctness": 40,
           "fixes": 15.0,
-          "cleanliness": 0.0,
+          "cleanliness": 14.0,
           "gen_speed": 6.4,
           "runtime": 4.7,
-          "total": 66.1
+          "total": 80.1
         }
       },
       "inkling-2-mini": {
@@ -1914,14 +1914,14 @@
         "output_tokens": 4543,
         "judge_fixes": 5,
         "self_fixes": 0,
-        "cleanliness": null,
+        "cleanliness": 12.0,
         "scores": {
           "correctness": 15,
           "fixes": 0.0,
-          "cleanliness": 0.0,
+          "cleanliness": 12.0,
           "gen_speed": 3.9,
           "runtime": 8.4,
-          "total": 27.3
+          "total": 39.3
         }
       },
       "ministral-3-14b": {
@@ -1942,14 +1942,14 @@
         "output_tokens": 13665,
         "judge_fixes": 3,
         "self_fixes": 1,
-        "cleanliness": null,
+        "cleanliness": 11.0,
         "scores": {
           "correctness": 15,
           "fixes": 5.0,
-          "cleanliness": 0.0,
+          "cleanliness": 11.0,
           "gen_speed": 7.9,
           "runtime": 4.0,
-          "total": 31.9
+          "total": 42.9
         }
       },
       "laguna-xs-2.1": {
@@ -1971,14 +1971,14 @@
         "output_tokens": 16614,
         "judge_fixes": 0,
         "self_fixes": 1,
-        "cleanliness": null,
+        "cleanliness": 15.0,
         "scores": {
           "correctness": 40,
           "fixes": 20.0,
-          "cleanliness": 0.0,
+          "cleanliness": 15.0,
           "gen_speed": 7.6,
           "runtime": 4.5,
-          "total": 72.1
+          "total": 87.1
         }
       },
       "lfm2.5-24b-a2b": {
@@ -2000,14 +2000,14 @@
         "output_tokens": 53824,
         "judge_fixes": 3,
         "self_fixes": 4,
-        "cleanliness": null,
+        "cleanliness": 14.0,
         "scores": {
           "correctness": 40,
           "fixes": 2.0,
-          "cleanliness": 0.0,
+          "cleanliness": 14.0,
           "gen_speed": 4.9,
           "runtime": 4.7,
-          "total": 51.6
+          "total": 65.6
         }
       },
       "glm-4.7-flash": {
@@ -2029,14 +2029,14 @@
         "output_tokens": 17721,
         "judge_fixes": 3,
         "self_fixes": 10,
-        "cleanliness": null,
+        "cleanliness": 11.0,
         "scores": {
           "correctness": 15,
           "fixes": 0.0,
-          "cleanliness": 0.0,
+          "cleanliness": 11.0,
           "gen_speed": 4.6,
           "runtime": 4.6,
-          "total": 24.2
+          "total": 35.2
         }
       }
     },
@@ -3584,11 +3584,12 @@
           }
         },
         "gpt-oss-120b": {
-          "avg": 0.4496,
+          "avg": 0.4112,
           "by_day": {
             "day01": 0.438,
             "day02": 0.57,
-            "day03": 0.3409
+            "day03": 0.3409,
+            "day04": 0.2958
           }
         },
         "inkling-2-mini": {
@@ -4008,11 +4009,12 @@
           }
         },
         "gemini-hydrogen": {
-          "avg": 0.4496,
+          "avg": 0.4112,
           "by_day": {
             "day01": 0.438,
             "day02": 0.57,
-            "day03": 0.3409
+            "day03": 0.3409,
+            "day04": 0.2958
           }
         },
         "gemma-4-26b-a4b": {
@@ -4044,7 +4046,8 @@
           "by_day": {
             "day01": 1.0,
             "day02": 1.0,
-            "day03": 1.0
+            "day03": 1.0,
+            "day04": 1.0
           }
         },
         "inkling-2-mini": {
@@ -5069,19 +5072,6 @@
         }
       },
       {
-        "a": "gemini-hydrogen",
-        "b": "gpt-oss-120b",
-        "lang_a": "Python 3",
-        "lang_b": "Python 3",
-        "same_lang": true,
-        "score": 0.4496,
-        "by_day": {
-          "day01": 0.438,
-          "day02": 0.57,
-          "day03": 0.3409
-        }
-      },
-      {
         "a": "gpt-oss-120b",
         "b": "muse-glimmer-30b",
         "lang_a": "Python 3",
@@ -5106,6 +5096,20 @@
           "day02": 0.3601,
           "day03": 0.2918,
           "day04": 0.5097
+        }
+      },
+      {
+        "a": "gemini-hydrogen",
+        "b": "gpt-oss-120b",
+        "lang_a": "Python 3",
+        "lang_b": "Python 3",
+        "same_lang": true,
+        "score": 0.4112,
+        "by_day": {
+          "day01": 0.438,
+          "day02": 0.57,
+          "day03": 0.3409,
+          "day04": 0.2958
         }
       },
       {
@@ -5259,7 +5263,7 @@
       },
       "gemini-hydrogen": {
         "twin": "gpt-oss-120b",
-        "score": 0.4496
+        "score": 0.4112
       },
       "gemma-4-26b-a4b": {
         "twin": "gemma-4-31b",
@@ -5274,8 +5278,8 @@
         "score": 0.3521
       },
       "gpt-oss-120b": {
-        "twin": "gemini-hydrogen",
-        "score": 0.4496
+        "twin": "muse-glimmer-30b",
+        "score": 0.4359
       },
       "inkling-2-mini": {
         "twin": "qwen4-35b-a3b",
