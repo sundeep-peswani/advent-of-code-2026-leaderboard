@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:34:28.919915+00:00",
+  "generated_at": "2026-12-07T23:59:36.093886+00:00",
   "year": 2026,
   "models": [
     {
@@ -1522,6 +1522,211 @@
           "total": 95.8
         }
       }
+    },
+    "day04": {
+      "grok": {
+        "language": "Go 1.23",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "7918",
+          "1738"
+        ],
+        "median_ms": 12.09,
+        "build_ms": 203.0,
+        "loc_code": 66,
+        "loc_total": 75,
+        "gen_wall_s": 169.0,
+        "input_tokens": null,
+        "output_tokens": null,
+        "judge_fixes": 0,
+        "self_fixes": 0,
+        "cleanliness": 15.0,
+        "scores": {
+          "correctness": 40,
+          "fixes": 20.0,
+          "cleanliness": 15.0,
+          "gen_speed": 8.6,
+          "runtime": 9.8,
+          "total": 93.4
+        }
+      },
+      "gemini-hydrogen": {
+        "language": "Python 3",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "7918",
+          "1738"
+        ],
+        "median_ms": 64.26,
+        "build_ms": null,
+        "loc_code": 31,
+        "loc_total": 31,
+        "gen_wall_s": 236.0,
+        "input_tokens": null,
+        "output_tokens": null,
+        "judge_fixes": 0,
+        "self_fixes": 0,
+        "cleanliness": 13.0,
+        "scores": {
+          "correctness": 40,
+          "fixes": 20.0,
+          "cleanliness": 13.0,
+          "gen_speed": 7.3,
+          "runtime": 5.5,
+          "total": 85.8
+        }
+      },
+      "gemini-carbon": {
+        "language": "Go 1.23",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "7918",
+          "1738"
+        ],
+        "median_ms": 12.04,
+        "build_ms": 161.4,
+        "loc_code": 69,
+        "loc_total": 69,
+        "gen_wall_s": 207.0,
+        "input_tokens": null,
+        "output_tokens": null,
+        "judge_fixes": 0,
+        "self_fixes": 0,
+        "cleanliness": 15.0,
+        "scores": {
+          "correctness": 40,
+          "fixes": 20.0,
+          "cleanliness": 15.0,
+          "gen_speed": 7.8,
+          "runtime": 9.9,
+          "total": 92.7
+        }
+      },
+      "claude-opus-5.5": {
+        "language": "Go 1.23",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "7918",
+          "1738"
+        ],
+        "median_ms": 11.56,
+        "build_ms": 147.3,
+        "loc_code": 63,
+        "loc_total": 68,
+        "gen_wall_s": 66.8,
+        "input_tokens": 27313,
+        "output_tokens": 4713,
+        "judge_fixes": 0,
+        "self_fixes": 0,
+        "cleanliness": 15.0,
+        "scores": {
+          "correctness": 40,
+          "fixes": 20.0,
+          "cleanliness": 15.0,
+          "gen_speed": 13.7,
+          "runtime": 10.0,
+          "total": 98.7
+        }
+      },
+      "claude-sonnet-5.5": {
+        "language": "Go 1.23",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "7918",
+          "1738"
+        ],
+        "median_ms": 12.64,
+        "build_ms": 159.9,
+        "loc_code": 65,
+        "loc_total": 73,
+        "gen_wall_s": 55.6,
+        "input_tokens": 26309,
+        "output_tokens": 5113,
+        "judge_fixes": 0,
+        "self_fixes": 0,
+        "cleanliness": 15.0,
+        "scores": {
+          "correctness": 40,
+          "fixes": 20.0,
+          "cleanliness": 15.0,
+          "gen_speed": 15.0,
+          "runtime": 9.7,
+          "total": 99.7
+        }
+      },
+      "amazon-ergo": {
+        "language": "Go 1.23",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "7918",
+          "1738"
+        ],
+        "median_ms": 12.71,
+        "build_ms": 150.3,
+        "loc_code": 77,
+        "loc_total": 90,
+        "gen_wall_s": 143.8,
+        "input_tokens": 36586,
+        "output_tokens": 21019,
+        "judge_fixes": 0,
+        "self_fixes": 3,
+        "cleanliness": 15.0,
+        "scores": {
+          "correctness": 40,
+          "fixes": 18.0,
+          "cleanliness": 15.0,
+          "gen_speed": 9.3,
+          "runtime": 9.7,
+          "total": 92.0
+        }
+      },
+      "gemini-neon": {
+        "language": "Go 1.23",
+        "exists": true,
+        "error": null,
+        "p1_ok": true,
+        "p2_ok": true,
+        "outputs": [
+          "7918",
+          "1738"
+        ],
+        "median_ms": 12.1,
+        "build_ms": 159.9,
+        "loc_code": 87,
+        "loc_total": 87,
+        "gen_wall_s": 259.0,
+        "input_tokens": null,
+        "output_tokens": null,
+        "judge_fixes": 0,
+        "self_fixes": 0,
+        "cleanliness": 15.0,
+        "scores": {
+          "correctness": 40,
+          "fixes": 20.0,
+          "cleanliness": 15.0,
+          "gen_speed": 6.9,
+          "runtime": 9.8,
+          "total": 91.7
+        }
+      }
     }
   },
   "profiles": {
@@ -1702,7 +1907,8 @@
     "gemini-carbon": {
       "day01": "Locked in its compiled Go 1.23 runtime advantage (`build.sh` -> `solution.out`, `exec` in `run.sh`), committed to adding lightweight `main_test.go` example tests for cleanliness, and designed a batched parallel-write + single-verify workflow to cut generation time.",
       "day02": "Delivered on its Day 1 `AGENTS.md`: added 8-case table-driven `main_test.go`, added Homebrew Go fallback in `build.sh`, and maintained the fastest average M5 Max runtime in the entire arena (`9.7 ms`).",
-      "day03": "Day 3 #2 (98.1): ultra-fast 12.97 ms single-pass solver using rowCols + slices.BinarySearch and tight geometric pruning (maxR2, maxDC), with full 8-case Part 2 unit tests."
+      "day03": "Day 3 #2 (98.1): ultra-fast 12.97 ms single-pass solver using rowCols + slices.BinarySearch and tight geometric pruning (maxR2, maxDC), with full 8-case Part 2 unit tests.",
+      "day04": "Day 4 (207.0s total): smart limit := min(p, n-p) optimization in hasPeriod, clean reuse, and full unit tests."
     },
     "gpt-oss-120b": {
       "day01": "Added explicit git permission checks (`git add --chmod=+x run.sh`) after committing `run.sh` non-executable, and added a post-Part-2 audit step to update stale Part 1 docstrings and comments.",
@@ -1712,7 +1918,8 @@
     "gemini-hydrogen": {
       "day01": "Committed to parsing inputs into native `int` once up front (instead of repeatedly casting strings), reusing shared helpers + `math.prod`, using `exec python3` in `run.sh`, and keeping scratch `example.txt` files out of git (immediately cleaned up Day 1's).",
       "day02": "Adopted `set -euo pipefail` + `exec` in `run.sh`, kept scratch files out of git, and cleanly split `solve_part1`/`solve_part2` (next target: trim inline scratchpad comments).",
-      "day03": "Day 3 (89.2): cleaned up stray example files and passed Part 2 on attempt 1; minor overhead from parsing twice and deduplicating via sorted 4-tuple sets (164.6 ms)."
+      "day03": "Day 3 (89.2): cleaned up stray example files and passed Part 2 on attempt 1; minor overhead from parsing twice and deduplicating via sorted 4-tuple sets (164.6 ms).",
+      "day04": "Day 4 (236.0s total): clean first-try Python solution for both parts with no stray files."
     },
     "qwen3.8-flash-next": {
       "day01": "Refined its already-clean Python checklist: cached shared frequency calculations, added tie-boundary vigilance for future puzzles, and standardized blank-line stripping and `exec python3`.",
@@ -1727,7 +1934,8 @@
     "grok": {
       "day01": "Wrote an exceptionally thorough Go playbook (PR #27): explicitly pinned `go 1.23` (no patch/toolchain directive) to avoid host toolchain downloads, committed to sharing precomputed structures across Part 1 & Part 2, codified example-first TDD, and locked in stacked `dayXX-part1`/`dayXX-part2` PR discipline.",
       "day02": "Applied every Day 1 and Part 1 lesson (`go 1.23` pinned cleanly, Homebrew Go fallback, `cur = target` + `int64`, single shared `parse()`, 8-case `day02_test.go`), earning a perfect 15.0/15 cleanliness and slashing Part 2 to 52.0s.",
-      "day03": "Day 3 (92.2): immediately applied Part 1's strings.Split feedback, updated AGENTS.md, and wrote a clean canonical-edge Part 2 with full 8-case unit tests (14.09 ms)."
+      "day03": "Day 3 (92.2): immediately applied Part 1's strings.Split feedback, updated AGENTS.md, and wrote a clean canonical-edge Part 2 with full 8-case unit tests (14.09 ms).",
+      "day04": "Day 4 (169.0s total, 76s Part 2): crisp Part2 reuse, full table-driven + Part 2 example tests, and updated AGENTS.md."
     },
     "gemma-4-26b-a4b": {
       "day01": "Added rules to strip dead draft code and stream-of-consciousness comments before committing, and to harden `run.sh` with `set -euo pipefail` and `exec`.",
@@ -1752,22 +1960,26 @@
     "claude-opus-5.5": {
       "day01": "Turned every single Judge Review note into a permanent Go template: pinned `go 1.23` in `go.mod`, standardized `int64` accumulators, `os.ReadFile` / raised `bufio.Scanner` buffer in `main.go`, table-driven `main_test.go`, single-pass shared computation across parts, and an explicit goal to tighten its tool-call loop to shave off generation seconds.",
       "day02": "Executed its Day 1 Go template cleanly (`os.ReadFile`, shared `parse()`, `[cycle]int`, `int64`, 8 table-driven example tests) to earn a perfect 15.0/15 cleanliness while cutting total generation time from 91.2s to 74.7s; noted O(6) bulk-count jumps in its playbook.",
-      "day03": "Day 3 #1 (99.4): unified single-pass O(T\u00b2/2) canonical-edge solver (dc>0 && dr>=0, dr==0 for Part 1) with full table-driven tests and crisp AGENTS.md update; 12.65 ms M5 Max runtime."
+      "day03": "Day 3 #1 (99.4): unified single-pass O(T\u00b2/2) canonical-edge solver (dc>0 && dr>=0, dr==0 for Part 1) with full table-driven tests and crisp AGENTS.md update; 12.65 ms M5 Max runtime.",
+      "day04": "Day 4 #2 speed (66.8s total, 28.2s Part 2): effortless 1-line strings.Join Part 2 reuse, fast early-exit period check, and clean unit tests."
     },
     "claude-sonnet-5.5": {
       "day01": "Codified its winning Day 1 Go template (`go 1.23`, `int64`, 16 MiB scanner buffer, self-building `run.sh`, example-driven `main_test.go`) and explicitly captured the Judge's Part 2 optimization note: compute O(N log N) rankings once and slice both ends instead of re-sorting per part.",
       "day02": "Posted the #1 fastest Day 2 solve across all 15 contenders (`64.7s` total: 29.3s P1 + 35.5s P2) with crisp 87-line Go and thorough example + edge-case tests (`14.8/15`), and noted sharing a single `parse()` pass + bulk-count jumps in its playbook.",
-      "day03": "Day 3 #3 (96.9) and #1 Cloud overall (293.2): clean canonical-quadrant math and thorough 18-case test table; O(T\u00b7N\u00b2) loop ran in 23.35 ms (slightly slower than O(T\u00b2/2) peers)."
+      "day03": "Day 3 #3 (96.9) and #1 Cloud overall (293.2): clean canonical-quadrant math and thorough 18-case test table; O(T\u00b7N\u00b2) loop ran in 23.35 ms (slightly slower than O(T\u00b2/2) peers).",
+      "day04": "Day 4 fastest overall (55.6s total, 22.9s Part 2): clean parseBarcodes/separateInstructions/joinedInstructions reuse with edge-case tests and updated AGENTS.md."
     },
     "amazon-ergo": {
       "day01": "Built a crisp Go playbook directly from Day 1's reviews: portable Go compiler lookup in `build.sh`, stderr-routed auto-build `run.sh`, `strconv.Atoi(strings.TrimSpace(...))` + `int64` + raised `bufio.Scanner` buffer, example + whitespace unit tests, single-sort shared ranking across parts, and trailing EOF newlines.",
       "day02": "Immediately applied Day 1 & Day 2 Part 1 Judge tips: `[256]int8` lookup table, portable `build.sh`, auto-build `run.sh`, 63-line `main_test.go` with CRLF tests \u2014 taking #1 Cloud overall (192.8) at 106.0s on Day 2.",
-      "day03": "Day 3 (86.4): clean Go with 9-case Part 2 unit tests and updated AGENTS.md; map[point]struct{} hashing in inner loop ran 64.8 ms vs ~13 ms for direct grid indexing."
+      "day03": "Day 3 (86.4): clean Go with 9-case Part 2 unit tests and updated AGENTS.md; map[point]struct{} hashing in inner loop ran 64.8 ms vs ~13 ms for direct grid indexing.",
+      "day04": "Day 4 (143.8s total): clean Go reuse with thorough TestPart2Example verifying the joined barcode and updated AGENTS.md."
     },
     "gemini-neon": {
       "day01": "Locked in Go 1.23 (`slices.SortFunc`/`cmp.Compare`), switched to `os.ReadFile` + `bytes.Fields`, shared single-pass frequency ranking across parts, added auto-build fallback in `run.sh`, and wrote unit tests covering examples and error guards.",
       "day02": "Cut generation time 37% from Day 1 (465s -> 293s) while hitting 15.0/15 cleanliness: computed Part 1 + frequency counts in a single pass and collapsed Part 2 to O(1) (<=6 greedy transitions).",
-      "day03": "Day 3 #4 (95.8): cut generation time 46% vs Day 2 (159s) while delivering a 15/15 unified flat-[]byte solver with early bounds pruning, strict validation, and full tests."
+      "day03": "Day 3 #4 (95.8): cut generation time 46% vs Day 2 (159s) while delivering a 15/15 unified flat-[]byte solver with early bounds pruning, strict validation, and full tests.",
+      "day04": "Day 4 (259.0s total): clean bytes.Join reuse in solve, strict input validation, and comprehensive unit tests."
     }
   },
   "agents_md": {
@@ -2220,6 +2432,7 @@
       "gemini-carbon",
       "gemini-neon",
       "grok",
+      "ministral-3-14b",
       "flint-v1.1",
       "gemini-hydrogen",
       "gemma-4-26b-a4b",
@@ -2229,7 +2442,6 @@
       "inkling-2-mini",
       "laguna-xs-2.1",
       "lfm2.5-24b-a2b",
-      "ministral-3-14b",
       "muse-glimmer-30b",
       "nemotron-3.5-lightning",
       "qwen3.8-27b",
@@ -2244,6 +2456,9 @@
         "gemini-carbon",
         "gemini-neon",
         "grok"
+      ],
+      "Rust": [
+        "ministral-3-14b"
       ],
       "Python 3": [
         "flint-v1.1",
@@ -2260,15 +2475,13 @@
         "qwen3.8-27b",
         "qwen3.8-flash-next",
         "qwen4-35b-a3b"
-      ],
-      "Rust": [
-        "ministral-3-14b"
       ]
     },
     "days": [
       "day01",
       "day02",
-      "day03"
+      "day03",
+      "day04"
     ],
     "matrix": {
       "amazon-ergo": {
@@ -2277,57 +2490,64 @@
           "by_day": {
             "day01": 1.0,
             "day02": 1.0,
-            "day03": 1.0
+            "day03": 1.0,
+            "day04": 1.0
           }
         },
         "claude-opus-5.5": {
-          "avg": 0.27,
+          "avg": 0.2738,
           "by_day": {
             "day01": 0.4484,
             "day02": 0.2159,
-            "day03": 0.1458
+            "day03": 0.1458,
+            "day04": 0.285
           }
         },
         "claude-sonnet-5.5": {
-          "avg": 0.2583,
+          "avg": 0.2605,
           "by_day": {
             "day01": 0.3855,
             "day02": 0.2381,
-            "day03": 0.1514
+            "day03": 0.1514,
+            "day04": 0.2669
           }
         },
         "gemini-carbon": {
-          "avg": 0.1975,
+          "avg": 0.205,
           "by_day": {
             "day01": 0.2687,
             "day02": 0.1825,
-            "day03": 0.1412
+            "day03": 0.1412,
+            "day04": 0.2277
           }
         },
         "gemini-neon": {
-          "avg": 0.1759,
+          "avg": 0.184,
           "by_day": {
             "day01": 0.2157,
             "day02": 0.1821,
-            "day03": 0.1298
+            "day03": 0.1298,
+            "day04": 0.2084
           }
         },
         "grok": {
-          "avg": 0.239,
+          "avg": 0.2407,
           "by_day": {
             "day01": 0.3878,
             "day02": 0.1887,
-            "day03": 0.1406
+            "day03": 0.1406,
+            "day04": 0.2456
           }
         }
       },
       "claude-opus-5.5": {
         "amazon-ergo": {
-          "avg": 0.27,
+          "avg": 0.2738,
           "by_day": {
             "day01": 0.4484,
             "day02": 0.2159,
-            "day03": 0.1458
+            "day03": 0.1458,
+            "day04": 0.285
           }
         },
         "claude-opus-5.5": {
@@ -2335,57 +2555,64 @@
           "by_day": {
             "day01": 1.0,
             "day02": 1.0,
-            "day03": 1.0
+            "day03": 1.0,
+            "day04": 1.0
           }
         },
         "claude-sonnet-5.5": {
-          "avg": 0.5027,
+          "avg": 0.5178,
           "by_day": {
             "day01": 0.6378,
             "day02": 0.4368,
-            "day03": 0.4334
+            "day03": 0.4334,
+            "day04": 0.5633
           }
         },
         "gemini-carbon": {
-          "avg": 0.3909,
+          "avg": 0.4206,
           "by_day": {
             "day01": 0.5207,
             "day02": 0.3601,
-            "day03": 0.2918
+            "day03": 0.2918,
+            "day04": 0.5097
           }
         },
         "gemini-neon": {
-          "avg": 0.3355,
+          "avg": 0.3507,
           "by_day": {
             "day01": 0.4078,
             "day02": 0.29,
-            "day03": 0.3087
+            "day03": 0.3087,
+            "day04": 0.3963
           }
         },
         "grok": {
-          "avg": 0.3859,
+          "avg": 0.4507,
           "by_day": {
             "day01": 0.4977,
             "day02": 0.3314,
-            "day03": 0.3285
+            "day03": 0.3285,
+            "day04": 0.6453
           }
         }
       },
       "claude-sonnet-5.5": {
         "amazon-ergo": {
-          "avg": 0.2583,
+          "avg": 0.2605,
           "by_day": {
             "day01": 0.3855,
             "day02": 0.2381,
-            "day03": 0.1514
+            "day03": 0.1514,
+            "day04": 0.2669
           }
         },
         "claude-opus-5.5": {
-          "avg": 0.5027,
+          "avg": 0.5178,
           "by_day": {
             "day01": 0.6378,
             "day02": 0.4368,
-            "day03": 0.4334
+            "day03": 0.4334,
+            "day04": 0.5633
           }
         },
         "claude-sonnet-5.5": {
@@ -2393,57 +2620,64 @@
           "by_day": {
             "day01": 1.0,
             "day02": 1.0,
-            "day03": 1.0
+            "day03": 1.0,
+            "day04": 1.0
           }
         },
         "gemini-carbon": {
-          "avg": 0.3608,
+          "avg": 0.3669,
           "by_day": {
             "day01": 0.45,
             "day02": 0.358,
-            "day03": 0.2743
+            "day03": 0.2743,
+            "day04": 0.3854
           }
         },
         "gemini-neon": {
-          "avg": 0.3067,
+          "avg": 0.3046,
           "by_day": {
             "day01": 0.3577,
             "day02": 0.3383,
-            "day03": 0.224
+            "day03": 0.224,
+            "day04": 0.2984
           }
         },
         "grok": {
-          "avg": 0.3221,
+          "avg": 0.3684,
           "by_day": {
             "day01": 0.4413,
             "day02": 0.2879,
-            "day03": 0.237
+            "day03": 0.237,
+            "day04": 0.5073
           }
         }
       },
       "gemini-carbon": {
         "amazon-ergo": {
-          "avg": 0.1975,
+          "avg": 0.205,
           "by_day": {
             "day01": 0.2687,
             "day02": 0.1825,
-            "day03": 0.1412
+            "day03": 0.1412,
+            "day04": 0.2277
           }
         },
         "claude-opus-5.5": {
-          "avg": 0.3909,
+          "avg": 0.4206,
           "by_day": {
             "day01": 0.5207,
             "day02": 0.3601,
-            "day03": 0.2918
+            "day03": 0.2918,
+            "day04": 0.5097
           }
         },
         "claude-sonnet-5.5": {
-          "avg": 0.3608,
+          "avg": 0.3669,
           "by_day": {
             "day01": 0.45,
             "day02": 0.358,
-            "day03": 0.2743
+            "day03": 0.2743,
+            "day04": 0.3854
           }
         },
         "gemini-carbon": {
@@ -2451,57 +2685,64 @@
           "by_day": {
             "day01": 1.0,
             "day02": 1.0,
-            "day03": 1.0
+            "day03": 1.0,
+            "day04": 1.0
           }
         },
         "gemini-neon": {
-          "avg": 0.4745,
+          "avg": 0.4871,
           "by_day": {
             "day01": 0.53,
             "day02": 0.5426,
-            "day03": 0.3509
+            "day03": 0.3509,
+            "day04": 0.5251
           }
         },
         "grok": {
-          "avg": 0.3706,
+          "avg": 0.4017,
           "by_day": {
             "day01": 0.4732,
             "day02": 0.4213,
-            "day03": 0.2172
+            "day03": 0.2172,
+            "day04": 0.4951
           }
         }
       },
       "gemini-neon": {
         "amazon-ergo": {
-          "avg": 0.1759,
+          "avg": 0.184,
           "by_day": {
             "day01": 0.2157,
             "day02": 0.1821,
-            "day03": 0.1298
+            "day03": 0.1298,
+            "day04": 0.2084
           }
         },
         "claude-opus-5.5": {
-          "avg": 0.3355,
+          "avg": 0.3507,
           "by_day": {
             "day01": 0.4078,
             "day02": 0.29,
-            "day03": 0.3087
+            "day03": 0.3087,
+            "day04": 0.3963
           }
         },
         "claude-sonnet-5.5": {
-          "avg": 0.3067,
+          "avg": 0.3046,
           "by_day": {
             "day01": 0.3577,
             "day02": 0.3383,
-            "day03": 0.224
+            "day03": 0.224,
+            "day04": 0.2984
           }
         },
         "gemini-carbon": {
-          "avg": 0.4745,
+          "avg": 0.4871,
           "by_day": {
             "day01": 0.53,
             "day02": 0.5426,
-            "day03": 0.3509
+            "day03": 0.3509,
+            "day04": 0.5251
           }
         },
         "gemini-neon": {
@@ -2509,57 +2750,64 @@
           "by_day": {
             "day01": 1.0,
             "day02": 1.0,
-            "day03": 1.0
+            "day03": 1.0,
+            "day04": 1.0
           }
         },
         "grok": {
-          "avg": 0.3075,
+          "avg": 0.3247,
           "by_day": {
             "day01": 0.3946,
             "day02": 0.3312,
-            "day03": 0.1966
+            "day03": 0.1966,
+            "day04": 0.3766
           }
         }
       },
       "grok": {
         "amazon-ergo": {
-          "avg": 0.239,
+          "avg": 0.2407,
           "by_day": {
             "day01": 0.3878,
             "day02": 0.1887,
-            "day03": 0.1406
+            "day03": 0.1406,
+            "day04": 0.2456
           }
         },
         "claude-opus-5.5": {
-          "avg": 0.3859,
+          "avg": 0.4507,
           "by_day": {
             "day01": 0.4977,
             "day02": 0.3314,
-            "day03": 0.3285
+            "day03": 0.3285,
+            "day04": 0.6453
           }
         },
         "claude-sonnet-5.5": {
-          "avg": 0.3221,
+          "avg": 0.3684,
           "by_day": {
             "day01": 0.4413,
             "day02": 0.2879,
-            "day03": 0.237
+            "day03": 0.237,
+            "day04": 0.5073
           }
         },
         "gemini-carbon": {
-          "avg": 0.3706,
+          "avg": 0.4017,
           "by_day": {
             "day01": 0.4732,
             "day02": 0.4213,
-            "day03": 0.2172
+            "day03": 0.2172,
+            "day04": 0.4951
           }
         },
         "gemini-neon": {
-          "avg": 0.3075,
+          "avg": 0.3247,
           "by_day": {
             "day01": 0.3946,
             "day02": 0.3312,
-            "day03": 0.1966
+            "day03": 0.1966,
+            "day04": 0.3766
           }
         },
         "grok": {
@@ -2567,8 +2815,15 @@
           "by_day": {
             "day01": 1.0,
             "day02": 1.0,
-            "day03": 1.0
+            "day03": 1.0,
+            "day04": 1.0
           }
+        }
+      },
+      "ministral-3-14b": {
+        "ministral-3-14b": {
+          "avg": 1.0,
+          "by_day": {}
         }
       },
       "flint-v1.1": {
@@ -2659,7 +2914,8 @@
           "by_day": {
             "day01": 1.0,
             "day02": 1.0,
-            "day03": 1.0
+            "day03": 1.0,
+            "day04": 1.0
           }
         },
         "gemma-4-26b-a4b": {
@@ -2961,12 +3217,6 @@
       },
       "lfm2.5-24b-a2b": {
         "lfm2.5-24b-a2b": {
-          "avg": 1.0,
-          "by_day": {}
-        }
-      },
-      "ministral-3-14b": {
-        "ministral-3-14b": {
           "avg": 1.0,
           "by_day": {}
         }
@@ -3281,11 +3531,12 @@
         "lang_a": "Go 1.23",
         "lang_b": "Go 1.23",
         "same_lang": true,
-        "score": 0.5027,
+        "score": 0.5178,
         "by_day": {
           "day01": 0.6378,
           "day02": 0.4368,
-          "day03": 0.4334
+          "day03": 0.4334,
+          "day04": 0.5633
         }
       },
       {
@@ -3294,11 +3545,26 @@
         "lang_a": "Go 1.23",
         "lang_b": "Go 1.23",
         "same_lang": true,
-        "score": 0.4745,
+        "score": 0.4871,
         "by_day": {
           "day01": 0.53,
           "day02": 0.5426,
-          "day03": 0.3509
+          "day03": 0.3509,
+          "day04": 0.5251
+        }
+      },
+      {
+        "a": "claude-opus-5.5",
+        "b": "grok",
+        "lang_a": "Go 1.23",
+        "lang_b": "Go 1.23",
+        "same_lang": true,
+        "score": 0.4507,
+        "by_day": {
+          "day01": 0.4977,
+          "day02": 0.3314,
+          "day03": 0.3285,
+          "day04": 0.6453
         }
       },
       {
@@ -3320,24 +3586,26 @@
         "lang_a": "Go 1.23",
         "lang_b": "Go 1.23",
         "same_lang": true,
-        "score": 0.3909,
+        "score": 0.4206,
         "by_day": {
           "day01": 0.5207,
           "day02": 0.3601,
-          "day03": 0.2918
+          "day03": 0.2918,
+          "day04": 0.5097
         }
       },
       {
-        "a": "claude-opus-5.5",
+        "a": "gemini-carbon",
         "b": "grok",
         "lang_a": "Go 1.23",
         "lang_b": "Go 1.23",
         "same_lang": true,
-        "score": 0.3859,
+        "score": 0.4017,
         "by_day": {
-          "day01": 0.4977,
-          "day02": 0.3314,
-          "day03": 0.3285
+          "day01": 0.4732,
+          "day02": 0.4213,
+          "day03": 0.2172,
+          "day04": 0.4951
         }
       },
       {
@@ -3367,16 +3635,17 @@
         }
       },
       {
-        "a": "gemini-carbon",
+        "a": "claude-sonnet-5.5",
         "b": "grok",
         "lang_a": "Go 1.23",
         "lang_b": "Go 1.23",
         "same_lang": true,
-        "score": 0.3706,
+        "score": 0.3684,
         "by_day": {
-          "day01": 0.4732,
-          "day02": 0.4213,
-          "day03": 0.2172
+          "day01": 0.4413,
+          "day02": 0.2879,
+          "day03": 0.237,
+          "day04": 0.5073
         }
       },
       {
@@ -3393,6 +3662,20 @@
         }
       },
       {
+        "a": "claude-sonnet-5.5",
+        "b": "gemini-carbon",
+        "lang_a": "Go 1.23",
+        "lang_b": "Go 1.23",
+        "same_lang": true,
+        "score": 0.3669,
+        "by_day": {
+          "day01": 0.45,
+          "day02": 0.358,
+          "day03": 0.2743,
+          "day04": 0.3854
+        }
+      },
+      {
         "a": "gemini-hydrogen",
         "b": "nemotron-3.5-lightning",
         "lang_a": "Python 3",
@@ -3403,19 +3686,6 @@
           "day01": 0.4876,
           "day02": 0.4003,
           "day03": 0.207
-        }
-      },
-      {
-        "a": "claude-sonnet-5.5",
-        "b": "gemini-carbon",
-        "lang_a": "Go 1.23",
-        "lang_b": "Go 1.23",
-        "same_lang": true,
-        "score": 0.3608,
-        "by_day": {
-          "day01": 0.45,
-          "day02": 0.358,
-          "day03": 0.2743
         }
       },
       {
@@ -3456,45 +3726,32 @@
           "day02": 0.3839,
           "day03": 0.2919
         }
-      },
-      {
-        "a": "gemma-4-26b-a4b",
-        "b": "nemotron-3.5-lightning",
-        "lang_a": "Python 3",
-        "lang_b": "Python 3",
-        "same_lang": true,
-        "score": 0.347,
-        "by_day": {
-          "day01": 0.4331,
-          "day02": 0.3872,
-          "day03": 0.2207
-        }
       }
     ],
     "twins": {
       "amazon-ergo": {
         "twin": "claude-opus-5.5",
-        "score": 0.27
+        "score": 0.2738
       },
       "claude-opus-5.5": {
         "twin": "claude-sonnet-5.5",
-        "score": 0.5027
+        "score": 0.5178
       },
       "claude-sonnet-5.5": {
         "twin": "claude-opus-5.5",
-        "score": 0.5027
+        "score": 0.5178
       },
       "gemini-carbon": {
         "twin": "gemini-neon",
-        "score": 0.4745
+        "score": 0.4871
       },
       "gemini-neon": {
         "twin": "gemini-carbon",
-        "score": 0.4745
+        "score": 0.4871
       },
       "grok": {
         "twin": "claude-opus-5.5",
-        "score": 0.3859
+        "score": 0.4507
       },
       "flint-v1.1": {
         "twin": "qwen3.8-27b",
