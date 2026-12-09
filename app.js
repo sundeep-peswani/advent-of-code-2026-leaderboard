@@ -833,7 +833,10 @@
     // Strengths & Weaknesses profiles
     const profilesGrid = document.getElementById("profiles-grid");
     function renderProfiles() {
-      const visible = overall.filter((r) => matchesModel(r.slug));
+      const visible = overall
+        .filter((r) => matchesModel(r.slug))
+        .slice()
+        .sort((a, b) => (a.name || a.slug).localeCompare(b.name || b.slug, undefined, { sensitivity: "base" }));
       profilesGrid.innerHTML = visible.length
         ? visible
             .map((row) => {
@@ -857,7 +860,10 @@
     // Agent Playbooks (AGENTS.md + judge daily learning summaries + revision diffs)
     const playbooksList = document.getElementById("playbooks-list");
     function renderPlaybooks() {
-      const visible = overall.filter((r) => matchesModel(r.slug));
+      const visible = overall
+        .filter((r) => matchesModel(r.slug))
+        .slice()
+        .sort((a, b) => (a.name || a.slug).localeCompare(b.name || b.slug, undefined, { sensitivity: "base" }));
       playbooksList.innerHTML = visible.length
         ? visible
             .map((row, idx) => {
